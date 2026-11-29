@@ -72,10 +72,23 @@ jobs:
         if: steps.k.outputs.var == '1'
         run: |
           BEK=$(grep -o "VER='[0-9]*'" site/index.html | head -1)
-          for i in 1 2 3 4 5 6; do
-            CAN=$(curl -sS -m 30 "https://www.erdalkarahan.com/index.html?x=$(date +%s)" | grep -o "VER='[0-9]*'" | head -1 || true)
-            echo "beklenen $BEK, canlı $CAN"
-            [ "$BEK" = "$CAN" ] && exit 0
-            sleep 10
+          # 1) Asıl kontrol: sunucudaki dosyayı FTP'den geri indirip sürümüne ve boyutuna bak.
+          #    (Site Cloudflare arkasında; Cloudflare GitHub sunucularından gelen istekleri
+          #    çoğu zaman engellediği için web üzerinden kontrol güvenilir değil.)
+          printf 'machine %s login %s password %s\n' "$FTP_HOST" "$FTP_USER" "$FTP_PASS" > "$HOME/.netrc"
+          chmod 600 "$HOME/.netrc"
+          for i in 1 2 3; do
+            curl -sS --fail --netrc --ssl-reqd --cacert "$RUNNER_TEMP/ca.pem" --connect-timeout 30 --max-time 180 \
+                 -o sunucu.html "ftp://$FTP_HOST/httpdocs/index.html" && break
+            echo "Sunucudan okunamadı, deneme $i; 15 saniye sonra yeniden"; sleep 15
           done
-          echo "Canlı site beklenen sürümü göstermiyor"; exit 1
+          rm -f "$HOME/.netrc"
+          SUN=$(grep -o "VER='[0-9]*'" sunucu.html 2>/dev/null | head -1 || true)
+          echo "beklenen $BEK, sunucudaki $SUN"
+          [ "$BEK" = "$SUN" ] || { echo "Sunucudaki index.html beklenen sürüm değil"; exit 1; }
+          cmp -s site/index.html sunucu.html || { echo "Sunucudaki dosya depodakiyle birebir aynı değil"; exit 1; }
+          echo "Sunucudaki dosya depodakiyle birebir aynı."
+          # 2) Bilgi amaçlı: Cloudflare üzerinden de bak. Okunamazsa hata sayılmaz.
+          CAN=$(curl -sS -m 30 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" \
+                "https://www.erdalkarahan.com/index.html?x=$(date +%s)" 2>/dev/null | grep -o "VER='[0-9]*'" | head -1 || true)
+          echo "Cloudflare üzerinden görünen: ${CAN:-okunamadı (Cloudflare GitHub'ı engellemiş olabilir; hata sayılmaz)}"
