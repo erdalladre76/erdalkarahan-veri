@@ -91,4 +91,4 @@ jobs:
           # 2) Bilgi amaçlı: Cloudflare üzerinden de bak. Okunamazsa hata sayılmaz.
           CAN=$(curl -sS -m 30 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64)" \
                 "https://www.erdalkarahan.com/index.html?x=$(date +%s)" 2>/dev/null | grep -o "VER='[0-9]*'" | head -1 || true)
-          echo "Cloudflare üzerinden görünen: ${CAN:-okunamadı (Cloudflare GitHub'ı engellemiş olabilir; hata sayılmaz)}"
+          echo "Cloudflare üzerinden görünen: ${CAN:-okunamadı (Cloudflare GitHub isteklerini engellemiş olabilir, hata sayılmaz)}"
