@@ -1,6 +1,29 @@
 {
- "guncelleme": "2026-11-24",
+ "guncelleme": "2026-11-30",
  "hap": [
+  {
+   "id": "gecikme-zammi-3-2-tecil-29",
+   "tarih": "2026-11-27",
+   "etiket": "VERGİ · SGK",
+   "onemli": true,
+   "baslik": "Gecikme zammı aylık %3,2’ye, tecil faizi yıllık %29’a indi",
+   "metin": "27 Kasım 2026’dan itibaren vadesinde ödenmeyen vergi ve SGK gibi kamu alacaklarında gecikme zammı her ay için %3,7 yerine %3,2 uygulanıyor; gecikme faizi ve pişmanlık zammı da bu orana bağlı. Tecil faizi yıllık %39’dan %29’a düştü. 27 Kasım’dan önceki süreler eski, sonrası yeni oranla hesaplanır.",
+   "kaynak": {
+    "ad": "Resmî Gazete 27.11.2026 · CBK 12028 ve Tahsilat Genel Tebliği C-10",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf"
+   }
+  },
+  {
+   "id": "aym-kidem-tavani-ret-2026",
+   "tarih": "2026-11-30",
+   "etiket": "ÇALIŞMA",
+   "baslik": "AYM: kıdem tazminatı tavanı Anayasa’ya aykırı değil",
+   "metin": "Anayasa Mahkemesi, 1475 sayılı İş Kanunu’nun 14. maddesindeki kıdem tazminatı üst sınırının iptali istemini reddetti. Kıdem tazminatı hesaplarında tavan uygulaması aynen sürüyor.",
+   "kaynak": {
+    "ad": "Resmî Gazete 30.11.2026 · AYM E: 2025/149, K: 2026/159",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf"
+   }
+  },
   {
    "id": "yd-2026-4",
    "tarih": "2026-11-24",
