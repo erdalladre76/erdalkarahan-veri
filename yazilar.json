@@ -1,6 +1,114 @@
 {
  "yazilar": [
   {
+   "slug": "gecikme-zammi-yuzde-3-2-tecil-faizi-yuzde-29-hesap-ornegi-kasim-2026",
+   "baslik": "Gecikme Zammı Aylık %3,2’ye, Tecil Faizi Yıllık %29’a İndi: Dönemi Bölünen Borçta Hesap ve Kayıt",
+   "ozet": "27 Kasım 2026 tarihli Resmî Gazete ile 6183 sayılı Kanun’daki gecikme zammı aylık %3,7’den %3,2’ye, tecil faizi yıllık %39’dan %29’a indirildi. Yeni oranın hangi günden işlediğini, gecikme faizi ve pişmanlık zammına etkisini, iki oranlı örnek hesabı ve ödeme kaydını derledik.",
+   "tarih": "2026-11-30",
+   "etiketler": [
+    "Gecikme zammı",
+    "Tecil faizi",
+    "Pişmanlık zammı",
+    "6183",
+    "Muhasebe kaydı"
+   ],
+   "bolumler": [
+    {
+     "baslik": "NE DEĞİŞTİ?",
+     "paragraflar": [
+      "26 Kasım 2026 tarihli ve 12028 sayılı Cumhurbaşkanı Kararı, 27 Kasım 2026 tarihli ve 33443 sayılı Resmî Gazete’de yayımlandı. Karar ile 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 51. maddesindeki gecikme zammı oranı, her ay için ayrı ayrı uygulanmak üzere %3,2 olarak belirlendi. Kararda ayrı bir yürürlük tarihi bulunmadığından oran yayım tarihi olan 27.11.2026’dan itibaren uygulanır.",
+      "Aynı gün yayımlanan Tahsilat Genel Tebliği (Seri: C Sıra No: 10) ile 6183 sayılı Kanun’un 48. maddesine göre yapılan tecillerde uygulanan tecil faizi yıllık %39’dan %29’a indirildi.",
+      "Bir önceki oran (%3,7) 13.11.2025’ten beri uygulanıyordu (10556 sayılı Cumhurbaşkanı Kararı). Ondan önce, 21.05.2024–12.11.2025 arasında oran %4,5 idi."
+     ]
+    },
+    {
+     "baslik": "HANGİ ORANLAR BİRLİKTE DEĞİŞİR?",
+     "liste": [
+      "Gecikme zammı (6183 md. 51): vadesinde ödenmeyen vergi, SGK dışındaki kamu alacakları ve 6183’e göre takip edilen diğer alacaklar için aylık %3,2.",
+      "Gecikme faizi (VUK md. 112): oran 6183’teki gecikme zammı oranına bağlı olduğu için aylık %3,2.",
+      "Pişmanlık zammı (VUK md. 371): gecikme zammı oranına bağlı; her ay ve ay kesri için %3,2.",
+      "Tecil faizi (6183 md. 48): 27.11.2026’dan itibaren yapılacak tecil başvurularında yıllık %29.",
+      "SGK prim borçlarına uygulanan gecikme cezası ve gecikme zammı 5510 sayılı Kanun’un 89. maddesine göre ayrıca belirlenir; bu karar SGK’nın aylık ilan ettiği oranları doğrudan değiştirmez."
+     ]
+    },
+    {
+     "baslik": "ESKİ BORÇTA ORAN NASIL UYGULANIR?",
+     "paragraflar": [
+      "Yeni oran geriye yürümez. 27.11.2026’dan önce vadesi gelmiş bir borçta gecikme zammı, vade tarihinden 26.11.2026’ya kadar olan süre için %3,7, 27.11.2026’dan ödeme gününe kadar olan süre için %3,2 ile hesaplanır. Daha önce tahakkuk ettirilip ödenmiş zamlar yeniden hesaplanmaz ve iade edilmez."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK HESAP: GECİKME ZAMMI",
+     "paragraflar": [
+      "Örnek: Vadesi 20.08.2026 olan 100.000 TL vergi borcu 15.12.2026’da ödeniyor. 27.11.2026 öncesi süre %3,7, sonrası %3,2 ile hesaplanır; tam aylar için aylık oran, ay kesirleri için günlük oran (aylık oranın 1/30’u) kullanılır."
+     ],
+     "liste": [
+      "20.08.2026–20.11.2026 arası 3 tam ay: 100.000 × %3,7 × 3 = 11.100,00 TL",
+      "20.11.2026–27.11.2026 arası 7 gün: 100.000 × %3,7 / 30 × 7 = 863,33 TL",
+      "27.11.2026–15.12.2026 arası 18 gün: 100.000 × %3,2 / 30 × 18 = 1.920,00 TL",
+      "Toplam gecikme zammı: 13.883,33 TL (oran değişmeseydi 14.183,33 TL olacaktı)",
+      "Ödeme gününde İnternet Vergi Dairesi’nin hesapladığı tutar esas alınır; gün sayımı farkından doğan küçük farklar olabilir."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK HESAP: TECİL FAİZİ",
+     "paragraflar": [
+      "Basitleştirilmiş örnek: 120.000 TL vergi borcu için 27.11.2026’dan sonra tecil başvurusu yapılıyor ve borç 30, 60 ve 90 gün vadeli üç eşit taksitle (40.000 TL) tecil ediliyor. Her taksit, tecil tarihinden kendi vadesine kadar geçen gün için faizlendirilir (toplam 30 + 60 + 90 = 180 gün)."
+     ],
+     "liste": [
+      "Yeni oranla: 40.000 × %29 × 180 / 365 = 5.720,55 TL",
+      "Eski oranla (%39) aynı borç: 7.693,15 TL",
+      "Başvuru tarihine kadar geçen süre için gecikme zammı ayrıca hesaplanır; tecil faizi başvurudan sonraki süreye uygulanır.",
+      "27.11.2026’dan önce yapılmış ve henüz sonuçlanmamış başvurularda 27.11.2026’ya kadarki süre için eski oran, sonrası için %29 uygulanır. Önceden tecil edilip şartlarına uygun ödenen borçların kalan taksitleri için Tahsilat Genel Tebliği (Seri: A Sıra No: 1) açıklamalarına bakılmalıdır."
+     ]
+    },
+    {
+     "baslik": "MUHASEBE KAYDI",
+     "paragraflar": [
+      "Gecikme zammı örneğindeki borç daha önce 360 hesabına alınmışsa ödeme günü kaydı:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "360 Ödenecek Vergi ve Fonlar",
+       "100.000,00",
+       ""
+      ],
+      [
+       "689 Diğer Olağandışı Gider ve Zararlar (gecikme zammı, KKEG)",
+       "13.883,33",
+       ""
+      ],
+      [
+       "102 Bankalar",
+       "",
+       "113.883,33"
+      ]
+     ]
+    },
+    {
+     "baslik": "VERGİSEL SONUÇ VE DİKKAT EDİLECEKLER",
+     "liste": [
+      "Gecikme zammı ve gecikme faizi, kurumlar vergisinde KVK md. 11/1-d, gelir vergisinde GVK md. 41/7 gereği kanunen kabul edilmeyen giderdir; beyannamede matraha eklenir.",
+      "Tecil faizinin gider yazılıp yazılamayacağı, tecil edilen borcun türüne göre değerlendirilir; işlem öncesinde borcun niteliğini kontrol edin.",
+      "Pişmanlıkla verilecek beyannamelerde zam, vade tarihinden ödeme tarihine kadar dönemlere bölünerek hesaplanır; 27.11.2026 öncesi süreler için %3,7 uygulanmaya devam eder.",
+      "Taksitlendirme planlayan mükellefler için faiz yükü yaklaşık dörtte bir oranında azalmıştır; bekleyen borçlar için tecil başvurusu yeniden değerlendirilebilir.",
+      "Sitedeki gecikme zammı ve geç beyan hesaplayıcıları yeni oranı 27.11.2026’dan itibaren kullanır."
+     ]
+    }
+   ],
+   "kaynaklar": [
+    "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf",
+    "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-22.htm",
+    "https://www.alomaliye.com/2026/11/27/gecikme-zammi-yuzde-3-2-oldu/",
+    "https://www.alomaliye.com/2026/11/27/tahsilat-genel-tebligi-seric-sira-no10-tecil-faizi/"
+   ]
+  },
+  {
    "slug": "vergi-borclulari-listesi-597-teblig-20-kasim-2026-son-gun",
    "baslik": "Vergi Borçluları Listesi Aralık’ta Açıklanıyor: 20 Kasım’a Kadar Ne Yapılmalı?",
    "ozet": "597 sıra numaralı VUK Genel Tebliği ile bir vergi dairesine 5 milyon TL ve üzeri borcu olan mükellefler Aralık 2026’da açıklanacak. Listeye girmemek için esas tarih 20 Kasım 2026. Kimin kapsama girdiğini, hangi borçların listeye alınmadığını, örnek gecikme zammı hesabını ve ödeme kaydını derledik.",
@@ -62,7 +170,7 @@
     {
      "baslik": "ÖRNEK HESAP: GECİKME ZAMMI",
      "paragraflar": [
-      "Kasım 2025 dönemine ait 1.000.000 TL KDV, son ödeme günü olan 29.12.2025’te ödenmemiş; borç 20.11.2026’da ödeniyor. Bu dönemin tamamında 6183 sayılı Kanun’a göre aylık gecikme zammı oranı %3,7’dir (13.11.2025’ten beri). Tam aylar için aylık oran, ay kesirleri için günlük (aylık oranın 1/30’u) hesap yapılır."
+      "Kasım 2025 dönemine ait 1.000.000 TL KDV, son ödeme günü olan 29.12.2025’te ödenmemiş; borç 20.11.2026’da ödeniyor. Bu dönemin tamamında 6183 sayılı Kanun’a göre aylık gecikme zammı oranı %3,7’dir (13.11.2025’ten beri). Tam aylar için aylık oran, ay kesirleri için günlük (aylık oranın 1/30’u) hesap yapılır. (Not: 27.11.2026’dan itibaren oran aylık %3,2’dir; bu örnekteki ödeme o tarihten önce yapıldığı için hesap değişmez.)"
      ],
      "liste": [
       "29.12.2025–29.10.2026 arası 10 tam ay: 1.000.000 × %3,7 × 10 = 370.000,00 TL",

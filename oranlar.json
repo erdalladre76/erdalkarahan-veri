@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-12",
+ "guncelleme": "2026-11-30",
  "aciklama": "Resmî oran ve tutarlar değiştiğinde yalnızca bu dosyayı (ve gerekirse cezalar.json, beyan_vergi.json, sgk_formlar.json, yazilar.json) güncelleyin; site yeni değerleri otomatik kullanır.",
  "kidemTavan": [
   {
@@ -41,6 +41,10 @@
   {
    "bas": "2025-11-13",
    "oran": 3.7
+  },
+  {
+   "bas": "2026-11-27",
+   "oran": 3.2
   }
  ],
  "kira": [
@@ -267,12 +271,38 @@
     ]
    ],
    "note": "Ödenen geçici vergi yıllık gelir/kurumlar vergisinden mahsup edilir. 2025–2027’de enflasyon düzeltmesi yapılmaz (7571 s. Kanun); amortismana tabi varlıklar için VUK mük. 298/Ç yeniden değerlemesi isteğe bağlıdır. Dönem sonu kontrol listesi: Excel bölümünde."
+  },
+  "gz": {
+   "t": "Gecikme zammı ve faizler",
+   "rows": [
+    [
+     "Gecikme zammı (27.11.2026’dan)",
+     "Aylık %3,2"
+    ],
+    [
+     "Gecikme faizi",
+     "Aylık %3,2"
+    ],
+    [
+     "Pişmanlık zammı",
+     "Aylık %3,2"
+    ],
+    [
+     "Tecil faizi (27.11.2026’dan)",
+     "Yıllık %29"
+    ],
+    [
+     "13.11.2025–26.11.2026 arası",
+     "Aylık %3,7 · tecil yıllık %39"
+    ]
+   ],
+   "note": "CBK 12028 (RG 27.11.2026/33443) ve Tahsilat Genel Tebliği Seri: C Sıra No: 10. 27.11.2026’dan önceki süreler eski oranla, sonrası yeni oranla hesaplanır."
   }
  },
  "gecbeyan": {
   "aciklama": "Geç beyan / beyanname vermeme cezası hesaplayıcısı (#gecbeyan) ve rapor parası (#h-raporparasi) için. gz: aylık gecikme ve pişmanlık zammı (%); asgari: brüt asgari ücret (SGK idari para cezası ve rapor parası hesabı); usul: VUK 352 genel usulsüzlük cezaları [ad, 1. derece, 2. derece] sırası sabit (sermaye şirketleri, 1. sınıf, 2. sınıf, diğer beyanname veren, basit usul, muaf esnaf); hol: son günü kaydıran resmî tatiller (YYYY-AA-GG; tam gün); ext: GİB süre uzatmaları {'tur|YYYY-AA':'YYYY-AA-GG'} tur: kdv, kdv2, mv (muhtasar vergi), ms (muhtasar SGK belge), dv, kon, tp, gek, gec, gv, kv.",
-  "guncelleme": "12.11.2026",
-  "gz": 3.7,
+  "guncelleme": "30.11.2026",
+  "gz": 3.2,
   "asgari": 33030,
   "usul": [
    [
