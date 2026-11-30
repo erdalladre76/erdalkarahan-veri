@@ -1,6 +1,250 @@
 {
  "yazilar": [
   {
+   "slug": "nakdi-sermaye-artirimi-faiz-indirimi-ymm-raporu-muhasebe-kaydi-2026",
+   "baslik": "Nakdi Sermaye Artırımı A’dan Z’ye: Ticaret Sicili, Ödeme, Faiz İndirimi, YMM Raporu ve Muhasebe Fişleri",
+   "ozet": "Limited ya da anonim şirkette nakit sermaye artırdınız, tescil de çıktı. Şimdi ne olacak? Paranın ne zaman ve nasıl yatırılacağını, ticaret sicilinin hangi belgeleri istediğini, kurumlar vergisinden düşülen nakdi sermaye faiz indirimini, YMM raporunun hangi tutarda gerektiğini ve muhasebe fişlerini 1 milyon TL’lik bir örnek üzerinden anlattık.",
+   "tarih": "2026-11-30",
+   "etiketler": [
+    "Sermaye artırımı",
+    "Nakdi sermaye faiz indirimi",
+    "YMM tasdik raporu",
+    "Limited şirket",
+    "Anonim şirket",
+    "Muhasebe kaydı"
+   ],
+   "bolumler": [
+    {
+     "baslik": "ÖNCE KISA CEVAP",
+     "paragraflar": [
+      "Nakdi sermaye artırımının kendisi için YMM raporu gerekmiyor. YMM raporu, bu artırım yüzünden kurumlar vergisi beyannamesinde “nakdi sermaye faiz indirimi” kullandığınızda ve bu indirim belli bir tutarı aştığında gündeme geliyor.",
+      "Tescil çıktıktan sonra yapılacak işler aslında üç tane: ortakların taahhüt ettiği parayı şirketin banka hesabına yatırması, muhasebe kayıtlarının doğru açılması ve yıl sonunda faiz indiriminin hesaplanıp beyannamede kullanılması. Aşağıda hepsini bir örnek şirket üzerinden sırayla anlattık."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK ŞİRKETİMİZ",
+     "paragraflar": [
+      "Yazı boyunca aynı örneği kullanacağız: Sermayesi 500.000 TL olan bir limited şirket, sermayesini nakden 1.000.000 TL artırarak 1.500.000 TL’ye çıkarıyor. Artırım 10 Mart 2026’da tescil ediliyor. Ortaklar 400.000 TL’yi 20 Mart 2026’da, kalan 600.000 TL’yi 5 Eylül 2026’da şirketin banka hesabına yatırıyor. Şirket takvim yılına göre kurumlar vergisi mükellefi."
+     ]
+    },
+    {
+     "baslik": "1. ADIM: KARAR VE TİCARET SİCİLİ",
+     "paragraflar": [
+      "Sermaye artırımı bir esas sözleşme değişikliğidir. Limited şirkette genel kurul, anonim şirkette (esas sermaye sisteminde) yine genel kurul karar alır. Ardından MERSİS üzerinden ticaret sicili müdürlüğüne başvurulur.",
+      "Sicil müdürlüklerinin belge listeleri küçük farklarla birbirine benziyor. Limited şirket için genelde istenenler şunlar:"
+     ],
+     "liste": [
+      "Dilekçe ve noter onaylı genel kurul kararı (kararı MERSİS’te bütün ortaklar e-imzayla aldıysa ya da elektronik toplantı doğrulama kodu varsa noter gerekmeyebilir).",
+      "Tadil metni: sermaye maddesinin eski ve yeni hâli.",
+      "Müdür(ler)in sermaye artırımı beyanı ve hazır bulunanlar listesi.",
+      "Mevcut sermayenin ödendiğini gösteren SMMM ya da YMM raporu (denetime tabi şirkette denetçi raporu). Eski sermaye ödenmeden yeni artırım yapılamaz.",
+      "Rekabet Kurumu payının ödendiğini gösteren belge: artırılan tutarın on binde dördü. Örneğimizde 1.000.000 × 0,0004 = 400 TL. Bu ödeme yapılmadan sicil tescil yapmaz.",
+      "Anonim şirkette bunlara ek olarak yönetim kurulu beyanı, iştirak taahhütnamesi, gerekirse Bakanlık temsilcisi yazısı ve artırılan sermayenin en az dörtte birinin bankada bloke edildiğini gösteren banka mektubu ile dekont istenir."
+     ]
+    },
+    {
+     "baslik": "2. ADIM: PARA NE ZAMAN YATIRILACAK?",
+     "paragraflar": [
+      "Burada limited ve anonim şirket ayrılıyor.",
+      "Anonim şirkette nakden artırılan sermayenin en az %25’i tescilden önce şirket adına bankaya yatırılıp bloke edilir. Kalanı tescilden sonraki 24 ay içinde ödenir.",
+      "Limited şirkette 2018’de 7099 sayılı Kanun’la yapılan değişiklikten beri tescilden önce para yatırma şartı yok. Bu yüzden sicil, limited şirketin artırımında banka blokaj mektubu istemiyor. Kalan tutar uygulamada tescilden sonraki 24 ay içinde ödeniyor. Ama faiz indirimi paranın yattığı aydan başladığı için parayı erken yatırmak şirketin lehine.",
+      "Ortak parasını zamanında yatırmazsa şirket ortağa karşı dava açıp ödemeyi ve zararını isteyebilir. Ödenmeyen nakit sermayeye tescil tarihinden itibaren temerrüt faizi de işler (TTK 128 ve 129)."
+     ]
+    },
+    {
+     "baslik": "PARA NEDEN BANKADAN YATIRILMALI?",
+     "paragraflar": [
+      "Bugün zaten herkes bankadan yatırıyor ama nedenini bilmekte fayda var, çünkü iki ayrı kural bunu şart koşuyor.",
+      "Birincisi 459 sıra numaralı VUK Genel Tebliği. Şirketin ortaklarıyla yaptığı tahsilat ve ödemeler 30.000 TL’yi aşıyorsa banka ya da PTT üzerinden yapılmak zorunda. Uyulmazsa işlem tutarının %10’u kadar özel usulsüzlük cezası iki tarafa ayrı ayrı kesilebiliyor.",
+      "İkincisi faiz indirimi. İndirimden yararlanmak için nakdin şirketin banka hesabına girmiş olması gerekiyor. Ortağın parayı “kasaya koydum” diye kaydettirmesi indirimi tehlikeye sokar. Dekontta açıklama olarak “sermaye artırımı ödemesi” yazdırmak sonraki incelemelerde işinizi kolaylaştırır."
+     ]
+    },
+    {
+     "baslik": "3. ADIM: MUHASEBE FİŞLERİ",
+     "paragraflar": [
+      "Fiş 1 – Tescil günü (10.03.2026): Artırım tescil edildiği gün sermaye borcunu açıyoruz. 501 Ödenmemiş Sermaye hesabı eksi değerli bir hesaptır, bilançoda 500’ün altında indirim olarak görünür."
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "501 Ödenmemiş Sermaye (-)",
+       "1.000.000,00",
+       ""
+      ],
+      [
+       "500 Sermaye",
+       "",
+       "1.000.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "Fiş 2 – İlk ödeme (20.03.2026): Ortaklar 400.000 TL yatırdı."
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "102 Bankalar",
+       "400.000,00",
+       ""
+      ],
+      [
+       "501 Ödenmemiş Sermaye (-)",
+       "",
+       "400.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "Fiş 3 – İkinci ödeme (05.09.2026): Kalan 600.000 TL yatırıldı. Bu kayıttan sonra 501’in bakiyesi sıfırlanır, bilançoda ödenmiş sermaye 1.500.000 TL görünür."
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "102 Bankalar",
+       "600.000,00",
+       ""
+      ],
+      [
+       "501 Ödenmemiş Sermaye (-)",
+       "",
+       "600.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "Fiş 4 – Rekabet Kurumu payı ve tescil masrafları: Rekabet payı, sicil harcı, ilan ve noter gibi sermaye artırımı masrafları örgütlenme gideri sayılır. Kurumlar vergisi mükellefi bunları ya doğrudan gider yazar ya da 262 Kuruluş ve Örgütlenme Giderleri hesabında toplayıp beş yılda eşit itfa eder. Seçtiğiniz yolu her yıl aynı şekilde uygulayın. Doğrudan gider yazarsanız kayıt şöyle:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "770 Genel Yönetim Giderleri (Rekabet Kurumu payı)",
+       "400,00",
+       ""
+      ],
+      [
+       "102 Bankalar",
+       "",
+       "400,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "Para tescilden önce gelirse: Ortaklar parayı karar alınmadan ya da tescil çıkmadan yatırdıysa bu tutar sermaye avansıdır. Faiz indirimini kaybetmemek için avansı 331 Ortaklara Borçlar hesabında değil, 529 Diğer Sermaye Yedekleri hesabında izleyin ve artırımı aynı yıl içinde tescil ettirin. Önce 102 borç / 529 alacak, tescil günü 529 borç / 500 alacak kaydı yapılır."
+     ]
+    },
+    {
+     "baslik": "4. ADIM: NAKDİ SERMAYE FAİZ İNDİRİMİ NASIL HESAPLANIR?",
+     "paragraflar": [
+      "Kurumlar Vergisi Kanunu’nun 10/1-ı maddesi, nakit olarak artırılıp fiilen ödenen sermayeye “sanki bu parayı bankadan kredi alsaydınız ne kadar faiz öderdiniz” mantığıyla bir indirim tanıyor. Formül şu:",
+      "İndirim = Ödenen nakit sermaye × TCMB oranı × %50 × (paranın yattığı aydan yıl sonuna kalan ay ÷ 12)",
+      "TCMB oranı, Merkez Bankası’nın bankaların açtığı TL ticari kredilere uygulanan ağırlıklı yıllık ortalama faiz oranıdır. Her yıl için yıl sonunda açıklanan en son oran kullanılır. 2025 hesap dönemi için kullanılan oran %45,34 idi. 2026 oranı yıl sonunda belli olacak; aşağıdaki örnekte yalnızca hesabı göstermek için %45,34 kullandık.",
+      "Paranın yattığı ay tam ay sayılır. Yani 20 Mart’ta yatan para için mart da hesaba girer."
+     ],
+     "liste": [
+      "20.03.2026’da yatan 400.000 TL (mart–aralık 10 ay): 400.000 × %45,34 × %50 × 10/12 = 75.566,67 TL",
+      "05.09.2026’da yatan 600.000 TL (eylül–aralık 4 ay): 600.000 × %45,34 × %50 × 4/12 = 45.340,00 TL",
+      "2026 yılı toplam indirim: 120.906,67 TL. %25 kurumlar vergisi oranıyla bu, yaklaşık 30.226,67 TL daha az vergi demek.",
+      "2027’de para bütün yıl şirkette olduğu için: 1.000.000 × %45,34 × %50 = 226.700,00 TL (aynı oranla)."
+     ]
+    },
+    {
+     "baslik": "FAİZ İNDİRİMİNDE DİKKAT EDİLECEKLER",
+     "liste": [
+      "İndirim, artırımın tescil edildiği yıl dahil toplam 5 hesap döneminde kullanılır. Örneğimizde 2026–2030 yılları.",
+      "Kâr yetersiz kalırsa kullanılamayan tutar sonraki yıllara devreder. Devreden tutar endekslenmez.",
+      "Ortak sermayeyi şirketten borç aldığı parayla ödediyse ya da para ortaklardan veya ilişkili kişilerden alınan borçla karşılandıysa o kısım için indirim yok.",
+      "Birleşme, devir, bölünme ile yedeklerin ve kârın sermayeye eklenmesinden doğan artışlar nakdi artırım sayılmaz.",
+      "Sonradan sermaye azaltırsanız azaltılan kısım için indirim, azaltımın tescilini izleyen aydan itibaren kesilir.",
+      "Banka, finans, sigorta şirketleri ve kamu iktisadi teşebbüsleri bu indirimden yararlanamaz.",
+      "Yurt dışından getirilen nakitle yapılan artırımda %50 yerine %75 uygulanır.",
+      "Yurt içi asgari kurumlar vergisi hesabında bu indirim matrahtan düşülemez. Yani kârınız düşükse ve asgari vergi devreye giriyorsa indirimin faydası azalabilir.",
+      "Geçici vergide TCMB oranı yıl sonunda açıklandığı için indirim uygulamada 4. dönemde kullanılır.",
+      "İndirim için ayrı bir muhasebe kaydı yapılmaz. Hesaplama kurumlar vergisi beyannamesinde yapılır, banka onaylı hesap özetini ve hesaplama tablosunu dosyanızda saklayın."
+     ]
+    },
+    {
+     "baslik": "5. ADIM: YMM TASDİK RAPORU NE ZAMAN GEREKİR?",
+     "paragraflar": [
+      "30 Aralık 2025 tarihli Resmî Gazete’de yayımlanan 49 sıra numaralı SMMM ve YMM Kanunu Genel Tebliği, bazı kurumlar vergisi istisna ve indirimlerini YMM tasdikine bağladı. Nakdi sermaye faiz indirimi de listede var. Kural 2025 hesap döneminden itibaren uygulanıyor.",
+      "Önemli olan nokta şu: sınır artırılan sermayeye değil, beyannamede kullanılan indirim tutarına bakıyor."
+     ],
+     "liste": [
+      "Nakdi sermaye faiz indirimi tek başına 500.000 TL’yi aşarsa YMM raporu gerekir.",
+      "Tek başına aşmasa bile beyannamedeki istisna ve indirimlerin toplamı 1.000.000 TL’yi aşarsa hepsi için YMM raporu gerekir.",
+      "Bu tutarlar sonraki yıllarda yeniden değerleme oranının yarısı kadar artırılır. 2026 hesap dönemi için güncel tutarı beyan öncesi kontrol edin.",
+      "Rapor beyannameyle birlikte ya da beyanname süresinin bittiği günden sonraki iki ay içinde elektronik olarak verilir.",
+      "Rapor verilmezse vergi dairesi 60 gün ek süre verir. Bu sürede de verilmezse indirim kullanılamaz, vergi farkı tarh edilir ve ayrıca özel usulsüzlük cezası kesilir.",
+      "Tam tasdik sözleşmesi olan şirket ayrı rapor vermez, tam tasdik raporunda bu indirim için ayrı bölüm açılır."
+     ]
+    },
+    {
+     "baslik": "ÖRNEĞİMİZDE YMM RAPORU GEREKİR Mİ?",
+     "paragraflar": [
+      "Hayır. 2026’da indirim 120.906,67 TL, 2027’de 226.700 TL çıkıyor. İkisi de 500.000 TL’nin altında. Şirketin başka istisna ve indirimi yoksa YMM raporu gerekmez. Başka istisnalar da varsa (ör. iştirak kazancı istisnası, Ar-Ge indirimi) toplamın 1.000.000 TL’yi geçip geçmediğine bakın.",
+      "Kabaca bir fikir vermesi için: 2025 oranıyla, bütün yıl şirkette kalan yaklaşık 2,2 milyon TL’yi aşan bir nakdi artırımda indirim tek başına 500.000 TL’yi geçer. Bu büyüklükteki artırımlarda YMM ile baştan konuşmak gerekir."
+     ]
+    },
+    {
+     "baslik": "KONTROL LİSTESİ",
+     "liste": [
+      "Mevcut sermaye tamamen ödendi mi, bunu gösteren SMMM/YMM raporu hazır mı?",
+      "Rekabet Kurumu payı (artırılan tutarın on binde dördü) ödendi mi?",
+      "Anonim şirketse artırılan tutarın en az %25’i tescilden önce bankada bloke edildi mi?",
+      "Tescil günü 501/500 kaydı açıldı mı?",
+      "Ortakların ödemesi bankadan, şirket hesabına ve açıklamalı yapıldı mı?",
+      "Para tescilden önce geldiyse 529’da mı izleniyor?",
+      "Ödeme tarihleri ve tutarları faiz indirimi tablosuna işlendi mi?",
+      "Yıl sonunda indirim tutarı ve diğer istisnalarla toplamı YMM sınırlarına göre kontrol edildi mi?"
+     ]
+    }
+   ],
+   "kaynaklar": [
+    "https://www.btso.org.tr/hizmetler/tum-hizmetler/hizmet-detay/96/ticaret-sicili-tescil-islemleri/limited-sirket/sermaye-artirimi",
+    "https://www.btso.org.tr/hizmetler/tum-hizmetler/hizmet-detay/79/ticaret-sicili-tescil-islemleri/anonim-sirket/sermaye-artirimi",
+    "https://tbbdergisi.barobirlik.org.tr/m2019-143-1862",
+    "https://rekabet.gov.tr/Dosya/teblig-2017-4-degisiklik-20241001102546454.pdf",
+    "https://www.alomaliye.com/2016/03/04/kurumlar-vergisi-genel-tebligi-seri-no-9/",
+    "https://www.pwc.com.tr/tr/Hizmetlerimiz/vergi/vergi-bultenleri/2026/nakit-sermaye-artirimi-faiz-indiriminde-oran.pdf",
+    "https://www.alomaliye.com/2026/01/26/nakit-sermaye-faiz-indiriminde-temel-ilkeler/",
+    "https://tr.andersen.com/tr/images/pdf/and_03-indirim-ve-istisnalarin-ymm-tarafindan-tasdik-zorunlulugu.pdf",
+    "https://www.alomaliye.com/2025/12/30/istisna-ve-indirimler-icin-ymm-tasdik-raporu-zorunlulugu/",
+    "https://kpmgvergi.com/blog/yurt-ici-asgari-kurumlar-vergisi-uygulamasi/1331",
+    "https://kpmgvergi.com/yayinlar/mali-bultenler/vergi/tahsilat-ve-odemelerde-tevsik-siniri-7000tlden-30000tlye-cikarilmistir/2888"
+   ],
+   "dogrulanmadi": [
+    "Kanun metinleri (TTK, KVK) mevzuat.gov.tr’ye erişilemediği için metni aktaran ikincil kaynaklardan (TBB Dergisi, Seri 9 Tebliğ yansıması, Big4 sirkülerleri) okundu.",
+    "Limited şirket sermaye artırımında kalan tutarın 24 ay içinde ödenmesi TTK 585 ve 590 yollamasına dayanan yaygın uygulamadır; Bakanlığın bunu artırım için açıkça yazan bir metni bulunamadı.",
+    "Örnekteki %45,34 oranı 2025 hesap dönemi oranıdır; 2026 oranı yazı tarihinde açıklanmamıştı.",
+    "49 sayılı Tebliğ’deki tutarların 2026 hesap dönemi için güncellenmiş hâli yazı tarihinde doğrulanamadı.",
+    "Rekabet Kurumu payının 262/770 ayrımına girdiği açık bir kaynakla değil, örgütlenme giderlerine ilişkin genel kurala göre yazıldı. Hesap kodları yaygın uygulamaya göredir."
+   ]
+  },
+  {
    "slug": "gecikme-zammi-yuzde-3-2-tecil-faizi-yuzde-29-hesap-ornegi-kasim-2026",
    "baslik": "Gecikme Zammı Aylık %3,2’ye, Tecil Faizi Yıllık %29’a İndi: Dönemi Bölünen Borçta Hesap ve Kayıt",
    "ozet": "27 Kasım 2026 tarihli Resmî Gazete ile 6183 sayılı Kanun’daki gecikme zammı aylık %3,7’den %3,2’ye, tecil faizi yıllık %39’dan %29’a indirildi. Yeni oranın hangi günden işlediğini, gecikme faizi ve pişmanlık zammına etkisini, iki oranlı örnek hesabı ve ödeme kaydını derledik.",
