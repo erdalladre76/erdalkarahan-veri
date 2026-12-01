@@ -1,6 +1,6 @@
 {
   "aciklama": "Şirket işlemleri sihirbazında il seçilince gösterilen ticaret sicili müdürlüğü uygulama notları. Her il için: oda (müdürlüğün bağlı olduğu oda), metin (o ile özgü kurallar, 1-4 cümle), kaynak (resmî oda/müdürlük sayfası), tarih (okunduğu gün). Sadece resmî kaynakta okunan bilgi yazılır.",
-  "guncelleme": "2026-11-27",
+  "guncelleme": "2026-12-01",
   "sira": [],
   "iller": {
     "İstanbul": {
@@ -35,10 +35,9 @@
     },
     "İzmir": {
       "oda": "İzmir Ticaret Odası (İZTO)",
-      "metin": "",
-      "kaynak": "https://www.izto.org.tr/tr/tg/limited-sirketler",
-      "tarih": "2026-11-12",
-      "deneme": 1
+      "metin": "İzmir Ticaret Sicili Müdürlüğü İZTO bünyesindedir ve tüm tescil başvuruları randevuyla yapılır; randevu odanın e-portalından (eportal.izto.org.tr) alınır, kuruluş ve diğer tescil işlemleri için ayrı randevu türleri vardır. Randevu doğru şirket ve doğru işlem için alınmalıdır; başka şirket ya da işlem için alınan randevuyla işlem yapılmaz. Müdürlükte sıra numarası yalnızca Randevu Takip Numarasıyla ve randevu saat aralığında alınır; iade edilen başvuruda aynı randevu kayıt numarasıyla yeni randevu oluşturulur. Ticaret sicili dilekçesi de aynı portalda çevrim içi hazırlanabilir.",
+      "kaynak": "https://eportal.izto.org.tr/web/tescil_randevu_bilgi.aspx",
+      "tarih": "2026-12-01"
     },
     "Kocaeli": {
       "oda": "Kocaeli Ticaret Odası (KOTO)",
@@ -48,10 +47,9 @@
     },
     "Konya": {
       "oda": "Konya Ticaret Odası (KTO)",
-      "metin": "",
-      "kaynak": "https://www.kto.org.tr",
-      "tarih": "2026-11-12",
-      "deneme": 1
+      "metin": "Konya Ticaret Sicili Müdürlüğü KTO bünyesindedir. Firma yetkilisi MERSİS’e kendi hesabıyla girdiğinde şirketi görünmüyorsa durum mersis@kto.org.tr adresine e-postayla bildirilir. İstenirse MERSİS girişi müdürlükçe mükellef adına ücret karşılığı yapılabilir; tescilde KTO sitesindeki belge listesinde yazanlar dışında belge istenmez.",
+      "kaynak": "https://www.kto.org.tr/sss/stsicil",
+      "tarih": "2026-12-01"
     },
     "Adana": {
       "oda": "Adana Ticaret Odası (ATO)",
@@ -86,11 +84,10 @@
       "deneme": 1
     },
     "Tekirdağ": {
-      "oda": "Tekirdağ Ticaret ve Sanayi Odası (TSO)",
-      "metin": "",
-      "kaynak": "https://tekirdagtso.org.tr/",
-      "tarih": "2026-11-26",
-      "deneme": 2
+      "oda": "Tekirdağ Ticaret ve Sanayi Odası (Tekirdağ TSO)",
+      "metin": "Tekirdağ Ticaret Sicili Müdürlüğü Tekirdağ TSO bünyesindedir. Odanın belge listelerine göre dilekçe şirket müdür(ler)ince imzalanır ve ekindeki belgelerin listesini içerir. Şube açılışı gibi oda kaydı gerektiren işlemlerde Oda Kayıt Beyannamesi A3 boyutunda yazdırılarak verilir.",
+      "kaynak": "https://tekirdagtso.org.tr/Sayfalar/Detay/689a974c-352e-4c4d-bbbd-3e1e7eef54b2",
+      "tarih": "2026-12-01"
     },
     "Sakarya": {
       "oda": "Sakarya Ticaret ve Sanayi Odası (SATSO)",
@@ -138,10 +135,9 @@
     },
     "Balıkesir": {
       "oda": "Balıkesir Ticaret Odası (BATO)",
-      "metin": "",
-      "kaynak": "https://www.bato.org.tr/oda-islemleri/ticaret-sicil",
-      "tarih": "2026-11-27",
-      "deneme": 2
+      "metin": "Balıkesir merkezde sicil işlemleri BATO bünyesinde yürür; Bandırma ve Edremit gibi ilçelerin kendi ticaret odası ve sicil müdürlüğü vardır. Bandırma Ticaret Odası müdür atama, adres değişikliği, hisse devri ve sermaye artırımında MERSİS başvurusu ve dilekçeye ek olarak ayrı bir oda değişiklik dilekçesi ister; hisse devrinde pay defterinin ilgili sayfalarının fotokopisi verilir, sermaye artırımı raporunda özvarlık rakamla yazılıp hesaplama tablosu eklenir. Edremit Ticaret Odası’nda randevu telefonla alınır.",
+      "kaynak": "https://www.bandirmaticaretodasi.org/tr/limited-sirket",
+      "tarih": "2026-12-01"
     },
     "Diyarbakır": {
       "oda": "Diyarbakır Ticaret ve Sanayi Odası (DTSO)",
@@ -272,10 +268,9 @@
     },
     "Çanakkale": {
       "oda": "Çanakkale Ticaret ve Sanayi Odası (ÇTSO)",
-      "metin": "",
-      "kaynak": "https://www.canakkaletso.org.tr/TicaretSicil/tabid/16867/Default.aspx",
-      "tarih": "2026-11-27",
-      "deneme": 2
+      "metin": "Biga ilçesindeki şirketlerin sicil işlemleri Biga Ticaret ve Sanayi Odası bünyesindeki ayrı müdürlükte yürür; oda, tescilden önce sicil birimiyle e-postayla iletişime geçilmesini ister ve tescil dilekçesi MERSİS başvurusuna yüklenir. Biga’da müdür değişikliğinde imza beyannamesi müdürlükte hazırlanır; hisse devrine ilişkin genel kurul kararında noterin adı, tarihi ve yevmiye numarası yer almalı, yeni ortak hazirun listesinde imzalamalıdır. Sermaye artırımında mali müşavir raporlarıyla birlikte mali müşavirin oda belgesinin aslı istenir.",
+      "kaynak": "https://www.bigatso.org.tr/tr/sayfa/tescil-islemleri",
+      "tarih": "2026-12-01"
     },
     "Edirne": {
       "oda": "Edirne Ticaret ve Sanayi Odası (ETSO)",
@@ -404,10 +399,9 @@
     },
     "Şırnak": {
       "oda": "Şırnak Ticaret ve Sanayi Odası (Şırnak TSO)",
-      "metin": "",
-      "kaynak": "https://www.sirnaktso.org.tr/tr/menu/ticaret-sicil/51",
-      "tarih": "2026-11-27",
-      "deneme": 2
+      "metin": "Şırnak Ticaret Sicili Müdürlüğü Şırnak TSO’nun Vakıfkent Mahallesi’ndeki merkez binasındadır. Odanın Silopi’de temsilciliği, İdil’de irtibat bürosu vardır; Cizre’de ise ayrı bir oda (Cizre TSO) bulunur ve kendi ticaret sicil işlemleri bölümünü yayımlar.",
+      "kaynak": "https://www.sirnaktso.org.tr/tr/menu/ilce-temsilciliklerimiz/53",
+      "tarih": "2026-12-01"
     },
     "Hakkari": {
       "oda": "Hakkari Ticaret ve Sanayi Odası (HATSO)",
