@@ -1,6 +1,17 @@
 {
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-01",
  "hap": [
+  {
+   "id": "konaklama-vergisi-1-2027",
+   "tarih": "2026-11-28",
+   "etiket": "VERGİ",
+   "baslik": "Konaklama vergisinde %1 oran 2027 sonuna kadar uzatıldı",
+   "metin": "28 Kasım 2026 tarihli Resmî Gazete’de yayımlanan 12059 sayılı Cumhurbaşkanı Kararı ile konaklama vergisinde uygulanan %1 oranın süresi 31 Aralık 2026’dan 31 Aralık 2027’ye uzatıldı. Otel, pansiyon ve benzeri tesisler 2027 yılı boyunca da konaklama bedeli üzerinden %1 vergi hesaplamaya devam edecek. Karar 1 Ocak 2027’de yürürlüğe giriyor.",
+   "kaynak": {
+    "ad": "Resmî Gazete, 28.11.2026 – CK 12059",
+    "url": "https://www.ekonomim.com/sektorler/turizm/resmi-gazetede-yayimlandi-konaklama-vergisinde-yuzde-1-donemi-uzatildi-haberi-933941"
+   }
+  },
   {
    "id": "gecikme-zammi-3-2-tecil-29",
    "tarih": "2026-11-27",
