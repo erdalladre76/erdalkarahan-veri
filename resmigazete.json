@@ -1,7 +1,33 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-11-30",
+  "guncelleme": "2026-12-01",
   "gunler": [
+    {
+      "tarih": "2026-12-01",
+      "sayi": "33447",
+      "url": "https://www.resmigazete.gov.tr/01.12.2026",
+      "ozet": "Mükellefleri doğrudan etkileyen yeni bir oran ya da yükümlülük yok; Anayasa Mahkemesi anonim şirket genel kurul kararlarının iptaline ilişkin kuralı Anayasa'ya uygun buldu, ayrıca kamu idarelerinin malî raporlamasına ilişkin Kavramsal Çerçeve yayımlandı.",
+      "maddeler": [
+        {
+          "etiket": "TİCARET",
+          "baslik": "Anonim şirkette usulsüz çağrı nedeniyle iptal davası kuralı yerinde kaldı (AYM E: 2026/62, K: 2026/211)",
+          "metin": "Bir bölge adliye mahkemesi, Türk Ticaret Kanunu'nun 446. maddesinde, çağrının usulüne göre yapılmadığını ileri süren pay sahibinin iptal davası açabilmesi için bu aykırılığın genel kurul kararının alınmasında etkili olmasını arayan kuralın iptalini istemişti. Anayasa Mahkemesi kuralı Anayasa'ya aykırı bulmadı ve itirazı reddetti; mevcut uygulama aynen sürüyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-8.pdf"
+        },
+        {
+          "etiket": "SGK",
+          "baslik": "En düşük emekli aylığı kuralına yönelik iptal davasında karar verilmedi (AYM E: 2026/29, K: 2026/194)",
+          "metin": "5510 sayılı Kanun'un ek 19. maddesindeki en düşük aylık tutarını 20.000 TL'ye çıkaran 7573 sayılı Kanun hükmünün iptali istenmişti. Tutar, 7590 sayılı Kanun'la 2026 Temmuz ödeme döneminden itibaren 23.552 TL olarak değiştirildiği için Mahkeme, konusu kalmayan istem hakkında karar verilmesine yer olmadığına hükmetti.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-4.pdf"
+        },
+        {
+          "etiket": "MUHASEBE",
+          "baslik": "Kamu idarelerinin malî raporlamasına ilişkin Kavramsal Çerçeve yayımlandı",
+          "metin": "Devlet Muhasebesi Standartları Kurulu, kamu kurum ve kuruluşlarının genel amaçlı malî raporlarının hazırlanması ve sunulmasında esas alınacak Kavramsal Çerçeve'yi yayımladı. Düzenleme kamu idarelerinin muhasebesine yöneliktir; özel sektör işletmelerinin defter ve beyan düzenini değiştirmez.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-2.pdf"
+        }
+      ]
+    },
     {
       "tarih": "2026-11-30",
       "sayi": "33446",
