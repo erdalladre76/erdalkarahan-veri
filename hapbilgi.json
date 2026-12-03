@@ -1,6 +1,29 @@
 {
- "guncelleme": "2026-12-01",
+ "guncelleme": "2026-12-03",
  "hap": [
+  {
+   "id": "tahsilat-b21-tecil-18",
+   "tarih": "2026-12-03",
+   "etiket": "VERGİ",
+   "onemli": true,
+   "baslik": "Vergi borçlarına %18 faizle 72 aya kadar taksit: başvuru 5 Şubat 2027",
+   "metin": "Vadesi 30 Kasım 2026’ya kadar gelmiş vergi dairesi borçları, 5 Şubat 2027’ye kadar başvurulursa yıllık %18 tecil faiziyle taksitlendirilebilecek. Taksit sayısı borç türüne ve mükellefin durumuna göre 36 ile 72 arasında değişiyor; ÖTV, BSMV ve 2026 geçici vergileri kapsam dışı. Hâlen ödenen teciller de 3 Aralık 2026’dan itibaren başvuru aranmadan %18 faize geçiyor.",
+   "kaynak": {
+    "ad": "Tahsilat Genel Tebliği Seri: B Sıra No: 21 (RG 03.12.2026/33449)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-4.htm"
+   }
+  },
+  {
+   "id": "kira-artis-aralik-2026",
+   "tarih": "2026-12-03",
+   "etiket": "VERGİ",
+   "baslik": "Aralık kira yenilemelerinde azami artış %31,13",
+   "metin": "TÜİK’in Kasım 2026 enflasyon verisiyle 12 aylık TÜFE ortalaması %31,13 oldu. Aralık 2026’da yenilenen konut ve işyeri kira sözleşmelerinde artış bu oranı geçemez; sözleşmede daha düşük oran varsa o uygulanır. Kasım ayında TÜFE aylık %1,11, yıllık %30,08 arttı.",
+   "kaynak": {
+    "ad": "TÜİK Tüketici Fiyat Endeksi, Kasım 2026",
+    "url": "https://www.alomaliye.com/2026/12/03/enflasyon-rakamlari-tufe-kasim-2026/"
+   }
+  },
   {
    "id": "konaklama-vergisi-1-2027",
    "tarih": "2026-11-28",
