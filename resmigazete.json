@@ -1,7 +1,24 @@
 {
  "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
- "guncelleme": "2026-12-02",
+ "guncelleme": "2026-12-03",
  "gunler": [
+  {
+   "tarih": "2026-12-03",
+   "sayi": "33449",
+   "url": "https://www.resmigazete.gov.tr/03.12.2026",
+   "ozet": "Vergi dairesine olan ve vadesi 30 Kasım 2026'ya kadar gelmiş borçlar için yıllık %18 tecil faiziyle 72 aya kadar taksitlendirme imkânı getirildi; başvuru için son gün 5 Şubat 2027.",
+   "maddeler": [
+    {
+     "etiket": "VERGİ",
+     "onemli": true,
+     "baslik": "Vergi borçlarına %18 faizle 72 aya kadar taksit: son başvuru 5 Şubat 2027 (Tahsilat Genel Tebliği Seri: B Sıra No: 21)",
+     "metin": "Vadesi 30 Kasım 2026'ya kadar (bu tarih dahil) geldiği hâlde ödenmemiş, vergi dairelerince takip edilen borçlar 5 Şubat 2027'ye kadar başvurulması şartıyla yıllık %18 tecil faiziyle taksitlendirilebilecek; ilk taksit Şubat 2027'de ödenecek. Defter tutan faal mükelleflerde likidite oranına göre 48, 60 ya da 72, diğer borçlularda 60, KDV borçlarında ise 36 eşit taksit uygulanacak; ÖTV, BSMV ve 2026 yılına ait geçici vergi kapsam dışında. Hâlen ödenmekte olan tecillerin kalan taksitlerine de başvuru aranmadan 3 Aralık 2026'dan itibaren %18 uygulanacak; bir takvim yılında en fazla iki taksitin, izleyen taksit süresi içinde ödenmek kaydıyla aksatılması tecili bozmayacak.",
+     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-4.htm",
+     "site": "#h-tecil",
+     "siteAd": "Vergi Borcu Taksitlendirme Hesaplama"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-02",
    "sayi": "33448",
