@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-30",
+ "guncelleme": "2026-12-03",
  "aciklama": "Resmî oran ve tutarlar değiştiğinde yalnızca bu dosyayı (ve gerekirse cezalar.json, beyan_vergi.json, sgk_formlar.json, yazilar.json) güncelleyin; site yeni değerleri otomatik kullanır.",
  "kidemTavan": [
   {
@@ -139,6 +139,10 @@
   {
    "ay": "2026-11",
    "oran": 31.23
+  },
+  {
+   "ay": "2026-12",
+   "oran": 31.13
   }
  ],
  "alanlar": {
@@ -292,16 +296,84 @@
      "Yıllık %29"
     ],
     [
+     "Tecil faizi · vadesi 30.11.2026’ya kadar borçlar (Tahsilat GT B-21)",
+     "Yıllık %18 · başvuru 05.02.2027’ye kadar"
+    ],
+    [
      "13.11.2025–26.11.2026 arası",
      "Aylık %3,7 · tecil yıllık %39"
     ]
    ],
-   "note": "CBK 12028 (RG 27.11.2026/33443) ve Tahsilat Genel Tebliği Seri: C Sıra No: 10. 27.11.2026’dan önceki süreler eski oranla, sonrası yeni oranla hesaplanır."
+   "note": "CBK 12028 (RG 27.11.2026/33443) ve Tahsilat Genel Tebliği Seri: C Sıra No: 10. 27.11.2026’dan önceki süreler eski oranla, sonrası yeni oranla hesaplanır. Tahsilat Genel Tebliği Seri: B Sıra No: 21 (RG 03.12.2026/33449): vergi dairesine olan ve vadesi 30.11.2026’ya kadar gelmiş borçlar 05.02.2027’ye kadar başvuruyla yıllık %18 faizle 36/48/60/72 taksite bölünebilir (ÖTV, BSMV ve 2026 geçici vergileri hariç); devam eden teciller kalan taksitlerde 03.12.2026’dan itibaren başvurusuz %18 faize tabi."
+  },
+  "kira": {
+   "t": "Kira artış oranı (yasal üst sınır)",
+   "rows": [
+    [
+     "Aralık 2026’da yenilenen sözleşmeler",
+     "%31,13"
+    ],
+    [
+     "Kasım 2026’da yenilenen sözleşmeler",
+     "%31,23"
+    ],
+    [
+     "Ekim 2026’da yenilenen sözleşmeler",
+     "%31,49"
+    ],
+    [
+     "Hesaplama",
+     "12 aylık TÜFE ortalaması"
+    ],
+    [
+     "Dayanak",
+     "TBK 344 (konut ve işyeri)"
+    ],
+    [
+     "Sonraki açıklama",
+     "TÜİK, Aralık verisi Ocak 2027 başında"
+    ]
+   ],
+   "note": "Aralık 2026 oranı TÜİK’in 3 Aralık 2026 tarihli Kasım enflasyonu açıklamasıyla belli oldu. Ocak 2027’de yenilenecek sözleşmelerin oranı Aralık verisiyle açıklanacak."
+  },
+  "enflasyon": {
+   "t": "Enflasyon (Kasım 2026, TÜİK)",
+   "rows": [
+    [
+     "TÜFE aylık",
+     "%1,11"
+    ],
+    [
+     "TÜFE yıllık",
+     "%30,08"
+    ],
+    [
+     "TÜFE 12 aylık ortalama",
+     "%31,13"
+    ],
+    [
+     "Yİ-ÜFE aylık",
+     "%1,31"
+    ],
+    [
+     "Yİ-ÜFE yıllık",
+     "%28,00"
+    ],
+    [
+     "Geçici vergi yeniden değerleme oranı (2026/3. dönem)",
+     "%19,64 (KVK Sirküleri/74)"
+    ],
+    [
+     "2026 yılı yeniden değerleme oranı (VUK 599)",
+     "%27,83"
+    ]
+   ],
+   "note": "TÜİK 03.12.2026 açıklaması. 2026 yılı yeniden değerleme oranı (VUK mük. 298) 599 sıra no.lu VUK Genel Tebliği ile %27,83 olarak ilan edildi (Resmî Gazete 24.11.2026); 2027 vergi, harç ve had artışlarında esas alınır, 2026 son geçici vergi döneminde de uygulanır."
   }
  },
  "gecbeyan": {
   "aciklama": "Geç beyan / beyanname vermeme cezası hesaplayıcısı (#gecbeyan) ve rapor parası (#h-raporparasi) için. gz: aylık gecikme ve pişmanlık zammı (%); asgari: brüt asgari ücret (SGK idari para cezası ve rapor parası hesabı); usul: VUK 352 genel usulsüzlük cezaları [ad, 1. derece, 2. derece] sırası sabit (sermaye şirketleri, 1. sınıf, 2. sınıf, diğer beyanname veren, basit usul, muaf esnaf); hol: son günü kaydıran resmî tatiller (YYYY-AA-GG; tam gün); ext: GİB süre uzatmaları {'tur|YYYY-AA':'YYYY-AA-GG'} tur: kdv, kdv2, mv (muhtasar vergi), ms (muhtasar SGK belge), dv, kon, tp, gek, gec, gv, kv.",
-  "guncelleme": "30.11.2026",
+  "guncelleme": "03.12.2026",
   "gz": 3.2,
   "asgari": 33030,
   "usul": [

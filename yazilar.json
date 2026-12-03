@@ -247,7 +247,7 @@
   {
    "slug": "gecikme-zammi-yuzde-3-2-tecil-faizi-yuzde-29-hesap-ornegi-kasim-2026",
    "baslik": "Gecikme Zammı Aylık %3,2’ye, Tecil Faizi Yıllık %29’a İndi: Dönemi Bölünen Borçta Hesap ve Kayıt",
-   "ozet": "27 Kasım 2026 tarihli Resmî Gazete ile 6183 sayılı Kanun’daki gecikme zammı aylık %3,7’den %3,2’ye, tecil faizi yıllık %39’dan %29’a indirildi. Yeni oranın hangi günden işlediğini, gecikme faizi ve pişmanlık zammına etkisini, iki oranlı örnek hesabı ve ödeme kaydını derledik.",
+   "ozet": "27 Kasım 2026 tarihli Resmî Gazete ile 6183 sayılı Kanun’daki gecikme zammı aylık %3,7’den %3,2’ye, tecil faizi yıllık %39’dan %29’a indirildi. Yeni oranın hangi günden işlediğini, gecikme faizi ve pişmanlık zammına etkisini, iki oranlı örnek hesabı ve ödeme kaydını derledik. 3 Aralık 2026 güncellemesi: vadesi 30.11.2026’ya kadar gelmiş vergi borçlarına 5 Şubat 2027’ye kadar başvuruyla %18 faizle 72 aya kadar taksit imkânı.",
    "tarih": "2026-11-30",
    "etiketler": [
     "Gecikme zammı",
@@ -271,7 +271,7 @@
       "Gecikme zammı (6183 md. 51): vadesinde ödenmeyen vergi, SGK dışındaki kamu alacakları ve 6183’e göre takip edilen diğer alacaklar için aylık %3,2.",
       "Gecikme faizi (VUK md. 112): oran 6183’teki gecikme zammı oranına bağlı olduğu için aylık %3,2.",
       "Pişmanlık zammı (VUK md. 371): gecikme zammı oranına bağlı; her ay ve ay kesri için %3,2.",
-      "Tecil faizi (6183 md. 48): 27.11.2026’dan itibaren yapılacak tecil başvurularında yıllık %29.",
+      "Tecil faizi (6183 md. 48): 27.11.2026’dan itibaren yapılacak tecil başvurularında yıllık %29. Vadesi 30.11.2026’ya kadar gelmiş vergi dairesi borçlarında ise 3 Aralık 2026’da yayımlanan Tahsilat Genel Tebliği (Seri: B Sıra No: 21) ile yıllık %18 uygulanıyor; ayrıntısı aşağıda.",
       "SGK prim borçlarına uygulanan gecikme cezası ve gecikme zammı 5510 sayılı Kanun’un 89. maddesine göre ayrıca belirlenir; bu karar SGK’nın aylık ilan ettiği oranları doğrudan değiştirmez."
      ]
     },
@@ -304,6 +304,34 @@
       "Eski oranla (%39) aynı borç: 7.693,15 TL",
       "Başvuru tarihine kadar geçen süre için gecikme zammı ayrıca hesaplanır; tecil faizi başvurudan sonraki süreye uygulanır.",
       "27.11.2026’dan önce yapılmış ve henüz sonuçlanmamış başvurularda 27.11.2026’ya kadarki süre için eski oran, sonrası için %29 uygulanır. Önceden tecil edilip şartlarına uygun ödenen borçların kalan taksitleri için Tahsilat Genel Tebliği (Seri: A Sıra No: 1) açıklamalarına bakılmalıdır."
+     ]
+    },
+    {
+     "baslik": "GÜNCELLEME (3 ARALIK 2026): ESKİ BORÇLARA %18 FAİZLE 72 AYA KADAR TAKSİT",
+     "paragraflar": [
+      "3 Aralık 2026 tarihli ve 33449 sayılı Resmî Gazete’de yayımlanan Tahsilat Genel Tebliği (Seri: B Sıra No: 21), yukarıdaki %29’luk genel tecil faizinin yanında süreli bir imkân getirdi. Vergi dairelerince takip edilen ve vadesi 30.11.2026’ya kadar (bu tarih dahil) gelmiş olduğu hâlde ödenmemiş borçlar, 5 Şubat 2027’ye kadar başvurulursa yıllık %18 tecil faiziyle aylık eşit taksitlere bölünebiliyor. İlk taksit Şubat 2027’de başlıyor.",
+      "Başvuru, borcun bulunduğu her vergi dairesi için ayrı yapılıyor ve o dairedeki kapsamdaki borçların tamamını içermesi gerekiyor. Başvuru interaktif vergi dairesi, Dijital Vergi Dairesi ya da e-Devlet üzerinden yapılabiliyor; vergi dairesine elden ya da posta ile de verilebiliyor. 30.11.2026’dan sonra vadesi gelen borçlar bu Tebliğin değil, genel tecil hükümlerinin (Seri: A Sıra No: 1, yıllık %29) kapsamında kalıyor."
+     ],
+     "liste": [
+      "Taksit sayısı, bilanço ya da işletme hesabı esasına göre defter tutan faal mükelleflerde likidite oranına bağlı: oran 0,50 ve üzeriyse 48, 0,30–0,50 arasında 60, 0,30 ve altındaysa 72 taksit. Diğer borçlularda 60 taksit. Daha az taksit de istenebilir.",
+      "KDV ve buna bağlı ceza, gecikme zammı ve faizlerde taksit sayısı 36.",
+      "Kapsam dışı: ÖTV, BSMV ve 2026 yılına ait geçici vergiler (bunlara bağlı ceza ve zamlarla birlikte).",
+      "Teminat: 10 milyon TL’ye kadar (dahil) borçlarda teminat aranmıyor; aşan kısmın yarısı kadar teminat isteniyor.",
+      "Bir takvim yılında en fazla iki taksit, izleyen taksit süresi içinde ödenmek şartıyla geç ya da eksik ödenebiliyor; tecil bozulmuyor.",
+      "Hâlen devam eden tecillerde kalan taksitlere, başvuru aranmadan 3 Aralık 2026’dan itibaren %18 tecil faizi uygulanıyor. Kalan borcu bu Tebliğe göre yeniden taksitlendirmek isteyenler 5 Şubat 2027’ye kadar başvurmalı.",
+      "Özel yapılandırma kanunlarına göre taksitleri devam eden borçlar bu Tebliğle tecil edilemiyor."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK: %18 İLE %29 ARASINDAKİ FARK",
+     "paragraflar": [
+      "Tecil faizi her taksite, tecil tarihinden o taksitin vadesine kadar geçen gün sayısı kadar uygulanır. Anaparası 10.000 TL olan ve tecil tarihinden 90 gün sonra vadesi gelen tek bir taksit için:"
+     ],
+     "liste": [
+      "B-21 kapsamında (%18): 10.000 × %18 × 90 / 365 = 443,84 TL",
+      "Genel tecil (%29): 10.000 × %29 × 90 / 365 = 715,07 TL",
+      "Vade uzadıkça fark büyür; 72 taksitli bir planda son taksitlerin faizi anaparanın önemli bir kısmına ulaşabilir. Kesin tutarlar vergi dairesinin düzenleyeceği ödeme planında yer alır.",
+      "Muhasebede tecil faizi, ödeme planı kesinleştiğinde ilgili döneme düşen kısmıyla 780 Finansman Giderleri (ya da 660 Kısa Vadeli Borçlanma Giderleri) hesabına alınır; gecikme zammı ise yukarıda anlatıldığı gibi kanunen kabul edilmeyen gider olarak 689’da izlenir. Tecil faizinin vergi matrahından indirilip indirilemeyeceği, tecil edilen borcun türüne göre değerlendirilmelidir."
      ]
     },
     {
@@ -349,7 +377,9 @@
     "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf",
     "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-22.htm",
     "https://www.alomaliye.com/2026/11/27/gecikme-zammi-yuzde-3-2-oldu/",
-    "https://www.alomaliye.com/2026/11/27/tahsilat-genel-tebligi-seric-sira-no10-tecil-faizi/"
+    "https://www.alomaliye.com/2026/11/27/tahsilat-genel-tebligi-seric-sira-no10-tecil-faizi/",
+    "https://www.hukukihaber.net/tahsilat-genel-tebligi-serib-sira-no21",
+    "https://www.mevzuatinyeri.com/vergi-borclarina-72-ay-taksit-imkani"
    ]
   },
   {
