@@ -1,6 +1,199 @@
 {
  "yazilar": [
   {
+   "slug": "vergi-borcu-yuzde-18-tecil-72-taksit-seri-b-21-basvuru-5-subat-2027",
+   "baslik": "Vergi Borcuna %18 Faizle 72 Aya Kadar Taksit: Kimler Yararlanır, Kaç Taksit Çıkar, Kayıt Nasıl Yapılır?",
+   "ozet": "3 Aralık 2026 tarihli Resmî Gazete’de yayımlanan Tahsilat Genel Tebliği (Seri: B Sıra No: 21) ile vadesi 30 Kasım 2026’ya kadar gelmiş vergi dairesi borçları yıllık %18 tecil faiziyle 36, 48, 60 ya da 72 eşit taksitle ödenebiliyor. Son başvuru günü 5 Şubat 2027. Kapsamı, taksit sayılarını, teminatı, devam eden tecillere etkisini, örnek faiz hesabını ve muhasebe fişlerini derledik.",
+   "tarih": "2026-12-04",
+   "etiketler": [
+    "Tecil",
+    "Taksitlendirme",
+    "Tahsilat Genel Tebliği",
+    "6183 sayılı Kanun",
+    "Tecil faizi",
+    "Muhasebe kaydı"
+   ],
+   "bolumler": [
+    {
+     "baslik": "ÖNCE KISA CEVAP",
+     "paragraflar": [
+      "Vadesi 30 Kasım 2026 (dahil) veya öncesinde gelmiş, 3 Aralık 2026’ya kadar ödenmemiş ve vergi dairesince takip edilen borçlar için 5 Şubat 2027 akşamına kadar başvurursanız borç yıllık %18 tecil faiziyle taksitlendirilir. Genel tecilde bugün uygulanan oran yıllık %29’dur; yani faiz yükü belirgin biçimde düşüyor.",
+      "Taksitler Şubat 2027’den başlayarak aylık ve eşit ödenir. KDV borçları en fazla 36, diğer borçlar likidite durumuna göre 48, 60 ya da 72 taksite bölünebilir. 10 milyon TL’ye kadar olan borçlar için teminat istenmez."
+     ]
+    },
+    {
+     "baslik": "HANGİ BORÇLAR KAPSAMDA, HANGİLERİ DEĞİL?",
+     "paragraflar": [
+      "Kapsamda olanlar: gelir vergisi (muhtasar ve stopajlar dahil), kurumlar vergisi, KDV, damga vergisi, motorlu taşıtlar vergisi, vergi cezaları, trafik idari para cezaları, otoyol-köprü geçiş ücretleri ve idari para cezaları gibi vergi dairesinin takip ettiği alacaklar ile bunlara bağlı gecikme zammı ve gecikme faizi.",
+      "Kapsam dışında kalanlar:"
+     ],
+     "liste": [
+      "Özel tüketim vergisi (ÖTV)",
+      "Banka ve sigorta muameleleri vergisi (BSMV)",
+      "2026 yılı gelir veya kurumlar vergisine mahsup edilecek geçici vergi",
+      "Bu üç verginin vergi ziyaı cezası, gecikme faizi, gecikme zammı ve beyannamelerine ait damga vergisi",
+      "Vadesi 1 Aralık 2026 ve sonrasında gelen borçlar (bunlar genel tecil kurallarına, yani Seri: A Sıra No: 1 Tebliğine ve yıllık %29 faize tabi)",
+      "Özel bir kanunla yapılandırılmış ve 3 Aralık 2026 itibarıyla bozulmamış borçların kalan taksitleri",
+      "SGK prim borçları (SGK için böyle bir düzenleme yayımlanmadı)"
+     ]
+    },
+    {
+     "baslik": "KAÇ TAKSİT ÇIKAR?",
+     "paragraflar": [
+      "Taksit sayısı borcun türüne ve borçlunun durumuna göre belirleniyor. Borçlu isterse daha az taksit seçebilir, ama aşağıdaki sınırları aşamaz:"
+     ],
+     "liste": [
+      "KDV ile buna bağlı ceza, gecikme faizi, gecikme zammı ve KDV beyannamesinin damga vergisi: en fazla 36 taksit.",
+      "3 Aralık 2026 itibarıyla faal mükellefiyeti olan ve bilanço ya da işletme esasına göre defter tutanlarda likidite oranı 0,50 veya üzeri ise 48 taksit.",
+      "Aynı grupta likidite oranı 0,30’dan büyük, 0,50’den küçükse 60 taksit.",
+      "Aynı grupta likidite oranı 0,30 veya altındaysa 72 taksit.",
+      "Bu gruba girmeyen diğer borçlular (ör. defter tutmayanlar, terk etmiş mükellefler, yalnızca MTV ya da ceza borcu olanlar): 60 taksit.",
+      "İl özel idareleri, belediyeler, yatırım izleme ve koordinasyon başkanlıkları ve sermayesinin yarısından fazlası bunlara ait şirketler: borç türüne bakılmaksızın 72 taksit."
+     ]
+    },
+    {
+     "baslik": "BAŞVURU NASIL YAPILIR?",
+     "paragraflar": [
+      "Başvuru 5 Şubat 2027’ye kadar (dahil) yapılır. Elektronik başvuru gib.gov.tr, dijital.gib.gov.tr (Dijital Vergi Dairesi) ve e-Devlet üzerinden; yazılı başvuru ise borçlu olunan vergi dairesine elden, posta ile ya da başka bir vergi dairesi aracılığıyla yapılabilir. Dilekçe örnekleri Tebliğ ekindedir (EK:1, EK:2).",
+      "Dikkat edilecek noktalar:"
+     ],
+     "liste": [
+      "Bir vergi dairesine olan kapsamdaki borçların tamamı için başvurulur; borcun bir kısmını seçerek tecil isteyemezsiniz.",
+      "Birden fazla vergi dairesine borcunuz varsa her biri için ayrı başvuru yapılır.",
+      "MTV’de başvuru her taşıt için o taşıtın toplam borcu üzerinden yapılır. Tecil bozulmadıkça muayene izin belgesi verilir; araç satışı ya da devri için tecil edilen borcun tamamının ödenmesi gerekir.",
+      "Kefil, mirasçı, ortak ve kanuni temsilci gibi sorumlular, sorumlu oldukları tutar için yalnızca yazılı başvuruyla yararlanabilir.",
+      "Likidite oranı Seri: A Sıra No: 1 Tahsilat Genel Tebliğindeki esaslara göre hesaplanıp dilekçede belirtilir; rakamı dilekçeye yazmadan önce son bilanço verileriyle kontrol edin."
+     ]
+    },
+    {
+     "baslik": "TAKSİT TUTARI VE FAİZ NASIL HESAPLANIR?",
+     "paragraflar": [
+      "Önce her borca vadesinden başvuru tarihine kadar (başvuru günü hariç) gecikme zammı eklenir. Bulunan toplam taksit sayısına bölünür; kuruş kesirleri ilk taksite eklenir. Her taksite, ödeme planında gösterilen ay sonu vadesine kadar yıllık %18 tecil faizi hesaplanır. Taksiti erken öderseniz faiz ödeme tarihine göre yeniden hesaplanır.",
+      "Örnek: Likidite oranı 0,25 olan, bilanço esasına göre defter tutan faal bir şirket 15 Aralık 2026’da başvuruyor. Gecikme zammı dahil KDV borcu 180.000 TL, muhtasar ve damga vergisi borcu 720.000 TL.",
+      "KDV 36 taksite bölünür: 180.000 / 36 = 5.000 TL. Diğer borçlar 72 taksite bölünür: 720.000 / 72 = 10.000 TL. Şubat 2027’den Ocak 2030’a kadar her ay 15.000 TL, Şubat 2030’dan Ocak 2033’e kadar her ay 10.000 TL anapara ödenir.",
+      "Şubat 2027 taksitinin faizi yaklaşık olarak: 5.000 × %18 × 75 / 365 = 184,93 TL ve 10.000 × %18 × 75 / 365 = 369,86 TL; toplam 554,79 TL. Bu şekilde hesaplandığında 72 taksitlik kısmın toplam tecil faizi yaklaşık 410.755 TL, 36 taksitlik KDV kısmınınki yaklaşık 54.059 TL çıkar. Aynı plan yıllık %29 ile hesaplansaydı bu tutarlar yaklaşık 661.772 TL ve 87.095 TL olurdu. Kesin tutarlar vergi dairesinin verdiği ödeme planında yer alır."
+     ]
+    },
+    {
+     "baslik": "TEMİNAT, İHLAL VE BORÇ DURUMU BELGESİ",
+     "paragraflar": [],
+     "liste": [
+      "Toplam tecil edilecek tutar 10 milyon TL’ye kadarsa (dahil) teminat istenmez; bu tutardaki talepler doğrudan sistem üzerinden sonuçlandırılabilir. 10 milyon TL’yi aşan borçta aşan kısmın yarısı kadar teminat alınır (12 milyon TL’lik borçta 1 milyon TL).",
+      "Bir takvim yılında en fazla iki taksit geç ya da eksik ödenebilir; aksayan taksit bir sonraki taksitin ödeme süresi içinde ödenirse tecil bozulmaz. Son taksit gecikirse izleyen ayın sonuna kadar ödenebilir. Bu sınırlar aşılırsa tecil bozulur ve kalan borç takibe alınır.",
+      "Tecil edilen borcun (faiz hariç) en az %10’u ödenmişse tecilli tutar borç durumu belgesinde görünmez; hiç ödeme yoksa tamamı, %10’dan az ödeme varsa aradaki fark görünür. İhale ve hakediş için borcu yoktur yazısı alacak işletmeler bunu planlamalı."
+     ]
+    },
+    {
+     "baslik": "HÂLİHAZIRDA TECİLLİ BORCU OLANLAR",
+     "paragraflar": [
+      "3 Aralık 2026 tarihinde tecilli borcu olanların (Haziran 2026’daki Seri: B Sıra No: 20 kapsamında tecil edilenler dahil) bu tarihten sonra ödenecek taksitlerine, başvuru aranmadan yıllık %18 faiz uygulanır.",
+      "Yeni taksit sayılarından yararlanmak isteyenler de 5 Şubat 2027’ye kadar başvurabilir; bu durumda kalan borç Şubat 2027’den başlayan yeni plana bağlanır, ancak toplam süre ilk başvuru tarihinden itibaren 6183 sayılı Kanunun 48. maddesindeki azami süreyi aşamaz. BSMV tecilleri bu imkândan yararlanamaz. Henüz sonuçlanmamış tecil başvurusu olanlar da yararlanmak için 5 Şubat 2027’ye kadar yeniden başvurmalı; başvurmazlarsa talepleri genel kurallara göre sonuçlandırılır."
+     ]
+    },
+    {
+     "baslik": "MUHASEBE FİŞLERİ",
+     "paragraflar": [
+      "Örneğimizde asıl vergiler (KDV 160.000 TL, muhtasar ve damga 640.000 TL) 360 hesapta duruyor; başvuru tarihine kadar hesaplanan 100.000 TL gecikme zammı henüz kaydedilmemiş. Tecil onaylandığında borç, 2027 içinde ödenecek 11 taksit (Şubat–Aralık) kısa vadeye, kalanı uzun vadeye alınır. Gecikme zammı kanunen kabul edilmeyen giderdir (KVK md. 11/1-d)."
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "360 Ödenecek Vergi ve Fonlar",
+       "800.000,00",
+       ""
+      ],
+      [
+       "689 Diğer Olağandışı Gider ve Zararlar (gecikme zammı, KKEG)",
+       "100.000,00",
+       ""
+      ],
+      [
+       "368 Vadesi Geçmiş, Ertelenmiş veya Taksitlendirilmiş Vergi ve Diğer Yükümlülükler (11 × 15.000)",
+       "",
+       "165.000,00"
+      ],
+      [
+       "438 Kamuya Olan Ertelenmiş veya Taksitlendirilmiş Borçlar",
+       "",
+       "735.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "Şubat 2027 taksiti ödendiğinde (tecil faizi gecikme zammı ya da gecikme faizi sayılmadığı için uygulamada gider yazılabileceği kabul edilmektedir):"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "368 Vadesi Geçmiş, Ertelenmiş veya Taksitlendirilmiş Vergi ve Diğer Yükümlülükler",
+       "15.000,00",
+       ""
+      ],
+      [
+       "780 Finansman Giderleri (tecil faizi)",
+       "554,79",
+       ""
+      ],
+      [
+       "102 Bankalar",
+       "",
+       "15.554,79"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "Her yıl sonunda izleyen 12 ay içinde ödenecek taksitler 438 hesaptan 368 hesaba aktarılır. 31 Aralık 2027’de 2028’de ödenecek 12 taksit için:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "438 Kamuya Olan Ertelenmiş veya Taksitlendirilmiş Borçlar",
+       "180.000,00",
+       ""
+      ],
+      [
+       "368 Vadesi Geçmiş, Ertelenmiş veya Taksitlendirilmiş Vergi ve Diğer Yükümlülükler",
+       "",
+       "180.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "KONTROL LİSTESİ",
+     "paragraflar": [],
+     "liste": [
+      "Vergi dairesindeki borç dökümünü alın; vadesi 30.11.2026’yı geçen, ÖTV, BSMV ve 2026 geçici vergisi kalemlerini ayırın.",
+      "Likidite oranını son bilanço verileriyle hesaplayın; taksit sayısını buna göre seçin.",
+      "Başvuruyu 5 Şubat 2027’ye bırakmayın; gecikme zammı başvuru gününe kadar işlemeye devam ediyor.",
+      "Ödeme planını Dijital Vergi Dairesinden indirin ve taksit günlerini takvime işleyin.",
+      "Yılda en fazla iki aksama hakkını acil durumlar için saklayın.",
+      "Tecilli borcu kısa ve uzun vadeye ayırın; yıl sonunda 438’den 368’e aktarmayı unutmayın."
+     ]
+    }
+   ],
+   "kaynaklar": [
+    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-4.htm",
+    "https://www.alomaliye.com/2026/12/03/tahsilat-genel-tebligi-serib-sira-no21/",
+    "https://www.tepeymm.com/post/tahsilat-genel-tebli%C4%9Fi-seri-b-s%C4%B1ra-no-21-resm%C3%AE-gazete-de-yay%C4%B1mland%C4%B1"
+   ]
+  },
+  {
    "slug": "nakdi-sermaye-artirimi-faiz-indirimi-ymm-raporu-muhasebe-kaydi-2026",
    "baslik": "Nakdi Sermaye Artırımı A’dan Z’ye: Ticaret Sicili, Ödeme, Faiz İndirimi, YMM Raporu ve Muhasebe Fişleri",
    "ozet": "Limited ya da anonim şirkette nakit sermaye artırdınız, tescil de çıktı. Şimdi ne olacak? Paranın ne zaman ve nasıl yatırılacağını, ticaret sicilinin hangi belgeleri istediğini, kurumlar vergisinden düşülen nakdi sermaye faiz indirimini, YMM raporunun hangi tutarda gerektiğini ve muhasebe fişlerini 1 milyon TL’lik bir örnek üzerinden anlattık.",
