@@ -1,6 +1,18 @@
 {
- "guncelleme": "2026-12-03",
+ "guncelleme": "2026-12-04",
  "hap": [
+  {
+   "id": "sgk-2026-24-tecil-18",
+   "tarih": "2026-12-03",
+   "etiket": "SGK",
+   "onemli": true,
+   "baslik": "SGK prim borçlarına da %18 faizle 72 aya kadar tecil: son gün 1 Şubat",
+   "metin": "SGK’nın 2026/24 sayılı Genelgesiyle Kasım 2026 ve önceki dönemlere ait prim, işsizlik sigortası primi ve kesinleşmiş idari para cezası borçları yıllık %18 faizle tecil edilebilecek. Likidite oranı 0,50’nin üzerindeyse en çok 48, altındaysa 72 eşit taksit uygulanıyor. Başvuru ve ilk taksitin ödenmesi için son gün 1 Şubat 2027; süren tecillerde faiz 3 Aralık 2026’dan itibaren başvurusuz %18’e indi.",
+   "kaynak": {
+    "ad": "SGK Genelgesi 2026/24 (03.12.2026)",
+    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7273"
+   }
+  },
   {
    "id": "tahsilat-b21-tecil-18",
    "tarih": "2026-12-03",
