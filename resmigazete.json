@@ -1,7 +1,21 @@
 {
  "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
- "guncelleme": "2026-12-03",
+ "guncelleme": "2026-12-04",
  "gunler": [
+  {
+   "tarih": "2026-12-04",
+   "sayi": "33450",
+   "url": "https://www.resmigazete.gov.tr/04.12.2026",
+   "ozet": "Vergi ve muhasebe açısından yeni bir oran ya da yükümlülük yok; gümrükte sonradan kontrol kuralları güncellendi, ayrıca EPDK'nın 2027 yılı petrol piyasası gelir payı bedelleri dahil kurul kararları yayımlandı.",
+   "maddeler": [
+    {
+     "etiket": "GÜMRÜK",
+     "baslik": "Gümrükte sonradan kontrol: riskli işlemler veri analitiğiyle seçilecek, \"ikincil kontrol\" tanımlandı",
+     "metin": "Ticaret Bakanlığı, sonradan kontrole alınacak kişi ve işlemleri yapay zekâ ve büyük veri analizi gibi tekniklerle de belirleyecek; eşyanın tesliminden sonra beyanname ve belgeler üzerinden yapılan inceleme \"ikincil kontrol\" olarak yönetmeliğe girdi. Bu yolla seçilip denetime alındığı yazıyla bildirilen firmalar için, nihai bilgilendirme yazısının tebliğine kadar geçen süre Gümrük Kanununun 234 ve 235. maddelerindeki \"gümrük idaresince tespit\" sayılacak; denetim sırasında görüş istenen firmalar on gün içinde yanıt verecek, yazılı talep hâlinde on güne kadar ek süre verilebilecek.",
+     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-5.htm"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-03",
    "sayi": "33449",
