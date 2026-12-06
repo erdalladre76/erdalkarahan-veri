@@ -1,7 +1,28 @@
 {
  "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
- "guncelleme": "2026-12-04",
+ "guncelleme": "2026-12-06",
  "gunler": [
+  {
+   "tarih": "2026-12-06",
+   "sayi": "33452",
+   "url": "https://www.resmigazete.gov.tr/06.12.2026",
+   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Sayıda yalnızca Dışişleri Bakanlığına ve bir üniversiteye ait iki yönetmelik yer alıyor.",
+   "maddeler": []
+  },
+  {
+   "tarih": "2026-12-05",
+   "sayi": "33451",
+   "url": "https://www.resmigazete.gov.tr/05.12.2026",
+   "ozet": "Vergi ve muhasebe açısından yeni bir düzenleme yok; tek kullanımlık plastik ürünlere 2028'den itibaren kademeli yasak ve işaretleme zorunluluğu getiren yönetmelik yayımlandı.",
+   "maddeler": [
+    {
+     "etiket": "TİCARET",
+     "baslik": "Tek kullanımlık plastiklere kademeli yasak: çatal-bıçak, tabak, pipet 2029'da piyasadan kalkıyor",
+     "metin": "Plastik içecek karıştırıcısı, pamuklu çubuk, yemek çubuğu, balon çubuğu ve okso-bozunur plastik ürünler 1 Temmuz 2028'den; plastik çatal, bıçak, kaşık, pipet, tabak ile köpük (EPS) gıda kabı ve bardaklar 1 Temmuz 2029'dan itibaren piyasaya arz edilemeyecek. İçecek bardağı, ıslak mendil, hijyenik ped ve filtreli tütün mamullerinde 1 Ocak 2028'den itibaren işaretleme zorunlu olacak, üç litreye kadar plastik içecek şişelerinde kapağın şişeye takılı kalması şartı 1 Temmuz 2028'de başlayacak; otel, kafe ve restoranların çok kullanımlık bardak ve kap seçeneğini öncelikli sunması, ıslak mendili yalnızca istenirse vermesi esası ise yayımla birlikte yürürlükte.",
+     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-8.htm"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-04",
    "sayi": "33450",
