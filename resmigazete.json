@@ -1,7 +1,15 @@
 {
  "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
- "guncelleme": "2026-12-06",
+ "guncelleme": "2026-12-07",
  "gunler": [
+  {
+   "tarih": "2026-12-07",
+   "sayi": "33453",
+   "url": "https://www.resmigazete.gov.tr/07.12.2026",
+   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. (Resmî metinden henüz doğrulanmadı.)",
+   "dogrulanmadi": true,
+   "maddeler": []
+  },
   {
    "tarih": "2026-12-06",
    "sayi": "33452",
