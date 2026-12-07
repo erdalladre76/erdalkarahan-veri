@@ -1,6 +1,17 @@
 {
- "guncelleme": "2026-12-04",
+ "guncelleme": "2026-12-07",
  "hap": [
+  {
+   "id": "dvd-e-belge-bilgilerim",
+   "tarih": "2026-12-04",
+   "etiket": "E-BELGE",
+   "baslik": "Dijital Vergi Dairesi’nde “e-Belge Bilgilerim” menüsü açıldı",
+   "metin": "GİB, Dijital Vergi Dairesi’ne “e-Belge Bilgilerim” adlı yeni bir menü ekledi. Sisteme giriş yapan kullanıcılar adlarına düzenlenen e-Arşiv faturaları ve e-Serbest Meslek Makbuzlarını bu menüden görüntüleyebiliyor. Kayıt dışı belge kontrolü ve gider belgelerinin takibi için pratik bir araç.",
+   "kaynak": {
+    "ad": "GİB Dijital Vergi Dairesi duyurusu (04.12.2026)",
+    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7274"
+   }
+  },
   {
    "id": "sgk-2026-24-tecil-18",
    "tarih": "2026-12-03",
