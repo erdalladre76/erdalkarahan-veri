@@ -1,459 +1,462 @@
 {
- "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
- "guncelleme": "2026-12-10",
- "gunler": [
-  {
-   "tarih": "2026-12-10",
-   "sayi": "33456",
-   "url": "https://www.resmigazete.gov.tr/10.12.2026",
-   "ozet": "Yurt dışına yapılan ödemelerde vergi kesintisi uygulanacak ülkeler ve oranlar yeniden belirlendi, Türk Ticaret Kanunu'nun 2027 yılı idari para cezaları ilan edildi; ayrıca yenilenebilir enerji kanununda değişiklik, gümrük işlemleri tebliği ve işyeri ruhsatı yönetmeliği değişikliği yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
-   "dogrulanmadi": true,
-   "maddeler": [
+  "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
+  "guncelleme": "2026-12-10",
+  "gunler": [
     {
-     "etiket": "VERGİ",
-     "onemli": true,
-     "baslik": "Vergi kesintisi yapılacak ülkeler ve oranlar",
-     "metin": "Gelir Vergisi Kanunu 94. madde ve Kurumlar Vergisi Kanunu 30. madde kapsamında hangi ülkelere yapılan ödemelerde, hangi oranlarda vergi kesintisi yapılacağını belirleyen Cumhurbaşkanı Kararı yayımlandı. Yurt dışına ödeme yapan mükelleflerin yeni oranları resmî metinden kontrol etmesi gerekiyor.",
-     "url": "https://www.resmigazete.gov.tr/10.12.2026"
+      "tarih": "2026-12-10",
+      "sayi": "33456",
+      "url": "https://www.resmigazete.gov.tr/10.12.2026",
+      "ozet": "Yurt dışı ödemelerde vergi kesintisi yapılacak ülkeler ve oranlar belirlendi, TTK ve gümrük cezaları 2027 için %27,83 artırıldı; 7599 sayılı Kanun'la kurumlar vergisi, SGK ve işsizlik sigortası hükümlerinde değişiklik yapıldı.",
+      "maddeler": [
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "Listedeki ülkelere ödemelerde %30 vergi kesintisi",
+          "metin": "GVK 94/2 ve KVK 30/7 kapsamında ekli listedeki ülkelerde yerleşik ya da faaliyette bulunanlara yapılan ödemelerde kesinti oranı; emsaline uygun fiyatla alınan mallar ve iştirak hisseleri için %0, diğer ödemeler için %30 olarak belirlendi. Yurt dışı finans kuruluşlarından alınan kredilerin anapara, faiz ve kâr payı ödemeleri ile sigorta ve reasürans ödemeleri kapsam dışında; karar 1 Ocak 2027'de yürürlüğe giriyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-3.pdf"
+        },
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "İndirimli kurumlar vergisi oranından bazı sektörler çıkarıldı",
+          "metin": "7599 sayılı Kanun'la KVK 32. maddenin sekizinci fıkrasındaki indirimli oran uygulamasından kıymetli maden rafinerileri, petrol rafinerileri, tütün mamulleri ve alkollü içki üreticileri hariç tutuldu. Değişiklik 2027 ve sonraki dönem kazançlarına (özel hesap döneminde 2027'de başlayan döneme) uygulanacak.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
+        },
+        {
+          "etiket": "TİCARET",
+          "onemli": true,
+          "baslik": "TTK idari para cezaları 2027 tutarları",
+          "metin": "TTK 33, 38, 51 ve 562. maddelerindeki idari para cezaları %27,83 artırıldı; örneğin 33/2 cezası 28.370 TL, 38/1 ve 51/2 cezaları 56.811 TL, 562/1 ve 562/2 cezaları 113.764 TL, 562/13-a cezası 222.169 TL oldu. Tutarlar 1 Ocak – 31 Aralık 2027 arasında uygulanacak.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-11.htm"
+        },
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "Gümrük usulsüzlük cezası ve tutarlar güncellendi",
+          "metin": "Gümrük Kanunu 241. madde ve Gümrük Yönetmeliği 584. maddedeki usulsüzlük cezası 1.909 TL'ye çıkarıldı; fazla çalışma ücretleri ve Yönetmelik 500. maddedeki tutarlar da yeniden belirlendi. Tebliğ 1 Ocak 2027'de yürürlüğe giriyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-12.htm"
+        },
+        {
+          "etiket": "SGK",
+          "baslik": "2017 öncesi ödenmemiş GSS primleri silindi",
+          "metin": "7599 sayılı Kanun'la 5510 sayılı Kanun'un 60/1-(g) kapsamında 1 Ocak 2017'den önceki döneme ait ödenmemiş genel sağlık sigortası primleri ile gecikme cezası ve zamlarının tahsilinden vazgeçildi; daha önce ödenenler iade edilmeyecek. Aynı Kanun'la İşsizlik Sigortası Kanunu geçici 10. maddedeki süreler 2028 ve 2029 sonuna uzatıldı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "İşyeri açma ve çalışma ruhsatı yönetmeliği değişti",
+          "metin": "İşyeri Açma ve Çalışma Ruhsatlarına İlişkin Yönetmelikte değişiklik yapıldı; yeni işyeri açacak ya da ruhsat işlemi süren işletmeleri ilgilendiriyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-8.pdf"
+        }
+      ]
     },
     {
-     "etiket": "TİCARET",
-     "onemli": true,
-     "baslik": "TTK'ya göre 2027 idari para cezaları",
-     "metin": "Türk Ticaret Kanunu'na aykırılıklarda 2027 yılında uygulanacak idari para cezası tutarlarını belirleyen tebliğ yayımlandı. Şirketlerin defter, belge ve tescil yükümlülüklerine ilişkin cezalar yeni tutarlarla uygulanacak.",
-     "url": "https://www.resmigazete.gov.tr/10.12.2026"
+      "tarih": "2026-12-09",
+      "sayi": "33455",
+      "url": "https://www.resmigazete.gov.tr/09.12.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Sayıda bir hibe anlaşması, bir üniversite yönetmeliği ve kamu taşınmazı kirasına ilişkin bir Danıştay kararı yer alıyor.",
+      "maddeler": []
     },
     {
-     "etiket": "GÜMRÜK",
-     "baslik": "Gümrük Genel Tebliği (Seri No: 219)",
-     "metin": "Gümrük işlemlerine ilişkin yeni bir genel tebliğ yayımlandı; ithalat ve ihracat yapan firmaların işlemlerini etkileyebilir.",
-     "url": "https://www.resmigazete.gov.tr/10.12.2026"
+      "tarih": "2026-12-08",
+      "sayi": "33454",
+      "url": "https://www.resmigazete.gov.tr/08.12.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Sayıda yalnızca iki üniversite yönetmeliği yer alıyor.",
+      "maddeler": []
     },
     {
-     "etiket": "TİCARET",
-     "baslik": "İşyeri açma ve çalışma ruhsatı yönetmeliği değişti",
-     "metin": "İşyeri açma ve çalışma ruhsatlarına ilişkin yönetmelikte değişiklik yapıldı. Yeni işyeri açacak ya da ruhsat işlemi süren işletmeleri ilgilendiriyor.",
-     "url": "https://www.resmigazete.gov.tr/10.12.2026"
+      "tarih": "2026-12-07",
+      "sayi": "33453",
+      "url": "https://www.resmigazete.gov.tr/07.12.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Sayıda yalnızca iki üniversite yönetmeliği yer alıyor.",
+      "maddeler": []
     },
     {
-     "etiket": "ENERJİ",
-     "baslik": "7599 sayılı Kanun: yenilenebilir enerji ve bazı kanunlarda değişiklik",
-     "metin": "Yenilenebilir enerjiyle elektrik üretimine ilişkin kanunda ve başka bazı kanunlarda değişiklik yapan 7599 sayılı Kanun yayımlandı. Enerji yatırımı yapan ve teşviklerden yararlanan işletmeleri ilgilendiriyor.",
-     "url": "https://www.resmigazete.gov.tr/10.12.2026"
+      "tarih": "2026-12-06",
+      "sayi": "33452",
+      "url": "https://www.resmigazete.gov.tr/06.12.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Sayıda yalnızca Dışişleri Bakanlığına ve bir üniversiteye ait iki yönetmelik yer alıyor.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-12-05",
+      "sayi": "33451",
+      "url": "https://www.resmigazete.gov.tr/05.12.2026",
+      "ozet": "Vergi ve muhasebe açısından yeni bir düzenleme yok; tek kullanımlık plastik ürünlere 2028'den itibaren kademeli yasak ve işaretleme zorunluluğu getiren yönetmelik yayımlandı.",
+      "maddeler": [
+        {
+          "etiket": "TİCARET",
+          "baslik": "Tek kullanımlık plastiklere kademeli yasak: çatal-bıçak, tabak, pipet 2029'da piyasadan kalkıyor",
+          "metin": "Plastik içecek karıştırıcısı, pamuklu çubuk, yemek çubuğu, balon çubuğu ve okso-bozunur plastik ürünler 1 Temmuz 2028'den; plastik çatal, bıçak, kaşık, pipet, tabak ile köpük (EPS) gıda kabı ve bardaklar 1 Temmuz 2029'dan itibaren piyasaya arz edilemeyecek. İçecek bardağı, ıslak mendil, hijyenik ped ve filtreli tütün mamullerinde 1 Ocak 2028'den itibaren işaretleme zorunlu olacak, üç litreye kadar plastik içecek şişelerinde kapağın şişeye takılı kalması şartı 1 Temmuz 2028'de başlayacak; otel, kafe ve restoranların çok kullanımlık bardak ve kap seçeneğini öncelikli sunması, ıslak mendili yalnızca istenirse vermesi esası ise yayımla birlikte yürürlükte.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-8.htm"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-12-04",
+      "sayi": "33450",
+      "url": "https://www.resmigazete.gov.tr/04.12.2026",
+      "ozet": "Vergi ve muhasebe açısından yeni bir oran ya da yükümlülük yok; gümrükte sonradan kontrol kuralları güncellendi, ayrıca EPDK'nın 2027 yılı petrol piyasası gelir payı bedelleri dahil kurul kararları yayımlandı.",
+      "maddeler": [
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "Gümrükte sonradan kontrol: riskli işlemler veri analitiğiyle seçilecek, \"ikincil kontrol\" tanımlandı",
+          "metin": "Ticaret Bakanlığı, sonradan kontrole alınacak kişi ve işlemleri yapay zekâ ve büyük veri analizi gibi tekniklerle de belirleyecek; eşyanın tesliminden sonra beyanname ve belgeler üzerinden yapılan inceleme \"ikincil kontrol\" olarak yönetmeliğe girdi. Bu yolla seçilip denetime alındığı yazıyla bildirilen firmalar için, nihai bilgilendirme yazısının tebliğine kadar geçen süre Gümrük Kanununun 234 ve 235. maddelerindeki \"gümrük idaresince tespit\" sayılacak; denetim sırasında görüş istenen firmalar on gün içinde yanıt verecek, yazılı talep hâlinde on güne kadar ek süre verilebilecek.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-5.htm"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-12-03",
+      "sayi": "33449",
+      "url": "https://www.resmigazete.gov.tr/03.12.2026",
+      "ozet": "Vergi dairesine olan ve vadesi 30 Kasım 2026'ya kadar gelmiş borçlar için yıllık %18 tecil faiziyle 72 aya kadar taksitlendirme imkânı getirildi; başvuru için son gün 5 Şubat 2027.",
+      "maddeler": [
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "Vergi borçlarına %18 faizle 72 aya kadar taksit: son başvuru 5 Şubat 2027 (Tahsilat Genel Tebliği Seri: B Sıra No: 21)",
+          "metin": "Vadesi 30 Kasım 2026'ya kadar (bu tarih dahil) geldiği hâlde ödenmemiş, vergi dairelerince takip edilen borçlar 5 Şubat 2027'ye kadar başvurulması şartıyla yıllık %18 tecil faiziyle taksitlendirilebilecek; ilk taksit Şubat 2027'de ödenecek. Defter tutan faal mükelleflerde likidite oranına göre 48, 60 ya da 72, diğer borçlularda 60, KDV borçlarında ise 36 eşit taksit uygulanacak; ÖTV, BSMV ve 2026 yılına ait geçici vergi kapsam dışında. Hâlen ödenmekte olan tecillerin kalan taksitlerine de başvuru aranmadan 3 Aralık 2026'dan itibaren %18 uygulanacak; bir takvim yılında en fazla iki taksitin, izleyen taksit süresi içinde ödenmek kaydıyla aksatılması tecili bozmayacak.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-4.htm",
+          "site": "#h-tecil",
+          "siteAd": "Vergi Borcu Taksitlendirme Hesaplama"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-12-02",
+      "sayi": "33448",
+      "url": "https://www.resmigazete.gov.tr/02.12.2026",
+      "ozet": "Mükellefleri doğrudan etkileyen yeni bir oran ya da yükümlülük yok; Anayasa Mahkemesi, tasfiye edilen tasarruf finansman şirketlerinin sahiplerinden TMSF'nin tahsilat yapmasına imkân veren ibareleri iptal etti, maden rödövans sözleşmelerinde işçilik sorumluluğunu rödövansçıya bırakan kuralı ise yerinde bıraktı.",
+      "maddeler": [
+        {
+          "etiket": "FİNANS",
+          "baslik": "Tasarruf finansman şirketi sahiplerinden TMSF tahsilatına imkân veren ibareler iptal edildi (AYM E: 2026/64, K: 2026/180)",
+          "metin": "6361 sayılı Kanun'un geçici 9. maddesinin (3) numaralı fıkrası, tasfiye edilen tasarruf finansman şirketlerinin sözleşmelerini devralan şirkete TMSF'nin ödediği tutarların, devreden şirketin yanında sahiplerinden de takip ve tahsil edilmesine imkân veriyordu. Anayasa Mahkemesi, Danıştay'ın başvurusu üzerine fıkradaki \"sahiplerinden ve/veya\" ve \"ya da sahiplerinin\" ibarelerini oybirliğiyle iptal etti.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf"
+        },
+        {
+          "etiket": "ÇALIŞMA",
+          "baslik": "Maden rödövans sözleşmelerinde hukuki sorumluluk rödövansçıda kalmaya devam ediyor (AYM E: 2026/15, K: 2026/144)",
+          "metin": "Bir iş mahkemesi, Maden Kanunu'nun ek 7. maddesinde rödövans sözleşmesiyle yürütülen madencilik faaliyetlerinden doğan İş Kanunu ile iş sağlığı ve güvenliği sorumluluklarını rödövansçıya bırakan kuraldaki \"ve hukuki\" ibaresinin iptalini istemişti. Anayasa Mahkemesi ibareyi Anayasa'ya aykırı bulmadı ve itirazı oyçokluğuyla reddetti; mevcut uygulama aynen sürüyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-12-01",
+      "sayi": "33447",
+      "url": "https://www.resmigazete.gov.tr/01.12.2026",
+      "ozet": "Mükellefleri doğrudan etkileyen yeni bir oran ya da yükümlülük yok; Anayasa Mahkemesi anonim şirket genel kurul kararlarının iptaline ilişkin kuralı Anayasa'ya uygun buldu, ayrıca kamu idarelerinin malî raporlamasına ilişkin Kavramsal Çerçeve yayımlandı.",
+      "maddeler": [
+        {
+          "etiket": "TİCARET",
+          "baslik": "Anonim şirkette usulsüz çağrı nedeniyle iptal davası kuralı yerinde kaldı (AYM E: 2026/62, K: 2026/211)",
+          "metin": "Bir bölge adliye mahkemesi, Türk Ticaret Kanunu'nun 446. maddesinde, çağrının usulüne göre yapılmadığını ileri süren pay sahibinin iptal davası açabilmesi için bu aykırılığın genel kurul kararının alınmasında etkili olmasını arayan kuralın iptalini istemişti. Anayasa Mahkemesi kuralı Anayasa'ya aykırı bulmadı ve itirazı reddetti; mevcut uygulama aynen sürüyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-8.pdf"
+        },
+        {
+          "etiket": "SGK",
+          "baslik": "En düşük emekli aylığı kuralına yönelik iptal davasında karar verilmedi (AYM E: 2026/29, K: 2026/194)",
+          "metin": "5510 sayılı Kanun'un ek 19. maddesindeki en düşük aylık tutarını 20.000 TL'ye çıkaran 7573 sayılı Kanun hükmünün iptali istenmişti. Tutar, 7590 sayılı Kanun'la 2026 Temmuz ödeme döneminden itibaren 23.552 TL olarak değiştirildiği için Mahkeme, konusu kalmayan istem hakkında karar verilmesine yer olmadığına hükmetti.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-4.pdf"
+        },
+        {
+          "etiket": "MUHASEBE",
+          "baslik": "Kamu idarelerinin malî raporlamasına ilişkin Kavramsal Çerçeve yayımlandı",
+          "metin": "Devlet Muhasebesi Standartları Kurulu, kamu kurum ve kuruluşlarının genel amaçlı malî raporlarının hazırlanması ve sunulmasında esas alınacak Kavramsal Çerçeve'yi yayımladı. Düzenleme kamu idarelerinin muhasebesine yöneliktir; özel sektör işletmelerinin defter ve beyan düzenini değiştirmez.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-2.pdf"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-11-30",
+      "sayi": "33446",
+      "url": "https://www.resmigazete.gov.tr/30.11.2026",
+      "ozet": "Anayasa Mahkemesi, konkordatoda geçici mühlet tedbirlerine karşı kanun yolunu kapatan kuralı iptal etti, kıdem tazminatı tavanına yönelik iptal istemini ise reddetti; ayrıca Ekim 2026 dahilde işleme izin belgesi listeleri yayımlandı.",
+      "maddeler": [
+        {
+          "etiket": "TİCARET",
+          "baslik": "Konkordatoda geçici mühlet tedbirlerine kanun yolu açılıyor (AYM E: 2026/48, K: 2026/149)",
+          "metin": "Anayasa Mahkemesi, İcra ve İflas Kanunu'nun 287. maddesinin altıncı fıkrasındaki, geçici mühlet sırasında verilen tedbir kararlarına karşı kanun yoluna başvurulamayacağına ilişkin ibareleri iptal etti. İptal, kararın yayımından dokuz ay sonra yürürlüğe girecek.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-7.pdf"
+        },
+        {
+          "etiket": "ÇALIŞMA",
+          "baslik": "Kıdem tazminatı tavanına yönelik iptal istemi reddedildi (AYM E: 2025/149, K: 2026/159)",
+          "metin": "Bir iş mahkemesinin başvurusu üzerine, 1475 sayılı İş Kanunu'nun 14. maddesinin kıdem tazminatına üst sınır getiren on üçüncü fıkrası incelendi. Mahkeme çoğunluğu kuralı Anayasa'ya aykırı bulmadı; kıdem tazminatı tavanı uygulaması aynen sürüyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-11-29",
+      "sayi": "33445",
+      "url": "https://www.resmigazete.gov.tr/29.11.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca Mersin Büyükşehir Belediyesi İmar Yönetmeliği yayımlandı.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-11-28",
+      "sayi": "33444",
+      "url": "https://www.resmigazete.gov.tr/28.11.2026",
+      "ozet": "Gider Vergileri Kanunu'nun 34. maddesindeki vergi oranına ilişkin Cumhurbaşkanı Kararının süresi 31 Aralık 2027'ye uzatıldı; ayrıca bir elektronik para kuruluşunun faaliyet izni iptal edildi ve iki teknoloji geliştirme bölgesine ek alan tanımlandı.",
+      "maddeler": [
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "Gider Vergileri Kanunu md. 34/5 oran kararının süresi 31.12.2027'ye uzatıldı (Karar Sayısı: 12059)",
+          "metin": "6802 sayılı Gider Vergileri Kanunu'nun 34. maddesinin beşinci fıkrasındaki vergi oranını belirleyen 30/4/2026 tarihli ve 11263 sayılı Cumhurbaşkanı Kararının ekindeki “31/12/2026” tarihi “31/12/2027” olarak değiştirildi. Değişiklik 1/1/2027'de yürürlüğe giriyor; oranın kendisinde değişiklik yapılmadı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-5.pdf"
+        },
+        {
+          "etiket": "FİNANS",
+          "baslik": "Fintlix Elektronik Para ve Ödeme Hizmetleri A.Ş.'nin faaliyet izni iptal edildi",
+          "metin": "Merkez Bankasının 27/11/2026 tarihli kararıyla, şirketin elektronik para kuruluşu olarak faaliyet izni 6493 sayılı Kanun uyarınca iptal edildi. Bu kuruluşla çalışan işletmelerin ödeme ve tahsilat düzenlerini gözden geçirmesi yerinde olur.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-19.pdf"
+        },
+        {
+          "etiket": "TEŞVİK",
+          "baslik": "İki teknoloji geliştirme bölgesine ek alan (Karar Sayısı: 12057, 12058)",
+          "metin": "Bandırma Onyedi Eylül Üniversitesi Teknoloji Geliştirme Bölgesi için Doğanpınar Ek Alanı, Bursa Teknik Üniversitesi Teknoloji Geliştirme Bölgesi için Bursa INNOHUB Ek Alanı belirlendi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-3.pdf"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-11-27",
+      "sayi": "33443",
+      "url": "https://www.resmigazete.gov.tr/27.11.2026",
+      "ozet": "Gecikme zammı aylık %3,2'ye, tecil faizi yıllık %29'a indirildi; ayrıca Asya Altyapı Yatırım Bankası kredilerinde KKDF kesintisi sıfırlandı.",
+      "maddeler": [
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "Gecikme zammı aylık %3,2 olarak belirlendi (Karar Sayısı: 12028)",
+          "metin": "6183 sayılı Kanun'un 51. maddesinin birinci fıkrasındaki gecikme zammı oranı, her ay için ayrı ayrı uygulanmak üzere %3,2 olarak belirlendi. Karar 26 Kasım 2026 tarihli olup 27 Kasım 2026'da yayımlandı; metninde ayrı bir yürürlük tarihi yer almıyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf"
+        },
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "Tecil faizi yıllık %39'dan %29'a indirildi (Tahsilat Genel Tebliği Seri: C Sıra No: 10)",
+          "metin": "27 Kasım 2026'dan itibaren yapılacak tecil başvurularında yıllık %29 tecil faizi uygulanacak. Daha önce yapılmış ve henüz sonuçlanmamış başvurularda 27 Kasım'a kadarki süre için eski oran, sonrası için %29 geçerli; önceden tecil edilip şartlarına uygun ödenen borçların kalan taksitlerine oranın uygulanması Seri: A Sıra No: 1 Tebliğdeki açıklamalara göre yapılacak.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-22.htm",
+          "site": "#h-tecil",
+          "siteAd": "Vergi Borcu Taksitlendirme Hesaplama"
+        },
+        {
+          "etiket": "FİNANS",
+          "baslik": "Asya Altyapı Yatırım Bankası kredilerinde KKDF kesintisi sıfırlandı (Karar Sayısı: 12027)",
+          "metin": "Bankalar ve finansman şirketleri dışında Türkiye'de yerleşik kişilerin Asya Altyapı Yatırım Bankasından sağladıkları kredilerde Kaynak Kullanımını Destekleme Fonu kesintisi oranı %0 olarak belirlendi. Karar yayımı tarihinde yürürlüğe girdi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-14.pdf"
+        },
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "AB ile Türkiye'nin yetkilendirilmiş yükümlü programlarının karşılıklı tanınması kararı onaylandı (Karar Sayısı: 12025)",
+          "metin": "AB-Türkiye Gümrük İşbirliği Komitesinin, iki tarafın Yetkilendirilmiş Yükümlü Statüsü programlarının karşılıklı tanınmasına ilişkin 16 Temmuz 2026 tarihli ve 1/2026 sayılı kararı onaylanarak yayımlandı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-12.pdf"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-11-26",
+      "sayi": "33442",
+      "url": "https://www.resmigazete.gov.tr/26.11.2026",
+      "ozet": "Çin ve Tayland menşeli plastik bebek beslenme ve bakım ürünlerinin ithalatındaki dampinge karşı önlemin sürdürülmesine karar verildi; vergi ve SGK tarafında düzenleme yok.",
+      "maddeler": [
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "Bebek ürünleri ithalatında dampinge karşı önlem sürüyor (Tebliğ No: 2026/33)",
+          "metin": "Çin ve Tayland menşeli plastik emzik, biberon ve diğer bebek beslenme-bakım ürünlerine ilişkin nihai gözden geçirme soruşturması tamamlandı; mevcut dampinge karşı önlemin uygulanmaya devam etmesine karar verildi. Tebliğ yayımı tarihinde yürürlüğe girdi; önlem kural olarak 5 yıl geçerli, tutarlar tebliğdeki tabloda yer alıyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261126-4.htm"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-11-25",
+      "sayi": "33441",
+      "url": "https://www.resmigazete.gov.tr/25.11.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca atama kararları ve iki üniversite yönetmeliği yayımlandı.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-11-24",
+      "sayi": "33440",
+      "url": "https://www.resmigazete.gov.tr/24.11.2026",
+      "ozet": "2026 yılı yeniden değerleme oranı %27,83 olarak ilan edildi; e-Belge tebliğinde 1 Ocak 2027'de yürürlüğe girecek değişiklikler yapıldı.",
+      "maddeler": [
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "2026 yılı yeniden değerleme oranı: %27,83 (VUK Genel Tebliği Sıra No: 599)",
+          "metin": "Hazine ve Maliye Bakanlığı 2026 yılı için yeniden değerleme oranını %27,83 olarak ilan etti. Aynı oran 2026 yılının son geçici vergi döneminde de uygulanacak.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-3.htm"
+        },
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "e-Belgede bilgi fişi kalkıyor, cihazdan e-Arşiv Fatura geliyor (VUK Genel Tebliği Sıra No: 598)",
+          "metin": "509 sıra numaralı tebliğde yapılan değişiklikle “bilgi fişi” uygulaması kaldırıldı; e-Arşiv Fatura uygulamasına dahil olmayan mükellefler 1 Ocak 2027'den itibaren faturalarını izin verilen yeni nesil ödeme kaydedici cihazlar, taksi mali cihazları veya mobil ödeme ve e-belge sistemi üzerinden e-Arşiv Fatura olarak düzenleyebilecek. Cihazın arızalanması ya da çalınması kâğıt belge düzenlenebilecek haller arasına alındı; e-Serbest Meslek Makbuzu düzenleyen cihazı iş yerinde bulunduran hekimlerin ayrıca POS cihazı kullanması gerekmeyecek. Tebliğ 1 Ocak 2027'de yürürlüğe giriyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-2.htm",
+          "site": "#h-ebelge598",
+          "siteAd": "e-Belge 2027 Değişiklikleri (598 Tebliğ)"
+        },
+        {
+          "etiket": "TEŞVİK",
+          "baslik": "Hayvancılık desteklemeleri tebliğinde değişiklik (No: 2026/29)",
+          "metin": "Tarım ve Orman Bakanlığı, hayvancılık desteklemelerinin uygulama esaslarını güncelledi; buzağı, kuzu-oğlak, atık ve arıcılık desteklerinin şartlarında değişiklik yapıldı, bazı ilave destekler eklendi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-4.htm"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-11-23",
+      "sayi": "33439",
+      "url": "https://www.resmigazete.gov.tr/23.11.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca bir üniversiteye ait iki yönetmelik değişikliği yayımlandı.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-11-22",
+      "sayi": "33438",
+      "url": "https://www.resmigazete.gov.tr/22.11.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca iki üniversite yönetmeliği yayımlandı.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-11-21",
+      "sayi": "33437",
+      "url": "https://www.resmigazete.gov.tr/21.11.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından yeni bir mevzuat düzenlemesi yok. Milletlerarası anlaşmalara ilişkin onay kararları (aralarında kırsal kalkınma desteklerine dönük IPARD III anlaşması da var), atama kararları, ilaç tanıtımına ilişkin bir yönetmelik değişikliği ve Danıştay Dördüncü Dairesinin bir kararı yayımlandı.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-11-20",
+      "sayi": "33436",
+      "url": "https://www.resmigazete.gov.tr/20.11.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca belediye meclislerinin çalışmasına ilişkin bir yönetmelik değişikliği, akaryakıt ve LPG piyasasına dönük iki EPDK kararı ile Nükleer Düzenleme Kurulu kararları yayımlandı.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-11-19",
+      "sayi": "33435",
+      "url": "https://www.resmigazete.gov.tr/19.11.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca pilot lisanslarına ilişkin bir yönetmelik değişikliği ile iki üniversite yönetmeliği yayımlandı.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-11-18",
+      "sayi": "33434",
+      "url": "https://www.resmigazete.gov.tr/18.11.2026",
+      "ozet": "İplik ithalatındaki dampinge karşı önlemler uzatıldı, Türkiye–Ukrayna Serbest Ticaret Anlaşması'nın yürürlük tarihi tespit edildi, yabancı yatırımcılara ikamet izni şartları belirlendi ve bir katılım bankası TMSF'ye devredildi.",
+      "maddeler": [
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "Kesik elyaf ipliği ithalatında dampinge karşı önlemler sürüyor",
+          "metin": "Çin, Endonezya, Hindistan, Malezya, Pakistan, Tayland ve Vietnam menşeli sentetik veya suni devamsız liflerden ipliklerin (55.08, 55.09, 55.10 ve 55.11 pozisyonları, bazı alt pozisyonlar hariç) ithalatındaki dampinge karşı önlemlerin, nihai gözden geçirme soruşturması sonucunda aynı şekilde uygulanmasına karar verildi. Önlem tutarı ülkeye ve firmaya göre değişiyor; Tebliğ yayımı tarihinde yürürlüğe girdi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-5.htm"
+        },
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "Türkiye–Ukrayna Serbest Ticaret Anlaşması'nın yürürlük tarihi tespit edildi",
+          "metin": "3 Şubat 2022'de Kiev'de imzalanan Türkiye–Ukrayna Serbest Ticaret Anlaşması'nın 1 Ekim 2026'da yürürlüğe girdiği Cumhurbaşkanı Kararıyla tespit edildi. Aynı kararda dört başka anlaşmanın yürürlük tarihleri de yer alıyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-1.pdf"
+        },
+        {
+          "etiket": "YATIRIM",
+          "baslik": "Yabancı yatırımcılara 3 ve 5 yıllık ikamet izni",
+          "metin": "Türkiye'de çalışmayan ancak belirlenen tutarda yatırım yapan yabancılara, eşlerine ve çocuklarına ikamet izni verilecek: en az 150.000 ABD doları ya da karşılığı döviz için 3 yıl, en az 200.000 ABD doları ya da karşılığı döviz için 5 yıl. Tutarın bankada mevduat, devlet borçlanma aracı, gayrimenkul ya da girişim sermayesi yatırım fonu payı veya bireysel emeklilik katkı payı olarak, izin süresinin yarısı boyunca tutulması gerekiyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-3.pdf"
+        },
+        {
+          "etiket": "FİNANS",
+          "baslik": "Adil Katılım Bankası TMSF'ye devredildi",
+          "metin": "BDDK'nın 17/11/2026 tarihli ve 11601 sayılı kararıyla Adil Katılım Bankası A.Ş.'nin temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredildi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-6.pdf"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-11-17",
+      "sayi": "33433",
+      "url": "https://www.resmigazete.gov.tr/17.11.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca Adli Tıp Kurumu personeline ilişkin bir yönetmelik değişikliği, bir üniversite merkez yönetmeliğinin kaldırılması ve bir Anayasa Mahkemesi kararı yayımlandı.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-11-16",
+      "sayi": "33432",
+      "url": "https://www.resmigazete.gov.tr/16.11.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca iki üniversitenin eğitim-öğretim yönetmelikleri yayımlandı.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-11-15",
+      "sayi": "33431",
+      "url": "https://www.resmigazete.gov.tr/15.11.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok.",
+      "maddeler": [
+        {
+          "etiket": "ÇALIŞMA",
+          "baslik": "Ulusal meslek standartları tebliği (No: 2026/13)",
+          "metin": "Mesleki Yeterlilik Kurumu’nun yeni ve güncellenen ulusal meslek standartları yayımlandı. Mesleki yeterlilik belgesi zorunlu olan işlerde çalışan işyerleri kendi mesleklerinin listede olup olmadığına bakabilir.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261115-6.htm"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-11-14",
+      "sayi": "33430",
+      "url": "https://www.resmigazete.gov.tr/14.11.2026",
+      "ozet": "Vergi ve muhasebe açısından önemli bir düzenleme yok; sayıda ağırlıklı olarak kamulaştırma ve özelleştirme kararları var.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-11-13",
+      "sayi": "33429",
+      "url": "https://www.resmigazete.gov.tr/13.11.2026",
+      "ozet": "Vergi ve muhasebe açısından önemli bir düzenleme yok.",
+      "maddeler": []
+    },
+    {
+      "tarih": "2026-11-12",
+      "sayi": "33428",
+      "url": "https://www.resmigazete.gov.tr/12.11.2026",
+      "ozet": "",
+      "maddeler": [
+        {
+          "etiket": "SİGORTA",
+          "baslik": "Bütünleşik sigortalar yönetmeliği yayımlandı",
+          "metin": "Bir malın ya da hizmetin satıldığı yerde (mağaza, internet sitesi, abonelik) o ürünle bağlantılı olarak sunulan sigortaların kuralları belirlendi. Ürünle birlikte sigorta satan ya da satışına aracılık eden işletmeleri ve e-ticaret sitelerini ilgilendiriyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261112-2.htm"
+        },
+        {
+          "etiket": "SİGORTA",
+          "baslik": "Mesafeli sigorta sözleşmeleri yönetmeliğinde değişiklik",
+          "metin": "Sigortacılık kapsamında sayılan faaliyetler ile internet ve telefon gibi uzaktan kurulan sigorta sözleşmelerine ilişkin yönetmelikte değişiklik yapıldı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261112-3.htm"
+        }
+      ]
+    },
+    {
+      "tarih": "2026-11-11",
+      "sayi": "33427",
+      "url": "https://www.resmigazete.gov.tr/11.11.2026",
+      "ozet": "",
+      "maddeler": [
+        {
+          "etiket": "FİNANS",
+          "baslik": "İki ödeme ve elektronik para kuruluşunun faaliyet izni iptal edildi",
+          "metin": "A Ödeme ve Elektronik Para Hizmetleri A.Ş. ile Ozan Elektronik Para A.Ş.’nin faaliyet izinleri iptal edildi. Bu kuruluşlar üzerinden tahsilat yapan ya da bakiyesi bulunan işletmelerin hesaplarını kontrol etmesi yerinde olur.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261111-5.pdf"
+        },
+        {
+          "etiket": "DIŞ TİCARET",
+          "baslik": "Diş implantı parçalarında dampinge karşı önlem tablosu değişti",
+          "metin": "İthalatta Haksız Rekabetin Önlenmesine İlişkin 2025/4 sayılı Tebliğ’de, Kore menşeli protez diş bağlantı parçalarına (GTİP 9021.29) uygulanan önlem tablosu firma bazında yeniden düzenlendi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261111-3.htm"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "tarih": "2026-12-09",
-   "sayi": "33455",
-   "url": "https://www.resmigazete.gov.tr/09.12.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. (Resmî metinden henüz doğrulanmadı.)",
-   "dogrulanmadi": true,
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-12-08",
-   "sayi": "33454",
-   "url": "https://www.resmigazete.gov.tr/08.12.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. (Resmî metinden henüz doğrulanmadı.)",
-   "dogrulanmadi": true,
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-12-07",
-   "sayi": "33453",
-   "url": "https://www.resmigazete.gov.tr/07.12.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. (Resmî metinden henüz doğrulanmadı.)",
-   "dogrulanmadi": true,
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-12-06",
-   "sayi": "33452",
-   "url": "https://www.resmigazete.gov.tr/06.12.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Sayıda yalnızca Dışişleri Bakanlığına ve bir üniversiteye ait iki yönetmelik yer alıyor.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-12-05",
-   "sayi": "33451",
-   "url": "https://www.resmigazete.gov.tr/05.12.2026",
-   "ozet": "Vergi ve muhasebe açısından yeni bir düzenleme yok; tek kullanımlık plastik ürünlere 2028'den itibaren kademeli yasak ve işaretleme zorunluluğu getiren yönetmelik yayımlandı.",
-   "maddeler": [
-    {
-     "etiket": "TİCARET",
-     "baslik": "Tek kullanımlık plastiklere kademeli yasak: çatal-bıçak, tabak, pipet 2029'da piyasadan kalkıyor",
-     "metin": "Plastik içecek karıştırıcısı, pamuklu çubuk, yemek çubuğu, balon çubuğu ve okso-bozunur plastik ürünler 1 Temmuz 2028'den; plastik çatal, bıçak, kaşık, pipet, tabak ile köpük (EPS) gıda kabı ve bardaklar 1 Temmuz 2029'dan itibaren piyasaya arz edilemeyecek. İçecek bardağı, ıslak mendil, hijyenik ped ve filtreli tütün mamullerinde 1 Ocak 2028'den itibaren işaretleme zorunlu olacak, üç litreye kadar plastik içecek şişelerinde kapağın şişeye takılı kalması şartı 1 Temmuz 2028'de başlayacak; otel, kafe ve restoranların çok kullanımlık bardak ve kap seçeneğini öncelikli sunması, ıslak mendili yalnızca istenirse vermesi esası ise yayımla birlikte yürürlükte.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-8.htm"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-12-04",
-   "sayi": "33450",
-   "url": "https://www.resmigazete.gov.tr/04.12.2026",
-   "ozet": "Vergi ve muhasebe açısından yeni bir oran ya da yükümlülük yok; gümrükte sonradan kontrol kuralları güncellendi, ayrıca EPDK'nın 2027 yılı petrol piyasası gelir payı bedelleri dahil kurul kararları yayımlandı.",
-   "maddeler": [
-    {
-     "etiket": "GÜMRÜK",
-     "baslik": "Gümrükte sonradan kontrol: riskli işlemler veri analitiğiyle seçilecek, \"ikincil kontrol\" tanımlandı",
-     "metin": "Ticaret Bakanlığı, sonradan kontrole alınacak kişi ve işlemleri yapay zekâ ve büyük veri analizi gibi tekniklerle de belirleyecek; eşyanın tesliminden sonra beyanname ve belgeler üzerinden yapılan inceleme \"ikincil kontrol\" olarak yönetmeliğe girdi. Bu yolla seçilip denetime alındığı yazıyla bildirilen firmalar için, nihai bilgilendirme yazısının tebliğine kadar geçen süre Gümrük Kanununun 234 ve 235. maddelerindeki \"gümrük idaresince tespit\" sayılacak; denetim sırasında görüş istenen firmalar on gün içinde yanıt verecek, yazılı talep hâlinde on güne kadar ek süre verilebilecek.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261204-5.htm"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-12-03",
-   "sayi": "33449",
-   "url": "https://www.resmigazete.gov.tr/03.12.2026",
-   "ozet": "Vergi dairesine olan ve vadesi 30 Kasım 2026'ya kadar gelmiş borçlar için yıllık %18 tecil faiziyle 72 aya kadar taksitlendirme imkânı getirildi; başvuru için son gün 5 Şubat 2027.",
-   "maddeler": [
-    {
-     "etiket": "VERGİ",
-     "onemli": true,
-     "baslik": "Vergi borçlarına %18 faizle 72 aya kadar taksit: son başvuru 5 Şubat 2027 (Tahsilat Genel Tebliği Seri: B Sıra No: 21)",
-     "metin": "Vadesi 30 Kasım 2026'ya kadar (bu tarih dahil) geldiği hâlde ödenmemiş, vergi dairelerince takip edilen borçlar 5 Şubat 2027'ye kadar başvurulması şartıyla yıllık %18 tecil faiziyle taksitlendirilebilecek; ilk taksit Şubat 2027'de ödenecek. Defter tutan faal mükelleflerde likidite oranına göre 48, 60 ya da 72, diğer borçlularda 60, KDV borçlarında ise 36 eşit taksit uygulanacak; ÖTV, BSMV ve 2026 yılına ait geçici vergi kapsam dışında. Hâlen ödenmekte olan tecillerin kalan taksitlerine de başvuru aranmadan 3 Aralık 2026'dan itibaren %18 uygulanacak; bir takvim yılında en fazla iki taksitin, izleyen taksit süresi içinde ödenmek kaydıyla aksatılması tecili bozmayacak.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-4.htm",
-     "site": "#h-tecil",
-     "siteAd": "Vergi Borcu Taksitlendirme Hesaplama"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-12-02",
-   "sayi": "33448",
-   "url": "https://www.resmigazete.gov.tr/02.12.2026",
-   "ozet": "Mükellefleri doğrudan etkileyen yeni bir oran ya da yükümlülük yok; Anayasa Mahkemesi, tasfiye edilen tasarruf finansman şirketlerinin sahiplerinden TMSF'nin tahsilat yapmasına imkân veren ibareleri iptal etti, maden rödövans sözleşmelerinde işçilik sorumluluğunu rödövansçıya bırakan kuralı ise yerinde bıraktı.",
-   "maddeler": [
-    {
-     "etiket": "FİNANS",
-     "baslik": "Tasarruf finansman şirketi sahiplerinden TMSF tahsilatına imkân veren ibareler iptal edildi (AYM E: 2026/64, K: 2026/180)",
-     "metin": "6361 sayılı Kanun'un geçici 9. maddesinin (3) numaralı fıkrası, tasfiye edilen tasarruf finansman şirketlerinin sözleşmelerini devralan şirkete TMSF'nin ödediği tutarların, devreden şirketin yanında sahiplerinden de takip ve tahsil edilmesine imkân veriyordu. Anayasa Mahkemesi, Danıştay'ın başvurusu üzerine fıkradaki \"sahiplerinden ve/veya\" ve \"ya da sahiplerinin\" ibarelerini oybirliğiyle iptal etti.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf"
-    },
-    {
-     "etiket": "ÇALIŞMA",
-     "baslik": "Maden rödövans sözleşmelerinde hukuki sorumluluk rödövansçıda kalmaya devam ediyor (AYM E: 2026/15, K: 2026/144)",
-     "metin": "Bir iş mahkemesi, Maden Kanunu'nun ek 7. maddesinde rödövans sözleşmesiyle yürütülen madencilik faaliyetlerinden doğan İş Kanunu ile iş sağlığı ve güvenliği sorumluluklarını rödövansçıya bırakan kuraldaki \"ve hukuki\" ibaresinin iptalini istemişti. Anayasa Mahkemesi ibareyi Anayasa'ya aykırı bulmadı ve itirazı oyçokluğuyla reddetti; mevcut uygulama aynen sürüyor.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-12-01",
-   "sayi": "33447",
-   "url": "https://www.resmigazete.gov.tr/01.12.2026",
-   "ozet": "Mükellefleri doğrudan etkileyen yeni bir oran ya da yükümlülük yok; Anayasa Mahkemesi anonim şirket genel kurul kararlarının iptaline ilişkin kuralı Anayasa'ya uygun buldu, ayrıca kamu idarelerinin malî raporlamasına ilişkin Kavramsal Çerçeve yayımlandı.",
-   "maddeler": [
-    {
-     "etiket": "TİCARET",
-     "baslik": "Anonim şirkette usulsüz çağrı nedeniyle iptal davası kuralı yerinde kaldı (AYM E: 2026/62, K: 2026/211)",
-     "metin": "Bir bölge adliye mahkemesi, Türk Ticaret Kanunu'nun 446. maddesinde, çağrının usulüne göre yapılmadığını ileri süren pay sahibinin iptal davası açabilmesi için bu aykırılığın genel kurul kararının alınmasında etkili olmasını arayan kuralın iptalini istemişti. Anayasa Mahkemesi kuralı Anayasa'ya aykırı bulmadı ve itirazı reddetti; mevcut uygulama aynen sürüyor.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-8.pdf"
-    },
-    {
-     "etiket": "SGK",
-     "baslik": "En düşük emekli aylığı kuralına yönelik iptal davasında karar verilmedi (AYM E: 2026/29, K: 2026/194)",
-     "metin": "5510 sayılı Kanun'un ek 19. maddesindeki en düşük aylık tutarını 20.000 TL'ye çıkaran 7573 sayılı Kanun hükmünün iptali istenmişti. Tutar, 7590 sayılı Kanun'la 2026 Temmuz ödeme döneminden itibaren 23.552 TL olarak değiştirildiği için Mahkeme, konusu kalmayan istem hakkında karar verilmesine yer olmadığına hükmetti.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-4.pdf"
-    },
-    {
-     "etiket": "MUHASEBE",
-     "baslik": "Kamu idarelerinin malî raporlamasına ilişkin Kavramsal Çerçeve yayımlandı",
-     "metin": "Devlet Muhasebesi Standartları Kurulu, kamu kurum ve kuruluşlarının genel amaçlı malî raporlarının hazırlanması ve sunulmasında esas alınacak Kavramsal Çerçeve'yi yayımladı. Düzenleme kamu idarelerinin muhasebesine yöneliktir; özel sektör işletmelerinin defter ve beyan düzenini değiştirmez.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-2.pdf"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-11-30",
-   "sayi": "33446",
-   "url": "https://www.resmigazete.gov.tr/30.11.2026",
-   "ozet": "Anayasa Mahkemesi, konkordatoda geçici mühlet tedbirlerine karşı kanun yolunu kapatan kuralı iptal etti, kıdem tazminatı tavanına yönelik iptal istemini ise reddetti; ayrıca Ekim 2026 dahilde işleme izin belgesi listeleri yayımlandı.",
-   "maddeler": [
-    {
-     "etiket": "TİCARET",
-     "baslik": "Konkordatoda geçici mühlet tedbirlerine kanun yolu açılıyor (AYM E: 2026/48, K: 2026/149)",
-     "metin": "Anayasa Mahkemesi, İcra ve İflas Kanunu'nun 287. maddesinin altıncı fıkrasındaki, geçici mühlet sırasında verilen tedbir kararlarına karşı kanun yoluna başvurulamayacağına ilişkin ibareleri iptal etti. İptal, kararın yayımından dokuz ay sonra yürürlüğe girecek.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-7.pdf"
-    },
-    {
-     "etiket": "ÇALIŞMA",
-     "baslik": "Kıdem tazminatı tavanına yönelik iptal istemi reddedildi (AYM E: 2025/149, K: 2026/159)",
-     "metin": "Bir iş mahkemesinin başvurusu üzerine, 1475 sayılı İş Kanunu'nun 14. maddesinin kıdem tazminatına üst sınır getiren on üçüncü fıkrası incelendi. Mahkeme çoğunluğu kuralı Anayasa'ya aykırı bulmadı; kıdem tazminatı tavanı uygulaması aynen sürüyor.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-11-29",
-   "sayi": "33445",
-   "url": "https://www.resmigazete.gov.tr/29.11.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca Mersin Büyükşehir Belediyesi İmar Yönetmeliği yayımlandı.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-11-28",
-   "sayi": "33444",
-   "url": "https://www.resmigazete.gov.tr/28.11.2026",
-   "ozet": "Gider Vergileri Kanunu'nun 34. maddesindeki vergi oranına ilişkin Cumhurbaşkanı Kararının süresi 31 Aralık 2027'ye uzatıldı; ayrıca bir elektronik para kuruluşunun faaliyet izni iptal edildi ve iki teknoloji geliştirme bölgesine ek alan tanımlandı.",
-   "maddeler": [
-    {
-     "etiket": "VERGİ",
-     "onemli": true,
-     "baslik": "Gider Vergileri Kanunu md. 34/5 oran kararının süresi 31.12.2027'ye uzatıldı (Karar Sayısı: 12059)",
-     "metin": "6802 sayılı Gider Vergileri Kanunu'nun 34. maddesinin beşinci fıkrasındaki vergi oranını belirleyen 30/4/2026 tarihli ve 11263 sayılı Cumhurbaşkanı Kararının ekindeki “31/12/2026” tarihi “31/12/2027” olarak değiştirildi. Değişiklik 1/1/2027'de yürürlüğe giriyor; oranın kendisinde değişiklik yapılmadı.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-5.pdf"
-    },
-    {
-     "etiket": "FİNANS",
-     "baslik": "Fintlix Elektronik Para ve Ödeme Hizmetleri A.Ş.'nin faaliyet izni iptal edildi",
-     "metin": "Merkez Bankasının 27/11/2026 tarihli kararıyla, şirketin elektronik para kuruluşu olarak faaliyet izni 6493 sayılı Kanun uyarınca iptal edildi. Bu kuruluşla çalışan işletmelerin ödeme ve tahsilat düzenlerini gözden geçirmesi yerinde olur.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-19.pdf"
-    },
-    {
-     "etiket": "TEŞVİK",
-     "baslik": "İki teknoloji geliştirme bölgesine ek alan (Karar Sayısı: 12057, 12058)",
-     "metin": "Bandırma Onyedi Eylül Üniversitesi Teknoloji Geliştirme Bölgesi için Doğanpınar Ek Alanı, Bursa Teknik Üniversitesi Teknoloji Geliştirme Bölgesi için Bursa INNOHUB Ek Alanı belirlendi.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-3.pdf"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-11-27",
-   "sayi": "33443",
-   "url": "https://www.resmigazete.gov.tr/27.11.2026",
-   "ozet": "Gecikme zammı aylık %3,2'ye, tecil faizi yıllık %29'a indirildi; ayrıca Asya Altyapı Yatırım Bankası kredilerinde KKDF kesintisi sıfırlandı.",
-   "maddeler": [
-    {
-     "etiket": "VERGİ",
-     "onemli": true,
-     "baslik": "Gecikme zammı aylık %3,2 olarak belirlendi (Karar Sayısı: 12028)",
-     "metin": "6183 sayılı Kanun'un 51. maddesinin birinci fıkrasındaki gecikme zammı oranı, her ay için ayrı ayrı uygulanmak üzere %3,2 olarak belirlendi. Karar 26 Kasım 2026 tarihli olup 27 Kasım 2026'da yayımlandı; metninde ayrı bir yürürlük tarihi yer almıyor.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf"
-    },
-    {
-     "etiket": "VERGİ",
-     "onemli": true,
-     "baslik": "Tecil faizi yıllık %39'dan %29'a indirildi (Tahsilat Genel Tebliği Seri: C Sıra No: 10)",
-     "metin": "27 Kasım 2026'dan itibaren yapılacak tecil başvurularında yıllık %29 tecil faizi uygulanacak. Daha önce yapılmış ve henüz sonuçlanmamış başvurularda 27 Kasım'a kadarki süre için eski oran, sonrası için %29 geçerli; önceden tecil edilip şartlarına uygun ödenen borçların kalan taksitlerine oranın uygulanması Seri: A Sıra No: 1 Tebliğdeki açıklamalara göre yapılacak.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-22.htm",
-     "site": "#h-tecil",
-     "siteAd": "Vergi Borcu Taksitlendirme Hesaplama"
-    },
-    {
-     "etiket": "FİNANS",
-     "baslik": "Asya Altyapı Yatırım Bankası kredilerinde KKDF kesintisi sıfırlandı (Karar Sayısı: 12027)",
-     "metin": "Bankalar ve finansman şirketleri dışında Türkiye'de yerleşik kişilerin Asya Altyapı Yatırım Bankasından sağladıkları kredilerde Kaynak Kullanımını Destekleme Fonu kesintisi oranı %0 olarak belirlendi. Karar yayımı tarihinde yürürlüğe girdi.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-14.pdf"
-    },
-    {
-     "etiket": "GÜMRÜK",
-     "baslik": "AB ile Türkiye'nin yetkilendirilmiş yükümlü programlarının karşılıklı tanınması kararı onaylandı (Karar Sayısı: 12025)",
-     "metin": "AB-Türkiye Gümrük İşbirliği Komitesinin, iki tarafın Yetkilendirilmiş Yükümlü Statüsü programlarının karşılıklı tanınmasına ilişkin 16 Temmuz 2026 tarihli ve 1/2026 sayılı kararı onaylanarak yayımlandı.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-12.pdf"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-11-26",
-   "sayi": "33442",
-   "url": "https://www.resmigazete.gov.tr/26.11.2026",
-   "ozet": "Çin ve Tayland menşeli plastik bebek beslenme ve bakım ürünlerinin ithalatındaki dampinge karşı önlemin sürdürülmesine karar verildi; vergi ve SGK tarafında düzenleme yok.",
-   "maddeler": [
-    {
-     "etiket": "GÜMRÜK",
-     "baslik": "Bebek ürünleri ithalatında dampinge karşı önlem sürüyor (Tebliğ No: 2026/33)",
-     "metin": "Çin ve Tayland menşeli plastik emzik, biberon ve diğer bebek beslenme-bakım ürünlerine ilişkin nihai gözden geçirme soruşturması tamamlandı; mevcut dampinge karşı önlemin uygulanmaya devam etmesine karar verildi. Tebliğ yayımı tarihinde yürürlüğe girdi; önlem kural olarak 5 yıl geçerli, tutarlar tebliğdeki tabloda yer alıyor.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261126-4.htm"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-11-25",
-   "sayi": "33441",
-   "url": "https://www.resmigazete.gov.tr/25.11.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca atama kararları ve iki üniversite yönetmeliği yayımlandı.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-11-24",
-   "sayi": "33440",
-   "url": "https://www.resmigazete.gov.tr/24.11.2026",
-   "ozet": "2026 yılı yeniden değerleme oranı %27,83 olarak ilan edildi; e-Belge tebliğinde 1 Ocak 2027'de yürürlüğe girecek değişiklikler yapıldı.",
-   "maddeler": [
-    {
-     "etiket": "VERGİ",
-     "onemli": true,
-     "baslik": "2026 yılı yeniden değerleme oranı: %27,83 (VUK Genel Tebliği Sıra No: 599)",
-     "metin": "Hazine ve Maliye Bakanlığı 2026 yılı için yeniden değerleme oranını %27,83 olarak ilan etti. Aynı oran 2026 yılının son geçici vergi döneminde de uygulanacak.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-3.htm"
-    },
-    {
-     "etiket": "VERGİ",
-     "onemli": true,
-     "baslik": "e-Belgede bilgi fişi kalkıyor, cihazdan e-Arşiv Fatura geliyor (VUK Genel Tebliği Sıra No: 598)",
-     "metin": "509 sıra numaralı tebliğde yapılan değişiklikle “bilgi fişi” uygulaması kaldırıldı; e-Arşiv Fatura uygulamasına dahil olmayan mükellefler 1 Ocak 2027'den itibaren faturalarını izin verilen yeni nesil ödeme kaydedici cihazlar, taksi mali cihazları veya mobil ödeme ve e-belge sistemi üzerinden e-Arşiv Fatura olarak düzenleyebilecek. Cihazın arızalanması ya da çalınması kâğıt belge düzenlenebilecek haller arasına alındı; e-Serbest Meslek Makbuzu düzenleyen cihazı iş yerinde bulunduran hekimlerin ayrıca POS cihazı kullanması gerekmeyecek. Tebliğ 1 Ocak 2027'de yürürlüğe giriyor.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-2.htm",
-     "site": "#h-ebelge598",
-     "siteAd": "e-Belge 2027 Değişiklikleri (598 Tebliğ)"
-    },
-    {
-     "etiket": "TEŞVİK",
-     "baslik": "Hayvancılık desteklemeleri tebliğinde değişiklik (No: 2026/29)",
-     "metin": "Tarım ve Orman Bakanlığı, hayvancılık desteklemelerinin uygulama esaslarını güncelledi; buzağı, kuzu-oğlak, atık ve arıcılık desteklerinin şartlarında değişiklik yapıldı, bazı ilave destekler eklendi.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-4.htm"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-11-23",
-   "sayi": "33439",
-   "url": "https://www.resmigazete.gov.tr/23.11.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca bir üniversiteye ait iki yönetmelik değişikliği yayımlandı.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-11-22",
-   "sayi": "33438",
-   "url": "https://www.resmigazete.gov.tr/22.11.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca iki üniversite yönetmeliği yayımlandı.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-11-21",
-   "sayi": "33437",
-   "url": "https://www.resmigazete.gov.tr/21.11.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından yeni bir mevzuat düzenlemesi yok. Milletlerarası anlaşmalara ilişkin onay kararları (aralarında kırsal kalkınma desteklerine dönük IPARD III anlaşması da var), atama kararları, ilaç tanıtımına ilişkin bir yönetmelik değişikliği ve Danıştay Dördüncü Dairesinin bir kararı yayımlandı.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-11-20",
-   "sayi": "33436",
-   "url": "https://www.resmigazete.gov.tr/20.11.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca belediye meclislerinin çalışmasına ilişkin bir yönetmelik değişikliği, akaryakıt ve LPG piyasasına dönük iki EPDK kararı ile Nükleer Düzenleme Kurulu kararları yayımlandı.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-11-19",
-   "sayi": "33435",
-   "url": "https://www.resmigazete.gov.tr/19.11.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca pilot lisanslarına ilişkin bir yönetmelik değişikliği ile iki üniversite yönetmeliği yayımlandı.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-11-18",
-   "sayi": "33434",
-   "url": "https://www.resmigazete.gov.tr/18.11.2026",
-   "ozet": "İplik ithalatındaki dampinge karşı önlemler uzatıldı, Türkiye–Ukrayna Serbest Ticaret Anlaşması'nın yürürlük tarihi tespit edildi, yabancı yatırımcılara ikamet izni şartları belirlendi ve bir katılım bankası TMSF'ye devredildi.",
-   "maddeler": [
-    {
-     "etiket": "GÜMRÜK",
-     "baslik": "Kesik elyaf ipliği ithalatında dampinge karşı önlemler sürüyor",
-     "metin": "Çin, Endonezya, Hindistan, Malezya, Pakistan, Tayland ve Vietnam menşeli sentetik veya suni devamsız liflerden ipliklerin (55.08, 55.09, 55.10 ve 55.11 pozisyonları, bazı alt pozisyonlar hariç) ithalatındaki dampinge karşı önlemlerin, nihai gözden geçirme soruşturması sonucunda aynı şekilde uygulanmasına karar verildi. Önlem tutarı ülkeye ve firmaya göre değişiyor; Tebliğ yayımı tarihinde yürürlüğe girdi.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-5.htm"
-    },
-    {
-     "etiket": "GÜMRÜK",
-     "baslik": "Türkiye–Ukrayna Serbest Ticaret Anlaşması'nın yürürlük tarihi tespit edildi",
-     "metin": "3 Şubat 2022'de Kiev'de imzalanan Türkiye–Ukrayna Serbest Ticaret Anlaşması'nın 1 Ekim 2026'da yürürlüğe girdiği Cumhurbaşkanı Kararıyla tespit edildi. Aynı kararda dört başka anlaşmanın yürürlük tarihleri de yer alıyor.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-1.pdf"
-    },
-    {
-     "etiket": "YATIRIM",
-     "baslik": "Yabancı yatırımcılara 3 ve 5 yıllık ikamet izni",
-     "metin": "Türkiye'de çalışmayan ancak belirlenen tutarda yatırım yapan yabancılara, eşlerine ve çocuklarına ikamet izni verilecek: en az 150.000 ABD doları ya da karşılığı döviz için 3 yıl, en az 200.000 ABD doları ya da karşılığı döviz için 5 yıl. Tutarın bankada mevduat, devlet borçlanma aracı, gayrimenkul ya da girişim sermayesi yatırım fonu payı veya bireysel emeklilik katkı payı olarak, izin süresinin yarısı boyunca tutulması gerekiyor.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-3.pdf"
-    },
-    {
-     "etiket": "FİNANS",
-     "baslik": "Adil Katılım Bankası TMSF'ye devredildi",
-     "metin": "BDDK'nın 17/11/2026 tarihli ve 11601 sayılı kararıyla Adil Katılım Bankası A.Ş.'nin temettü hariç ortaklık hakları ile yönetim ve denetimi Tasarruf Mevduatı Sigorta Fonuna devredildi.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-6.pdf"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-11-17",
-   "sayi": "33433",
-   "url": "https://www.resmigazete.gov.tr/17.11.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca Adli Tıp Kurumu personeline ilişkin bir yönetmelik değişikliği, bir üniversite merkez yönetmeliğinin kaldırılması ve bir Anayasa Mahkemesi kararı yayımlandı.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-11-16",
-   "sayi": "33432",
-   "url": "https://www.resmigazete.gov.tr/16.11.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca iki üniversitenin eğitim-öğretim yönetmelikleri yayımlandı.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-11-15",
-   "sayi": "33431",
-   "url": "https://www.resmigazete.gov.tr/15.11.2026",
-   "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok.",
-   "maddeler": [
-    {
-     "etiket": "ÇALIŞMA",
-     "baslik": "Ulusal meslek standartları tebliği (No: 2026/13)",
-     "metin": "Mesleki Yeterlilik Kurumu’nun yeni ve güncellenen ulusal meslek standartları yayımlandı. Mesleki yeterlilik belgesi zorunlu olan işlerde çalışan işyerleri kendi mesleklerinin listede olup olmadığına bakabilir.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261115-6.htm"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-11-14",
-   "sayi": "33430",
-   "url": "https://www.resmigazete.gov.tr/14.11.2026",
-   "ozet": "Vergi ve muhasebe açısından önemli bir düzenleme yok; sayıda ağırlıklı olarak kamulaştırma ve özelleştirme kararları var.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-11-13",
-   "sayi": "33429",
-   "url": "https://www.resmigazete.gov.tr/13.11.2026",
-   "ozet": "Vergi ve muhasebe açısından önemli bir düzenleme yok.",
-   "maddeler": []
-  },
-  {
-   "tarih": "2026-11-12",
-   "sayi": "33428",
-   "url": "https://www.resmigazete.gov.tr/12.11.2026",
-   "ozet": "",
-   "maddeler": [
-    {
-     "etiket": "SİGORTA",
-     "baslik": "Bütünleşik sigortalar yönetmeliği yayımlandı",
-     "metin": "Bir malın ya da hizmetin satıldığı yerde (mağaza, internet sitesi, abonelik) o ürünle bağlantılı olarak sunulan sigortaların kuralları belirlendi. Ürünle birlikte sigorta satan ya da satışına aracılık eden işletmeleri ve e-ticaret sitelerini ilgilendiriyor.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261112-2.htm"
-    },
-    {
-     "etiket": "SİGORTA",
-     "baslik": "Mesafeli sigorta sözleşmeleri yönetmeliğinde değişiklik",
-     "metin": "Sigortacılık kapsamında sayılan faaliyetler ile internet ve telefon gibi uzaktan kurulan sigorta sözleşmelerine ilişkin yönetmelikte değişiklik yapıldı.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261112-3.htm"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-11-11",
-   "sayi": "33427",
-   "url": "https://www.resmigazete.gov.tr/11.11.2026",
-   "ozet": "",
-   "maddeler": [
-    {
-     "etiket": "FİNANS",
-     "baslik": "İki ödeme ve elektronik para kuruluşunun faaliyet izni iptal edildi",
-     "metin": "A Ödeme ve Elektronik Para Hizmetleri A.Ş. ile Ozan Elektronik Para A.Ş.’nin faaliyet izinleri iptal edildi. Bu kuruluşlar üzerinden tahsilat yapan ya da bakiyesi bulunan işletmelerin hesaplarını kontrol etmesi yerinde olur.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261111-5.pdf"
-    },
-    {
-     "etiket": "DIŞ TİCARET",
-     "baslik": "Diş implantı parçalarında dampinge karşı önlem tablosu değişti",
-     "metin": "İthalatta Haksız Rekabetin Önlenmesine İlişkin 2025/4 sayılı Tebliğ’de, Kore menşeli protez diş bağlantı parçalarına (GTİP 9021.29) uygulanan önlem tablosu firma bazında yeniden düzenlendi.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261111-3.htm"
-    }
-   ]
-  }
- ]
+  ]
 }
