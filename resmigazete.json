@@ -1,7 +1,48 @@
 {
  "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
- "guncelleme": "2026-12-09",
+ "guncelleme": "2026-12-10",
  "gunler": [
+  {
+   "tarih": "2026-12-10",
+   "sayi": "33456",
+   "url": "https://www.resmigazete.gov.tr/10.12.2026",
+   "ozet": "Yurt dışına yapılan ödemelerde vergi kesintisi uygulanacak ülkeler ve oranlar yeniden belirlendi, Türk Ticaret Kanunu'nun 2027 yılı idari para cezaları ilan edildi; ayrıca yenilenebilir enerji kanununda değişiklik, gümrük işlemleri tebliği ve işyeri ruhsatı yönetmeliği değişikliği yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+   "dogrulanmadi": true,
+   "maddeler": [
+    {
+     "etiket": "VERGİ",
+     "onemli": true,
+     "baslik": "Vergi kesintisi yapılacak ülkeler ve oranlar",
+     "metin": "Gelir Vergisi Kanunu 94. madde ve Kurumlar Vergisi Kanunu 30. madde kapsamında hangi ülkelere yapılan ödemelerde, hangi oranlarda vergi kesintisi yapılacağını belirleyen Cumhurbaşkanı Kararı yayımlandı. Yurt dışına ödeme yapan mükelleflerin yeni oranları resmî metinden kontrol etmesi gerekiyor.",
+     "url": "https://www.resmigazete.gov.tr/10.12.2026"
+    },
+    {
+     "etiket": "TİCARET",
+     "onemli": true,
+     "baslik": "TTK'ya göre 2027 idari para cezaları",
+     "metin": "Türk Ticaret Kanunu'na aykırılıklarda 2027 yılında uygulanacak idari para cezası tutarlarını belirleyen tebliğ yayımlandı. Şirketlerin defter, belge ve tescil yükümlülüklerine ilişkin cezalar yeni tutarlarla uygulanacak.",
+     "url": "https://www.resmigazete.gov.tr/10.12.2026"
+    },
+    {
+     "etiket": "GÜMRÜK",
+     "baslik": "Gümrük Genel Tebliği (Seri No: 219)",
+     "metin": "Gümrük işlemlerine ilişkin yeni bir genel tebliğ yayımlandı; ithalat ve ihracat yapan firmaların işlemlerini etkileyebilir.",
+     "url": "https://www.resmigazete.gov.tr/10.12.2026"
+    },
+    {
+     "etiket": "TİCARET",
+     "baslik": "İşyeri açma ve çalışma ruhsatı yönetmeliği değişti",
+     "metin": "İşyeri açma ve çalışma ruhsatlarına ilişkin yönetmelikte değişiklik yapıldı. Yeni işyeri açacak ya da ruhsat işlemi süren işletmeleri ilgilendiriyor.",
+     "url": "https://www.resmigazete.gov.tr/10.12.2026"
+    },
+    {
+     "etiket": "ENERJİ",
+     "baslik": "7599 sayılı Kanun: yenilenebilir enerji ve bazı kanunlarda değişiklik",
+     "metin": "Yenilenebilir enerjiyle elektrik üretimine ilişkin kanunda ve başka bazı kanunlarda değişiklik yapan 7599 sayılı Kanun yayımlandı. Enerji yatırımı yapan ve teşviklerden yararlanan işletmeleri ilgilendiriyor.",
+     "url": "https://www.resmigazete.gov.tr/10.12.2026"
+    }
+   ]
+  },
   {
    "tarih": "2026-12-09",
    "sayi": "33455",
@@ -411,23 +452,6 @@
      "baslik": "Diş implantı parçalarında dampinge karşı önlem tablosu değişti",
      "metin": "İthalatta Haksız Rekabetin Önlenmesine İlişkin 2025/4 sayılı Tebliğ’de, Kore menşeli protez diş bağlantı parçalarına (GTİP 9021.29) uygulanan önlem tablosu firma bazında yeniden düzenlendi.",
      "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261111-3.htm"
-    }
-   ]
-  },
-  {
-   "tarih": "2026-11-10",
-   "sayi": "33426",
-   "url": "https://www.resmigazete.gov.tr/10.11.2026",
-   "ozet": "",
-   "maddeler": [
-    {
-     "etiket": "VERGİ",
-     "onemli": true,
-     "baslik": "Vergi borçluları Aralık’ta açıklanacak (VUK Genel Tebliği 597)",
-     "metin": "Bir vergi dairesine 5.000.000 TL ve üzeri vergi borcu ya da kesinleşmiş vergi ve cezası olan mükellefler 1–15 Aralık 2026’da vergi dairelerinde, 16–30 Aralık’ta GİB’in internet sitesinde açıklanacak. Listeye, vadesi 31.12.2025’e kadar gelmiş olup 20 Kasım 2026 itibarıyla ödenmemiş borçlar ile 1.6.2025–31.5.2026 arasında kesinleşen tarhiyatlar giriyor.",
-     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261110-6.htm",
-     "site": "#h-tecil",
-     "siteAd": "Vergi Borcu Taksitlendirme Hesaplama"
     }
    ]
   }
