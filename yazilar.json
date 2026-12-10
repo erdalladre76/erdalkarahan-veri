@@ -1,6 +1,105 @@
 {
  "yazilar": [
   {
+   "slug": "bahamalar-curacao-odemelerde-yuzde-30-vergi-kesintisi-1-ocak-2027",
+   "baslik": "Bahamalar ve Curaçao’ya Yapılan Ödemelerde 1 Ocak 2027’den İtibaren %30 Vergi Kesintisi: Kimler Kesinti Yapar, Hangi Ödemeler Kapsamda?",
+   "ozet": "10 Aralık 2026 tarihli Resmî Gazete’de yayımlanan 12107 sayılı Cumhurbaşkanı Kararı ile Gelir Vergisi Kanunu 94/2 ve Kurumlar Vergisi Kanunu 30/7 hükümleri ilk kez uygulanabilir hâle geldi. Bahamalar ve Curaçao’da yerleşik ya da faaliyette bulunanlara yapılan ödemelerde 1 Ocak 2027’den itibaren kural olarak %30 vergi kesintisi yapılacak. Kapsamı, %0 uygulanan ödemeleri, kapsam dışı kalanları, örnek hesabı ve muhasebe kaydını derledik.",
+   "tarih": "2026-12-10",
+   "etiketler": [
+    "Vergi kesintisi",
+    "Stopaj",
+    "Kurumlar Vergisi Kanunu",
+    "Gelir Vergisi Kanunu",
+    "Yurt dışı ödemeler",
+    "Muhtasar",
+    "Muhasebe kaydı"
+   ],
+   "bolumler": [
+    {
+     "baslik": "ÖNCE KISA CEVAP",
+     "paragraflar": [
+      "1 Ocak 2027’den itibaren Bahamalar ya da Curaçao’da yerleşik veya faaliyette bulunan kişi ve kurumlara nakden veya hesaben yaptığınız ya da tahakkuk ettirdiğiniz ödemelerden %30 vergi kesintisi yapmanız gerekiyor. Ödeme Türkiye’de yerleşik kişilerin veya tam mükellef kurumların bu ülkelerdeki işyerlerine yapılıyorsa da kural aynı.",
+      "Emsaline uygun fiyatla satın alınan mallar ve iştirak hisseleri için oran %0. Yurt dışındaki finans kuruluşlarından sağlanan borçlanmaların ana para, faiz ve kâr payı ödemeleri ile sigorta ve reasürans ödemeleri ise bu Karar kapsamında kesintiye tabi değil."
+     ]
+    },
+    {
+     "baslik": "DAYANAK: 2006’DAN BERİ UYGULANAMAYAN HÜKÜM",
+     "paragraflar": [
+      "Kurumlar Vergisi Kanunu’nun 30. maddesinin yedinci fıkrası ve Gelir Vergisi Kanunu’nun 94. maddesinin ikinci fıkrası, zararlı vergi rekabetine yol açan vergilendirme rejimine sahip ülke veya bölgelerde bulunanlara yapılan ödemelerde %30 vergi kesintisi öngörüyor. Ancak bu ülkelerin Cumhurbaşkanınca ilan edilmesi gerekiyordu ve 2006’dan bu yana bir liste yayımlanmamıştı.",
+      "12107 sayılı Cumhurbaşkanı Kararı (RG 10.12.2026, Sayı 33456) bu listeyi ilk kez belirledi: Bahamalar ve Curaçao. Karar, yayımını izleyen ayın başında, yani 1 Ocak 2027’de yürürlüğe giriyor; 1 Ocak 2027’den önce yapılan veya tahakkuk ettirilen ödemeler bu Kararın kapsamında değil."
+     ]
+    },
+    {
+     "baslik": "HANGİ ÖDEMEDE HANGİ ORAN?",
+     "paragraflar": [
+      "Karar ödemenin türüne göre üç ayrım yapıyor:"
+     ],
+     "liste": [
+      "Emsaline uygun fiyatlarla satın alınan mallar için yapılan ödemeler: %0",
+      "Emsaline uygun fiyatlarla satın alınan iştirak hisseleri için yapılan ödemeler: %0",
+      "Bunların dışındaki her türlü ödeme (hizmet bedelleri, danışmanlık, komisyon, lisans ve gayrimaddi hak bedelleri, kira vb.): %30",
+      "Yurt dışındaki finans kuruluşlarından sağlanan borçlanmaların ana para, faiz ve kâr payı ödemeleri: bu Karar kapsamında kesinti yok",
+      "Sigorta ve reasürans ödemeleri: bu Karar kapsamında kesinti yok"
+     ]
+    },
+    {
+     "baslik": "UYGULAMADA DİKKAT EDİLECEKLER",
+     "liste": [
+      "Kesinti yükümlülüğü ödemenin yapıldığı ya da tahakkuk ettirildiği anda doğar. Ödemeyi Ocak 2027’de yapacaksanız ama gideri Aralık 2026’da tahakkuk ettirdiyseniz, tahakkuk tarihine dikkat edin; 2027’de tahakkuk eden her ödeme yeni kurala tabidir.",
+      "Mal alımlarında %0 oran yalnızca bedel emsaline uygunsa geçerli. Bedelin emsale uygunluğunu gösteren fatura, sözleşme ve transfer fiyatlandırması belgelerini saklayın; bedel emsale uygun değilse ödeme ‘diğer ödemeler’ gibi %30 kesintiye girer.",
+      "Karşı tarafın gerçekten bu ülkelerde yerleşik ya da faaliyette olup olmadığını sözleşme, fatura adresi ve banka hesabı bilgilerinden kontrol edin; ödeme başka bir ülkedeki hesaba yapılsa da muhatap bu ülkelerde yerleşikse kapsam değerlendirilmelidir.",
+      "Sözleşmede bedel ‘net’ olarak kararlaştırılmışsa (vergiyi siz üstleniyorsanız), kesinti brüte iblağ edilmiş tutar üzerinden hesaplanır: brüt = net / 0,70.",
+      "Kesilen vergi, kesintiyi izleyen ayın 26’sına kadar Muhtasar ve Prim Hizmet Beyannamesi ile beyan edilip ödenir.",
+      "Hizmet ithalinde KDV sorumluluğu (2 No.lu KDV beyannamesi) bu Karardan bağımsızdır; varsa ayrıca devam eder.",
+      "Bir çifte vergilendirmeyi önleme anlaşmasının uygulanıp uygulanmayacağını GİB’in yürürlükteki anlaşmalar listesinden ve karşı tarafın mukimlik belgesinden ayrıca kontrol edin."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK HESAP VE MUHASEBE KAYDI",
+     "paragraflar": [
+      "Örnek (varsayımsal rakamlar): Bir anonim şirket, Bahamalar’da yerleşik bir şirketten aldığı danışmanlık hizmeti için Şubat 2027’de 100.000 TL brüt bedel tahakkuk ettiriyor. Kesinti: 100.000 × %30 = 30.000 TL. Karşı tarafa ödenecek tutar 70.000 TL. Kesilen 30.000 TL Mart 2027’nin 26’sına kadar muhtasar beyanname ile beyan edilip ödenir.",
+      "Aynı hizmet için sözleşmede ‘karşı tarafa net 70.000 TL ödenecek’ denmişse sonuç değişmez: brüt = 70.000 / 0,70 = 100.000 TL, kesinti 30.000 TL. Hizmetin KDV yönünden sorumlu sıfatıyla beyanı ayrıca yapılır (aşağıdaki kayıtta gösterilmedi)."
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "770 Genel Yönetim Giderleri (danışmanlık hizmeti)",
+       "100.000,00",
+       ""
+      ],
+      [
+       "360 Ödenecek Vergi ve Fonlar (KVK 30/7 vergi kesintisi %30)",
+       "",
+       "30.000,00"
+      ],
+      [
+       "320 Satıcılar (yurt dışı satıcı)",
+       "",
+       "70.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "KISA KONTROL LİSTESİ",
+     "liste": [
+      "Cari hesaplarınızda Bahamalar veya Curaçao adresli tedarikçi, aracı ya da hizmet sağlayıcı var mı? Aralık 2026 içinde listeyi çıkarın.",
+      "Bu muhataplarla süren sözleşmelerde bedelin brüt mü net mi olduğunu kontrol edin; net bedelde kesinti maliyeti size kalır.",
+      "Mal alımlarında emsale uygunluk belgelerini dosyalayın.",
+      "Ocak 2027 tahakkuklarından itibaren muhtasar beyannamede bu kesintiyi gösterin."
+     ]
+    }
+   ],
+   "kaynaklar": [
+    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.htm",
+    "https://www.alomaliye.com/2026/12/10/cumhurbaskani-karari-karar-sayisi-12107/",
+    "https://www.memurlar.net/haber/1186721/20-yil-sonra-ilk-bahamalar-ve-curacao-ya-odemelerde-yuzde-30-vergi-kesintisi.html"
+   ]
+  },
+  {
    "slug": "vergi-borcu-yuzde-18-tecil-72-taksit-seri-b-21-basvuru-5-subat-2027",
    "baslik": "Vergi Borcuna %18 Faizle 72 Aya Kadar Taksit: Kimler Yararlanır, Kaç Taksit Çıkar, Kayıt Nasıl Yapılır?",
    "ozet": "3 Aralık 2026 tarihli Resmî Gazete’de yayımlanan Tahsilat Genel Tebliği (Seri: B Sıra No: 21) ile vadesi 30 Kasım 2026’ya kadar gelmiş vergi dairesi borçları yıllık %18 tecil faiziyle 36, 48, 60 ya da 72 eşit taksitle ödenebiliyor. Son başvuru günü 5 Şubat 2027. Kapsamı, taksit sayılarını, teminatı, devam eden tecillere etkisini, örnek faiz hesabını ve muhasebe fişlerini derledik.",

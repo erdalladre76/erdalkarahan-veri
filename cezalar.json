@@ -6,13 +6,14 @@
    "PwC Türkiye Vergi Portalı – VUK Ceza Tutarları (2025/2026 karşılaştırmalı)",
    "muhasebetr.com – 2026 Usulsüzlük ve Özel Usulsüzlük Cezaları (Tablo)",
    "Cumhurbaşkanı Kararı 10556, RG 13.11.2025 Sayı 33076 – gecikme zammı aylık %3,7 (KPMG bülteni)",
-    "Cumhurbaşkanı Kararı 12028, RG 27.11.2026 Sayı 33443 – gecikme zammı aylık %3,2 (27.11.2026’dan itibaren)",
+   "Cumhurbaşkanı Kararı 12028, RG 27.11.2026 Sayı 33443 – gecikme zammı aylık %3,2 (27.11.2026’dan itibaren)",
    "VUK Genel Tebliği (Sıra No: 592), RG 28.03.2026 Sayı 33207 – uzlaşma komisyonları (Andersen sirküleri 2026/21)",
    "5510 sayılı Kanun md.102 – 2026 tutarları: kolayik.com, cottgroup.com, vergimerkezi.com.tr (2026 brüt asgari ücret 33.030,00 TL); kat/oran yapısı: TÜRMOB 5510 pratik bilgiler tabloları, cottgroup.com (işe giriş/işten ayrılış bildirgesi geç verilmesi)",
    "ÇSGB Çalışma Genel Müdürlüğü duyurusu – 2026 Yılı İdari Para Cezası Tutarları Açıklandı (29.01.2026)",
    "alomaliye.com – 2026 Yılı 4857 Sayılı İş Kanunu İdari Para Cezaları; 2026 Yılı Çalışma İzni Olmaksızın Çalışan/Çalıştırılan Yabancılara İlişkin İdari Para Cezaları",
    "PwC Türkiye (Celal Özcan) – İş kazası sigortası ve 2026 yılı idari para cezası tutarları",
-   "fatiharas.com – VUK 344 ve 376 açıklamaları (7524 sayılı Kanun değişiklikleri)"
+   "fatiharas.com – VUK 344 ve 376 açıklamaları (7524 sayılı Kanun değişiklikleri)",
+   "6102 sayılı TTK’ya göre 2027 yılında uygulanacak idari para cezalarına ilişkin Tebliğ, RG 10.12.2026 Sayı 33456 (metin: musavirlerkulubu.com.tr, paratic.com) – yeniden değerleme oranı %27,83 (VUK 599)"
   ],
   "not": "Tutarlar 2026 yılı (01.01.2026–31.12.2026) için geçerlidir; derleme tarihi 03.11.2026. VUK tutarları 588 Sıra No.lu Tebliğ ile %25,49 oranında yeniden değerlenmiş tutarlardır. SGK cezaları fiilin işlendiği tarihteki brüt asgari ücret (2026: 33.030,00 TL) üzerinden hesaplanır. İş Kanunu cezaları %25,49 yeniden değerleme oranıyla artırılmış ÇSGB tutarlarıdır (1 TL altı kesirler dikkate alınmaz). Bu tablo genel bilgilendirme amaçlıdır; somut olayda güncel mevzuat metni esas alınmalıdır."
  },
@@ -612,6 +613,55 @@
     "6331 sayılı İSG Kanunu kapsamındaki diğer cezalar (İSG eğitimi verilmemesi, risk değerlendirmesi, İSG uzmanı/işyeri hekimi görevlendirmeme, sağlık gözetimi) için 2026 tutarları incelenen kaynaklarda doğrulanamadı.",
     "İş kazası bildirim cezasının tehlike sınıfı ve çalışan sayısına göre kademeli tutarları tek kaynaktan (PwC köşe yazısı) alınmıştır.",
     "Kabahatler Kanunu %25 peşin ödeme indiriminin İş Kanunu cezalarına uygulanması genel kuraldır; bu derlemedeki kaynaklarda açıkça teyit edilmedi."
+   ]
+  },
+  {
+   "k": "ttk2027",
+   "ad": "Türk Ticaret Kanunu idari para cezaları – 2027 (01.01.2027’den itibaren)",
+   "aciklama": "6102 sayılı Türk Ticaret Kanunu’na göre 2027 yılında uygulanacak idari para cezalarına ilişkin Tebliğ (Ticaret Bakanlığı, RG 10.12.2026 Sayı 33456). Tutarlar, 2026 tutarlarının VUK 599 Sıra No.lu Tebliğle ilan edilen %27,83 yeniden değerleme oranıyla artırılmış hâlidir; 01.01.2027–31.12.2027 arasında işlenen fiillere uygulanır.",
+   "kolonlar": [
+    "Kanun maddesi",
+    "Konu",
+    "2027 tutarı"
+   ],
+   "satirlar": [
+    [
+     "TTK 33/2",
+     "Ticaret sicili müdürlüğünce verilen süre içinde tescil başvurusu yapmama",
+     "28.370 TL"
+    ],
+    [
+     "TTK 38/1",
+     "Ticaret siciline tescil işlemlerinde gerçeğe aykırı beyan",
+     "56.811 TL"
+    ],
+    [
+     "TTK 51/2",
+     "Ticaret unvanı / işletme adına ilişkin yükümlülüklere aykırılık",
+     "56.811 TL"
+    ],
+    [
+     "TTK 562/1",
+     "Ticari defter ve kayıt yükümlülüklerine ilişkin ihlaller",
+     "113.764 TL"
+    ],
+    [
+     "TTK 562/2",
+     "562. maddenin 2. fıkrasında sayılan fiiller",
+     "113.764 TL"
+    ],
+    [
+     "TTK 562/13-(a)",
+     "Hamiline yazılı pay senetlerinin MKK’ya bildirilmemesi",
+     "222.169 TL"
+    ]
+   ],
+   "notlar": [
+    "Tebliğ 01.01.2027’de yürürlüğe girer; 2026’da işlenen fiillere 2026 tutarları uygulanır.",
+    "Bağlayıcı olan Resmî Gazete metnidir: https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-11.htm"
+   ],
+   "unverified": [
+    "562/1 fıkrasının bentlere göre ayrımı ikincil kaynaklardan derlendi; resmî metinle karşılaştırılmalı"
    ]
   }
  ]
