@@ -1,6 +1,29 @@
 {
- "guncelleme": "2026-12-09",
+ "guncelleme": "2026-12-10",
  "hap": [
+  {
+   "id": "cbk-12107-bahamalar-curacao-30",
+   "tarih": "2026-12-10",
+   "etiket": "VERGİ",
+   "onemli": true,
+   "baslik": "Bahamalar ve Curaçao’ya ödemelerde 1 Ocak 2027’den itibaren %30 kesinti",
+   "metin": "12107 sayılı Cumhurbaşkanı Kararı ile GVK 94/2 ve KVK 30/7’deki zararlı vergi rekabeti listesi ilk kez belirlendi: Bahamalar ve Curaçao. Bu ülkelerde yerleşik ya da faaliyette olanlara yapılan ödemelerden 1 Ocak 2027’den itibaren kural olarak %30 kesinti yapılacak. Emsaline uygun bedelle alınan mal ve iştirak hisseleri için oran %0.",
+   "kaynak": {
+    "ad": "Cumhurbaşkanı Kararı 12107 · RG 10.12.2026/33456",
+    "url": "https://www.alomaliye.com/2026/12/10/cumhurbaskani-karari-karar-sayisi-12107/"
+   }
+  },
+  {
+   "id": "ttk-idari-para-cezalari-2027",
+   "tarih": "2026-12-10",
+   "etiket": "ŞİRKETLER",
+   "baslik": "TTK idari para cezaları 2027 için %27,83 artırıldı",
+   "metin": "Ticaret Bakanlığı, Türk Ticaret Kanunu’na göre 2027’de uygulanacak idari para cezalarını yayımladı. Tutarlar yeniden değerleme oranı kadar arttı; örneğin TTK 562/1 kapsamındaki ceza 113.764 TL oldu. Yeni tutarlar 1 Ocak 2027’den itibaren işlenen fiillere uygulanacak.",
+   "kaynak": {
+    "ad": "TTK 2027 İdari Para Cezaları Tebliği · RG 10.12.2026/33456",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.htm"
+   }
+  },
   {
    "id": "arac-kiralama-yonetmelik-2027",
    "tarih": "2026-12-07",
@@ -259,17 +282,6 @@
    "kaynak": {
     "ad": "Dijital Vergi Dairesi",
     "url": "https://dijital.gib.gov.tr/"
-   }
-  },
-  {
-   "id": "yemek-300",
-   "tarih": "2026-04-17",
-   "etiket": "Bordro",
-   "baslik": "Yemek bedelinde günlük 300 TL: vergi ve SGK eşitlendi",
-   "metin": "7577 sayılı Kanun ile 17.04.2026’dan itibaren işyeri dışında sağlanan yemek bedelinde SGK prim istisnası da günlük 300 TL’ye çıkarıldı ve gelir vergisi istisnasıyla aynı tutara geldi.",
-   "kaynak": {
-    "ad": "Ayrıntılı yazı",
-    "url": "#yz-yemek-bedeli-istisnasi-300-tl-gelir-vergisi-sgk-2026"
    }
   }
  ]
