@@ -1,7 +1,7 @@
 {
  "meta": {
   "baslik": "SGK Form ve Bildirgeleri Kataloğu – İşveren ve Sigortalı",
-  "guncelleme": "2026-11-03",
+  "guncelleme": "2026-12-11",
   "dil": "tr",
   "asgari_ucret_2026_brut_aylik": 33030.0,
   "asgari_ucret_2026_brut_gunluk": 1101.0,
@@ -1196,7 +1196,7 @@
    "kod": "e-Bildirge 'Tescil ve Hizmet > Teşvik' ekranları; MUHSGK kanun numarası alanı",
    "kisa": "İşverenin teşvik şartlarını sağlayan sigortalılar için MUHSGK'de doğru kanun numarasını seçerek prim desteğinden yararlanması.",
    "kim": "Özel sektör işverenleri (kamu ve bazı ihale işleri bazı teşviklerden hariç).",
-   "ne_zaman": "Teşvikler aylık MUHSGK ile kullanılır; geçmiş aylar için teşvik talebi kanuna göre sınırlı (genellikle süresinde verilmiş belgeler için ek/iptal ile). 06111 (4447 geçici 10) için işe alım tarihi 31.12.2026'ya kadar uzatılmıştır.",
+   "ne_zaman": "Teşvikler aylık MUHSGK ile kullanılır; geçmiş aylar için teşvik talebi kanuna göre sınırlı (genellikle süresinde verilmiş belgeler için ek/iptal ile). 06111 (4447 geçici 10) için işe alım tarihi 7599 sayılı Kanun (RG 10.12.2026) ile 31.12.2028'e kadar uzatılmıştır; Cumhurbaşkanı 31.12.2029'a kadar uzatabilir.",
    "nereden": [
     [
      "e-BildirgeV2",
@@ -1214,7 +1214,7 @@
     ],
     [
      "06111 – 4447 geçici 10 (genç, kadın, mesleki belge)",
-     "18 yaş üstü, son 6 ayda 4/a bildirimi olmayan, ortalama işçi sayısına ilave sigortalı; 6–54 ay işveren hissesi (işsizlik işveren payı hariç) İşsizlik Fonu'ndan karşılanır. İşe alım dönemi 01.03.2011–31.12.2026."
+     "18 yaş üstü, son 6 ayda 4/a bildirimi olmayan, ortalama işçi sayısına ilave sigortalı; 6–54 ay işveren hissesi (işsizlik işveren payı hariç) İşsizlik Fonu'ndan karşılanır. İşe alım dönemi 01.03.2011–31.12.2028 (7599 s. Kanun)."
     ],
     [
      "14857 – 4857 md.30 / 5510 md.81",
@@ -2970,7 +2970,7 @@
    ],
    [
     "06111",
-    "4447 geçici 10 – Genç, kadın ve mesleki belge sahibi istihdamı (işe alım 31.12.2026'ya kadar)"
+    "4447 geçici 10 – Genç, kadın ve mesleki belge sahibi istihdamı (işe alım 31.12.2028'e kadar)"
    ],
    [
     "14857",
