@@ -1,6 +1,39 @@
 {
- "guncelleme": "2026-12-10",
+ "guncelleme": "2026-12-11",
  "hap": [
+  {
+   "id": "7599-gss-2017-oncesi-silindi",
+   "tarih": "2026-12-10",
+   "etiket": "SGK",
+   "baslik": "2017 öncesi ödenmemiş GSS primleri silindi",
+   "metin": "5510 sayılı Kanun 60/1-(g) kapsamındaki genel sağlık sigortalılarının 1 Ocak 2017’den önceki dönemlere ait ödenmemiş primleri, gecikme cezası ve zammıyla birlikte tahsil edilmeyecek. Başvuru şartı yok; önceden ödenen tutarlar iade ya da mahsup edilmiyor. 4/a, 4/b prim borçları ve 2017 sonrası GSS borçları kapsam dışında.",
+   "kaynak": {
+    "ad": "7599 sayılı Kanun · RG 10.12.2026",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
+   }
+  },
+  {
+   "id": "7599-06111-2028",
+   "tarih": "2026-12-10",
+   "etiket": "SGK",
+   "baslik": "06111 istihdam teşvikinde işe alım süresi 31.12.2028’e uzadı",
+   "metin": "Genç, kadın ve mesleki belgeli işsizlerin ilave istihdamında uygulanan prim teşvikinin (4447 geçici 10) işe alım süresi 31.12.2026’dan 31.12.2028’e uzatıldı. Cumhurbaşkanı bu süreyi 31.12.2029’a kadar uzatabilecek. İlave istihdam, son 6 ay işsizlik ve bildirgelerin zamanında verilmesi gibi şartlar aynen sürüyor.",
+   "kaynak": {
+    "ad": "7599 sayılı Kanun · RG 10.12.2026",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
+   }
+  },
+  {
+   "id": "7599-kv-12-5-rafineri-tutun-alkol",
+   "tarih": "2026-12-10",
+   "etiket": "VERGİ",
+   "baslik": "Rafineri ve tütün-alkol üreticileri %12,5 KV oranından çıkarıldı",
+   "metin": "Sanayi sicil belgeli kurumların üretim kazancına 2027’den itibaren uygulanacak %12,5 kurumlar vergisi oranından kıymetli maden ve petrol rafinerileri ile tütün mamulü ve alkollü içki üreticileri yararlanamayacak. Bu kurumlar 2027 dönemi kazançlarını (2027/1. geçici vergi dahil) genel oranla vergilendirecek.",
+   "kaynak": {
+    "ad": "7599 sayılı Kanun · RG 10.12.2026",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
+   }
+  },
   {
    "id": "cbk-12107-bahamalar-curacao-30",
    "tarih": "2026-12-10",
@@ -237,39 +270,6 @@
    "kaynak": {
     "ad": "GİB Gerekli Programlar",
     "url": "https://dijital.gib.gov.tr/gerekliProgramlar"
-   }
-  },
-  {
-   "id": "sgk-2026-22",
-   "tarih": "2026-10-19",
-   "etiket": "SGK",
-   "baslik": "SGK 2026/22 Genelgesi: tutanaklarla tespit edilen çalışmalar",
-   "metin": "SGK, kamu görevlilerinin tutanaklarına (ör. trafik cezası tutanağı) dayanan kayıt dışı çalışma tespitlerinde hizmet süresinin nasıl kazandırılacağını 19.10.2026 tarihli 2026/22 sayılı Genelge ile yeniden düzenledi.",
-   "kaynak": {
-    "ad": "Ayrıntılı yazı",
-    "url": "#yz-sgk-2026-22-genelgesi-trafik-tutanagi-fiili-calisma-tespiti"
-   }
-  },
-  {
-   "id": "asgari-sermaye-2027",
-   "tarih": "2026-10-17",
-   "etiket": "Şirketler",
-   "baslik": "Asgari sermayeye uyum süresi 31.12.2027’ye uzatıldı",
-   "metin": "Anonim ve limited şirketlerin sermayelerini yeni asgari tutarlara (anonim şirkette 250.000 TL, limited şirkette 50.000 TL) yükseltme süresi 17 Ekim 2026 tarihli Resmî Gazete’de yayımlanan Tebliğ ile 31 Aralık 2027’ye uzatıldı.",
-   "kaynak": {
-    "ad": "Ayrıntılı yazı",
-    "url": "#yz-asgari-sermaye-uyum-suresi-31-aralik-2027-uzatildi"
-   }
-  },
-  {
-   "id": "kdv-istanbul-e-beyan",
-   "tarih": "2026-10-14",
-   "etiket": "Vergi",
-   "baslik": "İstanbul’da KDV beyannameleri yeni e-Beyan’dan",
-   "metin": "İstanbul’daki mükelleflerin KDV beyannameleri Ekim/2026 döneminden itibaren yeni e-Beyan sistemi üzerinden alınacak. Önceki dönemlere ait düzeltme beyannameleri ve eski sistemde kalan işlemler için geçiş duyurusunu takip edin.",
-   "kaynak": {
-    "ad": "Ayrıntılı yazı",
-    "url": "#yz-istanbulda-kdv-beyannamesi-yeni-e-beyan-ekim-2026"
    }
   },
   {
