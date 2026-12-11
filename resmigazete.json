@@ -6,45 +6,44 @@
       "tarih": "2026-12-11",
       "sayi": "33457",
       "url": "https://www.resmigazete.gov.tr/11.12.2026",
-      "ozet": "PET cips ithalatındaki korunma önlemi kilogram başına ek mali yükümlülükle üç yıl uzatıldı, resmî ilanlarda 2027 tarifesi ve rekabet cezalarının alt sınırı belirlendi; araç sigortası hasar işlemleri ile plaka kuralları yenilendi. (Resmî metinden henüz doğrulanmadı.)",
-      "dogrulanmadi": true,
+      "ozet": "PET cips ithalatındaki korunma önlemi kilogram başına ek mali yükümlülükle üç yıl uzatıldı; 2027 resmî ilan tarifesi, rekabet cezası alt sınırı ve lisanslı depoculuk cezaları belirlendi, araç sigortalarında hasar işlemleri ile plaka kuralları yenilendi.",
       "maddeler": [
         {
           "etiket": "GÜMRÜK",
+          "onemli": true,
           "baslik": "PET cips ithalatında korunma önlemi 3 yıl uzatıldı",
-          "metin": "GTİP 3907.69 kapsamındaki PET cips ithalatında ek mali yükümlülük 13 Aralık 2026'dan itibaren üç yıl daha uygulanacak: ilk yıl kilogram başına 0,048 dolar, ikinci yıl 0,046 dolar, üçüncü yıl 0,044 dolar. Listede yer alan gelişmekte olan ülke menşeli ürünler önlemden muaf tutuldu.",
-          "url": "https://www.resmigazete.gov.tr/11.12.2026",
-          "onemli": true
+          "metin": "GTİP 3907.69.00.00.00'daki PET cips ithalatında ek mali yükümlülük üç yıl daha uygulanacak: 13.12.2026–12.12.2027 döneminde kilogram başına 0,048 ABD doları, sonraki yıl 0,046, üçüncü yıl 0,044 dolar. Gelişmekte olan ülkelere muafiyet tanınıyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-6.pdf"
         },
         {
           "etiket": "TİCARET",
           "baslik": "Resmî ilan fiyatlarında 2027 tarifesi",
-          "metin": "1 Ocak 2027'den itibaren resmî ilanlarda santimetre ya da kutu başına KDV hariç ücret, günlük satışı 50 binin altındaki gazeteler ve 1–5. kategori internet haber siteleri için 325 TL, daha büyük gazeteler ve genel kategori siteler için 370 TL oldu. İlan yayımlatan şirketlerin maliyeti buna göre değişecek.",
-          "url": "https://www.resmigazete.gov.tr/11.12.2026"
+          "metin": "1 Ocak 2027'den itibaren resmî ilanlarda santimetre ya da kutu başına KDV hariç ücret, günlük satışı 50 binin altındaki gazeteler ve 1–5. kategori internet haber siteleri için 325 TL, 50 binin üzerindeki gazeteler ve genel kategori siteler için 370 TL oldu.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-7.pdf"
         },
         {
           "etiket": "TİCARET",
           "baslik": "Rekabet cezalarının alt sınırı 386.666,40 TL",
-          "metin": "Rekabet Kanunu'nun 16. maddesindeki idari para cezasının alt sınırı, 31 Aralık 2027'ye kadar uygulanmak üzere 386.666,40 TL olarak belirlendi.",
-          "url": "https://www.resmigazete.gov.tr/11.12.2026"
+          "metin": "Rekabet Kanunu'nun 16. maddesindeki idari para cezasının alt sınırı, %27,83 yeniden değerleme oranıyla artırılarak 1 Ocak–31 Aralık 2027 için 386.666,40 TL olarak belirlendi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-15.htm"
         },
         {
           "etiket": "TİCARET",
           "baslik": "Lisanslı depoculukta 2027 idari para cezaları",
-          "metin": "Tarım Ürünleri Lisanslı Depoculuk Kanunu kapsamında 2027 yılında uygulanacak idari para cezaları tebliğle belirlendi.",
-          "url": "https://www.resmigazete.gov.tr/11.12.2026"
+          "metin": "Tarım Ürünleri Lisanslı Depoculuk Kanunu'ndaki cezalar %27,83 oranında artırıldı; 2027'de (a) bendindeki ceza 113.764 TL, diğer bentlerdeki cezalar 461.766–2.308.836 TL aralığında uygulanacak.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-13.htm"
         },
         {
           "etiket": "FİNANS",
           "baslik": "Motorlu araç sigortalarında hasar ve tazminat işlemleri",
-          "metin": "Trafik sigortası, ihtiyari mali sorumluluk ve kasko kapsamındaki hasar ve tazminat başvurularının kayıt altına alınması, belgelerin toplu istenmesi ve işlemlerin belirli sürelerde sonuçlandırılması için yeni kurallar getirildi. Araç filosu olan işletmeleri ilgilendiriyor.",
-          "url": "https://www.resmigazete.gov.tr/11.12.2026"
+          "metin": "Trafik, ihtiyari mali sorumluluk ve kasko hasarlarında şirketler ihbarı izleyen ilk iş günü dosya açacak ve gereken belgeleri ilk talepte topluca isteyecek; nakdî tazminat esas olarak tek seferde ödenecek. Bazı hükümler altı ay sonra yürürlüğe giriyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-10.htm"
         },
         {
           "etiket": "TİCARET",
-          "baslik": "Araç satış, devir ve tescil yönetmeliğinde değişiklik",
-          "metin": "Araç plakalarının ölçüleri ve güvenlik unsurları (karekod, seri numarası) yeniden düzenlendi. Mevcut plakaların topluca değiştirilmesi gerekmiyor.",
-          "url": "https://www.resmigazete.gov.tr/11.12.2026"
+          "baslik": "Araç tescil plakalarında yeni kurallar",
+          "metin": "1 Ocak 2027'den itibaren basılacak plakalarda ölçüler yeniden düzenlendi, karekod ve 12 haneli seri numarası eklendi. Mevcut plakalar, yeniden plaka basılmasını gerektiren bir işlem yapılmadıkça geçerli kalıyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261211-9.htm"
         }
       ]
     },
