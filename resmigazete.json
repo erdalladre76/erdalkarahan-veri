@@ -1,7 +1,52 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-10",
+  "guncelleme": "2026-12-11",
   "gunler": [
+    {
+      "tarih": "2026-12-11",
+      "sayi": "33457",
+      "url": "https://www.resmigazete.gov.tr/11.12.2026",
+      "ozet": "PET cips ithalatında korunma önlemi kararı, resmî ilan fiyatlarında yeni tarife, Rekabet Kanunu idari para cezası alt sınırının artırılması ve motorlu araç sigortalarında hasar-tazminat işlemlerine ilişkin yeni yönetmelik yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "PET cips ithalatında korunma önlemi",
+          "metin": "Polietilen tereftalat (PET) cips ithalatında korunma önlemi uygulanmasına ilişkin Cumhurbaşkanı Kararı ile buna bağlı İthalatta Korunma Önlemlerine İlişkin Tebliğ (2026/7) yayımlandı. Bu ürünü ithal eden işletmelerin yeni maliyetleri kontrol etmesi gerekiyor.",
+          "url": "https://www.resmigazete.gov.tr/11.12.2026"
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "Resmî ilan fiyatlarında yeni tarife",
+          "metin": "Resmî ilan fiyatları yeni bir tarifeyle belirlendi ve 24 Aralık 2025 tarihli önceki karar yürürlükten kaldırıldı. Gazetelerde ilan yayımlatan şirketlerin ilan maliyetleri değişebilir.",
+          "url": "https://www.resmigazete.gov.tr/11.12.2026"
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "Rekabet Kanunu idari para cezası alt sınırı artırıldı",
+          "metin": "4054 sayılı Rekabet Kanunu'nun 16. maddesindeki idari para cezasının alt sınırı, 31 Aralık 2027'ye kadar uygulanmak üzere tebliğle (2027/1) güncellendi.",
+          "url": "https://www.resmigazete.gov.tr/11.12.2026"
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "Lisanslı depoculukta 2027 idari para cezaları",
+          "metin": "Tarım Ürünleri Lisanslı Depoculuk Kanunu kapsamında 2027 yılında uygulanacak idari para cezaları tebliğle belirlendi.",
+          "url": "https://www.resmigazete.gov.tr/11.12.2026"
+        },
+        {
+          "etiket": "FİNANS",
+          "baslik": "Motorlu araç sigortalarında hasar ve tazminat işlemleri",
+          "metin": "Motorlu araç sigortalarında hasar ve tazminat süreçlerini düzenleyen yeni bir yönetmelik yayımlandı. Araç filosu olan işletmeleri ve sigorta tazminat süreçlerini ilgilendiriyor.",
+          "url": "https://www.resmigazete.gov.tr/11.12.2026"
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "Araç satış, devir ve tescil yönetmeliğinde değişiklik",
+          "metin": "Araçların satış, devir ve tescil hizmetlerinin yürütülmesine ilişkin yönetmelikte değişiklik yapıldı; ikinci el araç ticareti yapan işletmeleri ilgilendiriyor.",
+          "url": "https://www.resmigazete.gov.tr/11.12.2026"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-10",
       "sayi": "33456",
@@ -435,26 +480,6 @@
           "baslik": "Mesafeli sigorta sözleşmeleri yönetmeliğinde değişiklik",
           "metin": "Sigortacılık kapsamında sayılan faaliyetler ile internet ve telefon gibi uzaktan kurulan sigorta sözleşmelerine ilişkin yönetmelikte değişiklik yapıldı.",
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261112-3.htm"
-        }
-      ]
-    },
-    {
-      "tarih": "2026-11-11",
-      "sayi": "33427",
-      "url": "https://www.resmigazete.gov.tr/11.11.2026",
-      "ozet": "",
-      "maddeler": [
-        {
-          "etiket": "FİNANS",
-          "baslik": "İki ödeme ve elektronik para kuruluşunun faaliyet izni iptal edildi",
-          "metin": "A Ödeme ve Elektronik Para Hizmetleri A.Ş. ile Ozan Elektronik Para A.Ş.’nin faaliyet izinleri iptal edildi. Bu kuruluşlar üzerinden tahsilat yapan ya da bakiyesi bulunan işletmelerin hesaplarını kontrol etmesi yerinde olur.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261111-5.pdf"
-        },
-        {
-          "etiket": "DIŞ TİCARET",
-          "baslik": "Diş implantı parçalarında dampinge karşı önlem tablosu değişti",
-          "metin": "İthalatta Haksız Rekabetin Önlenmesine İlişkin 2025/4 sayılı Tebliğ’de, Kore menşeli protez diş bağlantı parçalarına (GTİP 9021.29) uygulanan önlem tablosu firma bazında yeniden düzenlendi.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261111-3.htm"
         }
       ]
     }
