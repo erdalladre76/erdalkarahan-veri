@@ -6,25 +6,26 @@
       "tarih": "2026-12-11",
       "sayi": "33457",
       "url": "https://www.resmigazete.gov.tr/11.12.2026",
-      "ozet": "PET cips ithalatında korunma önlemi kararı, resmî ilan fiyatlarında yeni tarife, Rekabet Kanunu idari para cezası alt sınırının artırılması ve motorlu araç sigortalarında hasar-tazminat işlemlerine ilişkin yeni yönetmelik yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+      "ozet": "PET cips ithalatındaki korunma önlemi kilogram başına ek mali yükümlülükle üç yıl uzatıldı, resmî ilanlarda 2027 tarifesi ve rekabet cezalarının alt sınırı belirlendi; araç sigortası hasar işlemleri ile plaka kuralları yenilendi. (Resmî metinden henüz doğrulanmadı.)",
       "dogrulanmadi": true,
       "maddeler": [
         {
           "etiket": "GÜMRÜK",
-          "baslik": "PET cips ithalatında korunma önlemi",
-          "metin": "Polietilen tereftalat (PET) cips ithalatında korunma önlemi uygulanmasına ilişkin Cumhurbaşkanı Kararı ile buna bağlı İthalatta Korunma Önlemlerine İlişkin Tebliğ (2026/7) yayımlandı. Bu ürünü ithal eden işletmelerin yeni maliyetleri kontrol etmesi gerekiyor.",
+          "baslik": "PET cips ithalatında korunma önlemi 3 yıl uzatıldı",
+          "metin": "GTİP 3907.69 kapsamındaki PET cips ithalatında ek mali yükümlülük 13 Aralık 2026'dan itibaren üç yıl daha uygulanacak: ilk yıl kilogram başına 0,048 dolar, ikinci yıl 0,046 dolar, üçüncü yıl 0,044 dolar. Listede yer alan gelişmekte olan ülke menşeli ürünler önlemden muaf tutuldu.",
+          "url": "https://www.resmigazete.gov.tr/11.12.2026",
+          "onemli": true
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "Resmî ilan fiyatlarında 2027 tarifesi",
+          "metin": "1 Ocak 2027'den itibaren resmî ilanlarda santimetre ya da kutu başına KDV hariç ücret, günlük satışı 50 binin altındaki gazeteler ve 1–5. kategori internet haber siteleri için 325 TL, daha büyük gazeteler ve genel kategori siteler için 370 TL oldu. İlan yayımlatan şirketlerin maliyeti buna göre değişecek.",
           "url": "https://www.resmigazete.gov.tr/11.12.2026"
         },
         {
           "etiket": "TİCARET",
-          "baslik": "Resmî ilan fiyatlarında yeni tarife",
-          "metin": "Resmî ilan fiyatları yeni bir tarifeyle belirlendi ve 24 Aralık 2025 tarihli önceki karar yürürlükten kaldırıldı. Gazetelerde ilan yayımlatan şirketlerin ilan maliyetleri değişebilir.",
-          "url": "https://www.resmigazete.gov.tr/11.12.2026"
-        },
-        {
-          "etiket": "TİCARET",
-          "baslik": "Rekabet Kanunu idari para cezası alt sınırı artırıldı",
-          "metin": "4054 sayılı Rekabet Kanunu'nun 16. maddesindeki idari para cezasının alt sınırı, 31 Aralık 2027'ye kadar uygulanmak üzere tebliğle (2027/1) güncellendi.",
+          "baslik": "Rekabet cezalarının alt sınırı 386.666,40 TL",
+          "metin": "Rekabet Kanunu'nun 16. maddesindeki idari para cezasının alt sınırı, 31 Aralık 2027'ye kadar uygulanmak üzere 386.666,40 TL olarak belirlendi.",
           "url": "https://www.resmigazete.gov.tr/11.12.2026"
         },
         {
@@ -36,13 +37,13 @@
         {
           "etiket": "FİNANS",
           "baslik": "Motorlu araç sigortalarında hasar ve tazminat işlemleri",
-          "metin": "Motorlu araç sigortalarında hasar ve tazminat süreçlerini düzenleyen yeni bir yönetmelik yayımlandı. Araç filosu olan işletmeleri ve sigorta tazminat süreçlerini ilgilendiriyor.",
+          "metin": "Trafik sigortası, ihtiyari mali sorumluluk ve kasko kapsamındaki hasar ve tazminat başvurularının kayıt altına alınması, belgelerin toplu istenmesi ve işlemlerin belirli sürelerde sonuçlandırılması için yeni kurallar getirildi. Araç filosu olan işletmeleri ilgilendiriyor.",
           "url": "https://www.resmigazete.gov.tr/11.12.2026"
         },
         {
           "etiket": "TİCARET",
           "baslik": "Araç satış, devir ve tescil yönetmeliğinde değişiklik",
-          "metin": "Araçların satış, devir ve tescil hizmetlerinin yürütülmesine ilişkin yönetmelikte değişiklik yapıldı; ikinci el araç ticareti yapan işletmeleri ilgilendiriyor.",
+          "metin": "Araç plakalarının ölçüleri ve güvenlik unsurları (karekod, seri numarası) yeniden düzenlendi. Mevcut plakaların topluca değiştirilmesi gerekmiyor.",
           "url": "https://www.resmigazete.gov.tr/11.12.2026"
         }
       ]
