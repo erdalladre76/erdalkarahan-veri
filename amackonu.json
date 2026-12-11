@@ -4,7 +4,7 @@
  "giris": [
   "Limited şirkette TTK 576, anonim şirkette TTK 339 esas sözleşmede işletme konusunun “esaslı noktaları belirtilmiş ve açıkça tanımlanmış” olarak yer almasını istiyor. “Her türlü ticari faaliyet” gibi tek satır yetmez; sözleşmeyi okuyan, şirketin ne iş yaptığını anlamalı.",
   "Aşağıda sektör sektör hazır bentler var. İşinize uyan sektörü açın, ihtiyacınız olan bentleri işaretleyin, gerekirse başka sektörlerden de bent ekleyin. Seçtikleriniz alttaki kutuda sırayla birleşir; sonuna bütün şirketlerde kullanılan genel yetkiler eklenir. Metni kopyalayıp MERSİS’te esas sözleşmenin amaç ve konu maddesine yapıştırabilir ya da Word olarak indirebilirsiniz.",
-  "NACE kodları 4 haneli sınıf düzeyinde, Türkiye’de 01.01.2025’ten beri kullanılan NACE Rev.2.1’e göre verildi. MERSİS ve vergi dairesinde 6 haneli alt sınıf seçilir; kodu MERSİS’teki güncel listeden, işinizi en iyi anlatan açıklamaya bakarak seçin."
+  "NACE kodları 4 haneli sınıf düzeyinde, TÜİK’in ulusal sınıflaması NACE Rev.2.1-Altılı (2026) sürümüne göre verildi. MERSİS ve vergi dairesinde 6 haneli alt sınıf seçilir; kodu MERSİS’teki güncel listeden, işinizi en iyi anlatan açıklamaya bakarak seçin."
  ],
  "kurallar": [
   "Asıl işinizi ilk bende yazın. MERSİS’te seçilen ana faaliyet kodu vergi dairesine de aktarılır; ilk bent ile ana NACE kodu birbirini tutmalı.",

@@ -20,7 +20,7 @@
    "asgari_ucret_destegi": "Prim günü x 42,33 TL (5510 geçici md.112)"
   },
   "istisnalar_2026": {
-   "yemek_gunluk": 158.0,
+   "yemek_gunluk": 300.0,
    "cocuk_zammi_aylik": 660.6,
    "aile_zammi_aylik": 3303.0
   },
@@ -466,7 +466,7 @@
     ],
     [
      "Prime esas kazanç (hak edilen ücret, prim/ikramiye)",
-     "Brüt ücret + prim, ikramiye ve benzeri ödemeler; PEK alt sınırı 2026 günlük 1.101,00 TL (aylık 33.030,00 TL), üst sınırı günlük 9.909,00 TL (aylık 297.270,00 TL). Yemek parasının günlük 158,00 TL'si, çocuk zammının 660,60 TL/ay'ı, aile zammının 3.303,00 TL/ay'ı istisnadır."
+     "Brüt ücret + prim, ikramiye ve benzeri ödemeler; PEK alt sınırı 2026 günlük 1.101,00 TL (aylık 33.030,00 TL), üst sınırı günlük 9.909,00 TL (aylık 297.270,00 TL). Yemek bedelinin (işyerinde yemek verilmiyorsa) çalışılan gün başına 300,00 TL'si (17.04.2026 öncesi 158,00 TL), çocuk zammının 660,60 TL/ay'ı, aile zammının 3.303,00 TL/ay'ı istisnadır."
     ],
     [
      "Eksik gün sayısı ve nedeni",
@@ -1940,7 +1940,7 @@
     ],
     [
      "Prime esas kazanç tercihi",
-     "2026'da aylık 33.030,00–297.270,00 TL arası; prim oranı %32 (uzun vadeli %20 + GSS %12). Asgari aylık prim 10.569,60 TL."
+     "2026'da aylık 33.030,00–297.270,00 TL arası; prim oranı %33 (uzun vadeli %21 + GSS %12). Asgari aylık prim 10.899,90 TL, azami 98.099,10 TL."
     ],
     [
      "Ödeme tercihi",
@@ -1954,7 +1954,7 @@
    "adimlar": [
     "Zorunlu sigortalılığınızın olmadığını kontrol edin.",
     "e-Devlet'ten başvurun veya Ek-022'yi SGM'ye verin.",
-    "PEK tercihinizi belirtin (aylık prim = PEK x %32).",
+    "PEK tercihinizi belirtin (aylık prim = PEK x %33).",
     "Primi her ay ait olduğu ayın sonuna kadar ödeyin.",
     "Ödenmeyen aylar hizmet sayılmaz ve GSS yararlanmasını etkiler.",
     "Çıkmak için sona erme dilekçesi verin.",
@@ -1965,7 +1965,7 @@
    ],
    "ceza": "Yok; ödenmeyen primler borç olarak birikebilir (dönemine göre değişir).",
    "ipucu": [
-    "İsteğe bağlı prim ödenen dönemde 30 günden fazla prim borcu varsa GSS'den yararlanma kısıtlanır.",
+    "60 günden fazla prim ve prime ilişkin borç varsa (tecil/taksit hariç) GSS'den yararlanma kısıtlanır (5510 md. 67).",
     "Emeklilikte isteğe bağlı süreler hangi statüde sayılacağını etkiler (4/b sayılabilir)."
    ],
    "kaynak": [
@@ -2989,7 +2989,7 @@
   "4447 geçici 36 / 7590 sayılı Kanun md.11 turizm prim desteği (günlük 116,67 TL) tek kaynağa dayanıyor; MUHSGK kanun numarası kodu tespit edilemedi.",
   "7103 (17103/27103) ve 7252, 7316 gibi eski teşviklerin 2026'da yeni işe alımlar için uygulanmadığı varsayılmıştır; SGK teşvik listesinde (04.08.2026 sunumu) adları geçmiyor.",
   "Tecilde 72 ay ve 10 milyon TL teminatsız sınırının 31.08.2026 sonrasında da geçerli olup olmadığı netleşmedi (Genelge 2026/15). 'Çok zor durum' rapor sınırı 2026'da 900.000 TL olarak kaynakta geçiyor.",
-  "Gecikme zammı oranı (aylık %3,7, 13.11.2025 Cumhurbaşkanı Kararı) tek kaynağa dayanıyor; bu nedenle kartlara yazılmadı.",
+  "Gecikme zammı oranı aylık %3,2 (27.11.2026’dan, 12028 sayılı CBK; önce %3,7).",
   "Eksik gün kodları 02 ve 14 ile pandemi dönemine ait 28 (pandemi ücretsiz izin) ve 29 (pandemi ücretsiz izin ve diğer nedenler) listeye alınmadı; 4857 geçici md.10 uygulaması sona erdiği için yürürlükte sayılmadı. İşten çıkış kodu 29 16.04.2021'de kaldırıldığı için listede yok. Eksik Gün Bildirim Formu (Ek-070) ve kâğıt APHB örnekleri (Ek-066/067/068) güncel kullanımı doğrulanamadığı için katalogdan çıkarıldı.",
   "Belge türlerinde 03, 08–11, 15–18, 25–27, 38, 40, 44–45 ve 56–89 kodları kaynakta yer almıyor (kapalı veya kullanılmayan kodlar olabilir). 46 numaralı belge türünün açıklaması kaynakta 43 ile aynı görünüyor.",
   "İşten çıkış kodu 06 ve 07 hiçbir kaynakta tanımlı değil; listede yer verilmedi.",

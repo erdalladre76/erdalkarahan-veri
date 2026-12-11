@@ -193,12 +193,12 @@
     "Aynı denetimde tespit edilen birden fazla belge kural olarak tek tespit sayılır; tespit sırası aynı takvim yılı içinde izlenir.",
     "353 ve Mük. 355 cezaları vergi ziyaı cezasıyla birlikte ayrıca kesilir (VUK 336 uygulanmaz); farklı fiillere ait yıllık üst sınırlar ayrı ayrı uygulanır.",
     "Ceza indirimi (VUK 376): özel usulsüzlük cezalarında 1/2; 40.000 TL’yi aşmayanlarda %75. 40.000 TL’yi aşan özel usulsüzlük cezaları uzlaşmaya konu edilebilir.",
-    "İzaha davet (VUK 370): kullanılan sahte veya yanıltıcı belge tutarı sınırı 870.000 TL."
+    "İzaha davet (VUK 370): kullanılan sahte veya yanıltıcı belge tutarı sınırı 870.000 TL.",
+    "Elektronik ortamda verilmesi zorunlu beyanname süresinden sonra 30 gün içinde verilirse mük. 355/1 cezasının 1/10’u, izleyen 30 gün içinde verilirse 1/5’i kesilir; pişmanlık bu cezayı kaldırmaz."
    ],
    "unverified": [
     "VUK 353/1 için tespit başına 1.700.000 TL üst sınır bazı ikincil kaynaklarda (PwC tablosu, ffkpartnerhukuk) yer alıyor; Tebliğ özetinde (alomaliye/KPMG) bu sınır yalnızca 353/2 için gösterildiğinden tabloya yalnızca 353/2 için yazıldı.",
-    "Tevsik zorunluluğu (Mük. 355/4) ihlalinde 2. sınıf (17.000 TL) ve diğerleri (8.700 TL) için asgari tutarlar 2026 kaynağında açıkça gösterilmedi; kanun yapısı gereği Mük. 355/1 tutarlarına bağlı olması beklenir.",
-    "Mük. 355 kapsamındaki bildirim ve e-beyanname geç verme indirim oranları (1/5, 1/10 vb.) güncel kaynaklardan doğrulanamadığından eklenmedi."
+    "Tevsik zorunluluğu (Mük. 355/4) ihlalinde 2. sınıf (17.000 TL) ve diğerleri (8.700 TL) için asgari tutarlar 2026 kaynağında açıkça gösterilmedi; kanun yapısı gereği Mük. 355/1 tutarlarına bağlı olması beklenir."
    ]
   },
   {
@@ -233,13 +233,18 @@
     ],
     [
      "Tekerrür (VUK 339)",
-     "Ceza %50 artırılır",
-     "Cezanın kesinleşmesinden itibaren 5 yıl içinde tekrar ceza kesilmesi halinde"
+     "Vergi ziyaı %50, usulsüzlük %25 artırım",
+     "Cezanın kesinleştiği tarihi izleyen yılın başından itibaren vergi ziyaında 5, usulsüzlükte 2 yıl içinde tekrar ceza kesilirse; artırım kesinleşen cezayı aşamaz (7338 s. Kanunla)"
     ],
     [
      "Gecikme zammı (6183 md.51)",
      "Aylık %3,2",
      "27.11.2026’dan itibaren (CK 12028, RG 33443); 13.11.2025–26.11.2026 arası %3,7, önceki %4,5"
+    ],
+    [
+     "Tecil faizi (6183 md.48)",
+     "Yıllık %29 (27.11.2026’dan)",
+     "Vadesi 30.11.2026’ya kadar olan vergi borçlarında 05.02.2027’ye kadar başvuruyla yıllık %18 (Tahsilat GT Seri B Sıra 21); önceki oran %39"
     ],
     [
      "Gecikme faizi (VUK 112)",
@@ -285,9 +290,6 @@
    "notlar": [
     "Ceza indirimi ile uzlaşma birlikte kullanılamaz (uzlaşma tutanağı imzalanmadan vazgeçilmesi hali hariç).",
     "Uzlaşma komisyonlarının yetki sınırları 592 Sıra No.lu VUK Genel Tebliği (RG 28.03.2026) ile yeniden düzenlenmiştir."
-   ],
-   "unverified": [
-    "Tecil faizi oranının 2026 güncel değeri incelenen kaynaklarda teyit edilemedi."
    ]
   },
   {

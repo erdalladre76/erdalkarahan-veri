@@ -133,7 +133,7 @@
       "Bu üç verginin vergi ziyaı cezası, gecikme faizi, gecikme zammı ve beyannamelerine ait damga vergisi",
       "Vadesi 1 Aralık 2026 ve sonrasında gelen borçlar (bunlar genel tecil kurallarına, yani Seri: A Sıra No: 1 Tebliğine ve yıllık %29 faize tabi)",
       "Özel bir kanunla yapılandırılmış ve 3 Aralık 2026 itibarıyla bozulmamış borçların kalan taksitleri",
-      "SGK prim borçları (SGK için böyle bir düzenleme yayımlanmadı)"
+      "SGK prim borçları (bu Tebliğin değil, SGK’nın 2026/24 sayılı Genelgesinin konusu: Kasım 2026 ve öncesi prim borçları yıllık %18 faizle 48/72 aya kadar; başvuru ve peşinat için son gün 01.02.2027)"
      ]
     },
     {
@@ -690,6 +690,7 @@
     {
      "baslik": "NE YAYIMLANDI?",
      "paragraflar": [
+      "Not (11.12.2026): 20 Kasım 2026 tarihi geçmiştir; listeler 1–15 Aralık’ta vergi dairelerinde, 16–30 Aralık’ta GİB internet sitesinde yayımlanır.",
       "10 Kasım 2026 tarihli ve 33426 sayılı Resmî Gazete’de Vergi Usul Kanunu Genel Tebliği (Sıra No: 597) yayımlandı. Tebliğ, VUK’un 5. maddesinin dördüncü fıkrasındaki yetkiye dayanıyor ve iki ayrı liste açıklanmasını öngörüyor.",
       "Açıklamanın usulü 293 sıra numaralı VUK Genel Tebliği’ndeki esaslara göre yapılıyor; 597 sayılı Tebliğ bu yılın tutarını, tarihlerini ve kapsam dışı kalan alacakları belirliyor."
      ]
@@ -1219,7 +1220,7 @@
      ],
      "liste": [
       "Kira sözleşmesine şu maddeyi koyun: araçlar yalnız kiracının (ya da adı yazılı hizmet alınan firmanın) personeli tarafından ve kiracının işleri için kullanılacak; kullanıcıların sigortalılığı ve trafik cezaları kiracıya ait olacak; kullanıcılar değiştiğinde şirkete yazılı bildirilecek.",
-      "Sözleşmenin damga vergisini ödeyin ve ödendiğini gösteren belgeyi saklayın. Resmî dairelerle kişiler arasındaki kâğıtların damga vergisini Damga Vergisi Kanunu’nun 3. maddesine göre kişiler, yani şirket öder (2026’da sözleşme bedelinin binde 9,48’i; kiralama ihaleyle yapıldıysa ihale kararı için ayrıca binde 5,69). SGK vergi dairesine tam olarak bu kaydı sorar.",
+      "Sözleşmenin damga vergisini ödeyin ve ödendiğini gösteren belgeyi saklayın. Resmî dairelerle kişiler arasındaki kâğıtların damga vergisini Damga Vergisi Kanunu’nun 3. maddesine göre kişiler, yani şirket öder (2026’da sözleşme süresince ödenecek toplam kira bedelinin binde 1,89’u; kiralama ihaleyle yapıldıysa ihale kararı için ayrıca binde 5,69). SGK vergi dairesine tam olarak bu kaydı sorar.",
       "Kira faturalarını her dönem düzenli kesin, tahsilatı banka üzerinden alın.",
       "Araçları teslim ederken plaka, kilometre, tarih ve teslim alan kişiyi gösteren teslim tutanağı düzenleyin.",
       "Belediyeden imzalı “araç kullanıcı beyanı” alın: kiralanan plakaları ve bu araçları kullanacak personelin adını, TC kimlik numarasını, görevini ve hangi işverenin personeli olduğunu yazsın. Bir örneği araçta, bir örneği şirkette dursun. Doldurulabilir örneği: https://www.erdalkarahan.com/#d-aracbeyan",
@@ -1652,7 +1653,7 @@
      "paragraflar": [
       "Geçişin en kritik yanı, aynı mükellef için bir süre iki ayrı kanalın birlikte kullanılacak olmasıdır. Ekim 2026 ve sonrası dönemler yeni e-Beyan’dan verilirken, örneğin Eylül 2026 dönemine ilişkin bir düzeltme beyannamesi eski BDP sisteminden verilecektir. Büro içinde hangi işlemin hangi kanaldan yapılacağının netleşmemesi, özellikle son gün yoğunluğunda hatalı denemelere ve zaman kaybına yol açabilir.",
       "İkinci önemli konu yazılım entegrasyonudur. Beyannameyi muhasebe programından doğrudan gönderen bürolarda, programın e-Beyan web servis entegrasyonunu tamamlayıp tamamlamadığı mutlaka kontrol edilmelidir. Entegrasyon yoksa beyannamenin portal üzerinden elle hazırlanması gerekecektir. Bu da çok sayıda mükellefi olan bürolarda iş yükünü belirgin biçimde artırır.",
-      "Üçüncüsü süre meselesidir. KDV beyannamesi, vergilendirme dönemini izleyen ayın 28’inci günü akşamına kadar verilmektedir. Ekim 2026 dönemi için bu tarih 28 Kasım 2026’ya, yani bir cumartesiye denk gelmektedir. Sürenin hesabında Vergi Usul Kanunu’nun süreye ilişkin hükümleri ve idarenin olası duyuruları ayrıca takip edilmelidir. Ancak yeni bir sistemin ilk ayında son güne kalmamanın her zaman en güvenli yol olduğunu hatırlatmak isteriz.",
+      "Üçüncüsü süre meselesidir. KDV beyannamesi, vergilendirme dönemini izleyen ayın 28’inci günü akşamına kadar verilmektedir. Ekim 2026 dönemi için bu tarih 28 Kasım 2026’ya, yani bir cumartesiye denk gelmektedir. Son gün cumartesiye denk geldiğinden süre VUK md. 18 gereği izleyen ilk iş günü olan 30 Kasım 2026 Pazartesi akşamı sona erdi. Ancak yeni bir sistemin ilk ayında son güne kalmamanın her zaman en güvenli yol olduğunu hatırlatmak isteriz.",
       "Son olarak, beyannamenin gönderildiği kanal değişse de defter ile beyanname arasındaki mutabakat ihtiyacı değişmez. Yeni ekranlarda tutarların doğru alanlara girildiğini, devreden KDV ve tevkifat tutarlarının bir önceki dönemle uyumlu olduğunu kontrol etmek, ilk beyan döneminde her zamankinden daha önemlidir."
      ]
     },
@@ -2042,8 +2043,8 @@
     {
      "baslik": "ÖRNEK UYGULAMA",
      "paragraflar": [
-      "Bir üretim işletmesinin 2022 yılında 2.000.000 TL’ye aldığı ve %10 oranında (10 yıl) amortismana tabi tuttuğu bir makinesi olduğunu düşünelim. 2026 yılı değerleme öncesi birikmiş amortismanın 800.000 TL, net değerin 1.200.000 TL olduğunu varsayalım. 2026 yılı yeniden değerleme oranı henüz ilan edilmediğinden, örnek amacıyla oranı %24 kabul ediyoruz:",
-      "Yeniden değerlenmiş maliyet: 2.000.000 × 1,24 = 2.480.000 TL. Yeniden değerlenmiş birikmiş amortisman: 800.000 × 1,24 = 992.000 TL. Yeni net değer: 1.488.000 TL. Değer artışı: 1.488.000 − 1.200.000 = 288.000 TL."
+      "Bir üretim işletmesinin 2022 yılında 2.000.000 TL’ye aldığı ve %10 oranında (10 yıl) amortismana tabi tuttuğu bir makinesi olduğunu düşünelim. 2026 yılı değerleme öncesi birikmiş amortismanın 800.000 TL, net değerin 1.200.000 TL olduğunu varsayalım. 2026 yılı yeniden değerleme oranı 599 sıra no.lu VUK Genel Tebliği ile %27,83 olarak ilan edildi (RG 24.11.2026); örnekte bu oran kullanılmıştır:",
+      "Yeniden değerlenmiş maliyet: 2.000.000 × 1,2783 = 2.556.600 TL. Yeniden değerlenmiş birikmiş amortisman: 800.000 × 1,2783 = 1.022.640 TL. Yeni net değer: 1.533.960 TL. Değer artışı: 1.533.960 − 1.200.000 = 333.960 TL."
      ],
      "kayit": [
       [
@@ -2053,18 +2054,18 @@
       ],
       [
        "253 Tesis, Makine ve Cihazlar",
-       "480.000,00",
+       "556.600,00",
        ""
       ],
       [
        "257 Birikmiş Amortismanlar (-)",
        "",
-       "192.000,00"
+       "222.640,00"
       ],
       [
        "522 MDV Yeniden Değerleme Artışları",
        "",
-       "288.000,00"
+       "333.960,00"
       ]
      ]
     },
@@ -2081,30 +2082,30 @@
       ],
       [
        "730 Genel Üretim Giderleri",
-       "248.000,00",
+       "255.660,00",
        ""
       ],
       [
        "257 Birikmiş Amortismanlar (-)",
        "",
-       "248.000,00"
+       "255.660,00"
       ]
      ]
     },
     {
      "baslik": "DEĞERLENDİRME",
      "paragraflar": [
-      "Değerlemenin vergisel faydası, sonraki dönemlerde amortismanın değerlenmiş tutarlar üzerinden ayrılmasıyla ortaya çıkar. Örneğimizde değerleme yapılmasaydı yıllık amortisman 200.000 TL olacaktı; değerleme sonrasında ise 2.480.000 × %10 = 248.000 TL olarak hesaplanır. Yıllık 48.000 TL ek amortisman, vergi matrahını aynı tutarda azaltır.",
+      "Değerlemenin vergisel faydası, sonraki dönemlerde amortismanın değerlenmiş tutarlar üzerinden ayrılmasıyla ortaya çıkar. Örneğimizde değerleme yapılmasaydı yıllık amortisman 200.000 TL olacaktı; değerleme sonrasında ise 2.556.600 × %10 = 255.660 TL olarak hesaplanır. Yıllık 55.660 TL ek amortisman, vergi matrahını aynı tutarda azaltır.",
       "Kararı verirken şu sorular sorulmalıdır: Kıymetin kalan faydalı ömrü ne kadar? Yakın zamanda satılması planlanıyor mu? Fon ilerde sermayeye eklenecek mi, yoksa başka bir hesaba aktarılma ihtimali var mı? Kalan ömrü kısa olan ya da tamamen itfa edilmiş kıymetlerde değerlemenin etkisi sınırlıdır. Buna karşılık uzun ömürlü ve yüksek tutarlı kıymetlerde etkisi belirgindir.",
       "Bir başka pratik bağlantıya da dikkat çekmek isteriz: Fonun sermayeye eklenmesi vergiye tabi değildir. Bu nedenle sermayesini yeni asgari tutarlara yükseltmesi gereken şirketlerde, 298/Ç fonu bir iç kaynak olarak değerlendirilebilir.",
       "Değerlenen kıymetin satılması, başka bir kıymetle değiştirilmesi, işletmeden çekilmesi veya ilgili işletmenin tasfiyesi hâlinde ise fon tutarları amortismanlarla aynı şekilde işleme tabi tutulur. Bu nedenle satış kârı hesaplamalarında değerlenmiş tutarlar ve fon ayrıca izlenmelidir.",
-      "Zamanlama açısından da bir tercih söz konusudur. Değerleme geçici vergi dönemlerinde yapılırsa ek amortisman etkisi geçici vergi matrahına daha erken yansır; yıl sonuna bırakılırsa ilan edilecek yıllık oran kullanılır. Her iki durumda da yapılan değerleme ve oluşan fon, kıymet bazında ayrı ayrı izlenmeli ve sonraki dönemlerde amortisman tablolarında bu ayrım korunmalıdır."
+      "Zamanlama açısından da bir tercih söz konusudur. Değerleme geçici vergi dönemlerinde yapılırsa ek amortisman etkisi geçici vergi matrahına daha erken yansır; yıl sonuna bırakılırsa yıllık oran (%27,83) kullanılır. Her iki durumda da yapılan değerleme ve oluşan fon, kıymet bazında ayrı ayrı izlenmeli ve sonraki dönemlerde amortisman tablolarında bu ayrım korunmalıdır."
      ]
     },
     {
      "baslik": "UYGULAMADA NE YAPMALI?",
      "liste": [
-      "Kasım ayında ilan edilecek 2026 yılı yeniden değerleme oranı takip edilmeli; geçici vergi dönemlerinde değerleme yapılacaksa ilgili dönem oranları kullanılmalı.",
+      "2026 yılı yeniden değerleme oranı %27,83’tür (VUK GT 599); geçici vergi dönemlerinde değerleme yapılacaksa ilgili dönem oranları kullanılmalı.",
       "Duran varlık listesi kıymet bazında hazırlanmalı; 2026’da aktife girenler, satış-geri kiralamaya konu olanlar ve tamamen itfa edilmiş olanlar ayrılmalı.",
       "Amortisman ayrılmayan yıllar varsa, hesaplamada amortismanın ayrılmış kabul edileceği göz önünde bulundurulmalı.",
       "Maliyete eklenmiş kur farkı ve kredi faizlerinin değerleme dışında tutulması gerektiği unutulmamalı.",
@@ -2127,7 +2128,6 @@
     "https://www.bloomberght.com/yeniden-degerleme-orani-yuzde-25-49-oldu-3760636"
    ],
    "dogrulanmadi": [
-    "2026 yılı yeniden değerleme oranı yazı tarihi itibarıyla ilan edilmediğinden örnekte %24 varsayımsal oran kullanıldı.",
     "Fon hesabı için 522 MDV Yeniden Değerleme Artışları kodu Tekdüzen Hesap Planı uygulamasına dayanır; kanun yalnızca ‘özel fon hesabı’ ifadesini kullanır.",
     "Geçici vergi dönemlerinde kullanılacak oranların hangi aylardan itibaren hesaplandığı ayrıntısı genel ifade edildi.",
     "Kıymetli maden istisnasının (mük. 298/A-9 kapsamı) tam sınırları ikincil kaynaklardan özetlendi."
@@ -2456,7 +2456,7 @@
      "baslik": "GİRİŞ",
      "paragraflar": [
       "Restoranı, mağazası ya da e-ticaret satıcısı olan mükelleflerimizin hakediş dökümleri her ay aynı soruyu getiriyor: “Bu KDV bedeli ne, platform benim KDV’mi mi ödüyor?” Döküm; satış tutarını, indirimleri, komisyonu, kurye ya da kargo bedelini, bunların KDV’sini ve 2025’ten beri %1 stopajı tek ekranda netleştirdiği için kalemlerin hangisinin kime ait olduğu kolayca karışıyor.",
-      "Bu yazıda tek bir sipariş üzerinden üç tarafın, yani satıcının, platformun ve siparişi veren firmanın defterine ne yazılacağını adım adım gösteriyoruz. Fişler bilanço esasına göre defter tutanlar içindir; işletme hesabı esasında aynı tutarlar gelir ve gider olarak, basit usulde ise kazanç tespiti kurallarına göre izlenir. Aynı hesabı kendi rakamlarınızla yapmak için sitemizdeki araç: https://www.erdalkarahan.com/#h-pazaryeri"
+      "Bu yazıda tek bir sipariş üzerinden üç tarafın, yani satıcının, platformun ve siparişi veren firmanın defterine ne yazılacağını adım adım gösteriyoruz. Fişler bilanço esasına göre defter tutanlar içindir; işletme hesabı esasında aynı tutarlar gelir ve gider olarak, basit usulde ise kazanç tespiti kurallarına göre izlenir. Platformun %1 stopajını ve hakediş tutarını yukarıdaki örnekteki gibi kendi rakamlarınızla hesaplayabilirsiniz."
      ]
     },
     {
@@ -2778,7 +2778,7 @@
     {
      "baslik": "SONUÇ",
      "paragraflar": [
-      "Platform dökümü bir mutabakat ekranıdır, muhasebe belgesi değildir. Satıcı kendi satış faturasını, platform komisyon faturasını düzenler; stopaj ise satıcının mahsup edeceği bir ön ödemedir. Bu ayrımı fiş bazında kurduğunuzda ay sonu mutabakatı kolaylaşır. Kendi tutarlarınızla fişleri çıkarmak için: https://www.erdalkarahan.com/#h-pazaryeri"
+      "Platform dökümü bir mutabakat ekranıdır, muhasebe belgesi değildir. Satıcı kendi satış faturasını, platform komisyon faturasını düzenler; stopaj ise satıcının mahsup edeceği bir ön ödemedir. Bu ayrımı fiş bazında kurduğunuzda ay sonu mutabakatı kolaylaşır. Kendi tutarlarınızla fişleri yukarıdaki örnek kayıtlara göre çıkarabilirsiniz."
      ]
     }
    ],

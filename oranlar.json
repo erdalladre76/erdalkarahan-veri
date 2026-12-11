@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-03",
+ "guncelleme": "2026-12-11",
  "aciklama": "Resmî oran ve tutarlar değiştiğinde yalnızca bu dosyayı (ve gerekirse cezalar.json, beyan_vergi.json, sgk_formlar.json, yazilar.json) güncelleyin; site yeni değerleri otomatik kullanır.",
  "kidemTavan": [
   {
@@ -34,6 +34,18 @@
   }
  ],
  "gz": [
+  {
+   "bas": "2019-12-30",
+   "oran": 1.6
+  },
+  {
+   "bas": "2022-07-21",
+   "oran": 2.5
+  },
+  {
+   "bas": "2023-11-14",
+   "oran": 3.5
+  },
   {
    "bas": "2024-05-21",
    "oran": 4.5
@@ -372,7 +384,7 @@
   }
  },
  "gecbeyan": {
-  "aciklama": "Geç beyan / beyanname vermeme cezası hesaplayıcısı (#gecbeyan) ve rapor parası (#h-raporparasi) için. gz: aylık gecikme ve pişmanlık zammı (%); asgari: brüt asgari ücret (SGK idari para cezası ve rapor parası hesabı); usul: VUK 352 genel usulsüzlük cezaları [ad, 1. derece, 2. derece] sırası sabit (sermaye şirketleri, 1. sınıf, 2. sınıf, diğer beyanname veren, basit usul, muaf esnaf); hol: son günü kaydıran resmî tatiller (YYYY-AA-GG; tam gün); ext: GİB süre uzatmaları {'tur|YYYY-AA':'YYYY-AA-GG'} tur: kdv, kdv2, mv (muhtasar vergi), ms (muhtasar SGK belge), dv, kon, tp, gek, gec, gv, kv.",
+  "aciklama": "Geç beyan / beyanname vermeme cezası hesaplayıcısı (#gecbeyan) ve rapor parası (#h-raporparasi) için. gz: aylık gecikme ve pişmanlık zammı (%); asgari: brüt asgari ücret (SGK idari para cezası ve rapor parası hesabı); usul: VUK 352 genel usulsüzlük cezaları [ad, 1. derece, 2. derece] sırası sabit (sermaye şirketleri, 1. sınıf, 2. sınıf, diğer beyanname veren, basit usul, muaf esnaf); hol: son günü kaydıran resmî tatiller (YYYY-AA-GG; tam gün); ext: GİB süre uzatmaları {'tur|YYYY-AA':'YYYY-AA-GG'} tur: kdv, kdv2, mv (muhtasar vergi), ms (muhtasar SGK belge), dv, kon, tp, gek, gec, gv, kv. ozel: VUK mük. 355/1 özel usulsüzlük cezası tam tutarları (e-beyanı zorunlu beyannamelerin geç verilmesi; aynı mükellef sırası; 30 gün içinde 1/10, 31–60. gün 1/5).",
   "guncelleme": "03.12.2026",
   "gz": 3.2,
   "asgari": 33030,
@@ -438,6 +450,14 @@
    "ms|2026-04": "2026-06-03",
    "dv|2026-04": "2026-06-03",
    "kon|2026-04": "2026-06-03"
-  }
+  },
+  "ozel": [
+   35000,
+   35000,
+   17000,
+   8700,
+   17000,
+   8700
+  ]
  }
 }
