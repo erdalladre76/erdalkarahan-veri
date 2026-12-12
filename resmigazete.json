@@ -1,7 +1,22 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-11",
+  "guncelleme": "2026-12-12",
   "gunler": [
+    {
+      "tarih": "2026-12-12",
+      "sayi": "33458",
+      "url": "https://www.resmigazete.gov.tr/12.12.2026",
+      "ozet": "SGK Sağlık Uygulama Tebliğinde değişiklik yapıldı; bunun dışında vergi ve muhasebe açısından doğrudan önemli bir düzenleme yok. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "SGK",
+          "baslik": "SGK Sağlık Uygulama Tebliğinde değişiklik",
+          "metin": "Sosyal Güvenlik Kurumu, sağlık hizmetlerinin geri ödeme kurallarını belirleyen Sağlık Uygulama Tebliğinde değişiklik yaptı; aynı gün Sağlık Hizmetleri Fiyatlandırma Komisyonu kararı da yayımlandı. Özellikle sağlık hizmeti sunan işletmeleri ilgilendiriyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261212-3.pdf"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-11",
       "sayi": "33457",
@@ -462,26 +477,6 @@
       "url": "https://www.resmigazete.gov.tr/13.11.2026",
       "ozet": "Vergi ve muhasebe açısından önemli bir düzenleme yok.",
       "maddeler": []
-    },
-    {
-      "tarih": "2026-11-12",
-      "sayi": "33428",
-      "url": "https://www.resmigazete.gov.tr/12.11.2026",
-      "ozet": "",
-      "maddeler": [
-        {
-          "etiket": "SİGORTA",
-          "baslik": "Bütünleşik sigortalar yönetmeliği yayımlandı",
-          "metin": "Bir malın ya da hizmetin satıldığı yerde (mağaza, internet sitesi, abonelik) o ürünle bağlantılı olarak sunulan sigortaların kuralları belirlendi. Ürünle birlikte sigorta satan ya da satışına aracılık eden işletmeleri ve e-ticaret sitelerini ilgilendiriyor.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261112-2.htm"
-        },
-        {
-          "etiket": "SİGORTA",
-          "baslik": "Mesafeli sigorta sözleşmeleri yönetmeliğinde değişiklik",
-          "metin": "Sigortacılık kapsamında sayılan faaliyetler ile internet ve telefon gibi uzaktan kurulan sigorta sözleşmelerine ilişkin yönetmelikte değişiklik yapıldı.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261112-3.htm"
-        }
-      ]
     }
   ]
 }
