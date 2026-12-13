@@ -1,7 +1,35 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-12",
+  "guncelleme": "2026-12-13",
   "gunler": [
+    {
+      "tarih": "2026-12-13",
+      "sayi": "33459",
+      "url": "https://www.resmigazete.gov.tr/13.12.2026",
+      "ozet": "Bazı mallarda uygulanan asgari maktu ÖTV tutarları Cumhurbaşkanı Kararıyla yeniden belirlendi; ayrıca malvarlığı dondurma listesinde ve ulusal meslek standartlarında değişiklik yapıldı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "Asgari maktu ÖTV tutarları yeniden belirlendi",
+          "metin": "ÖTV Kanunu'na ekli (III) sayılı listenin (A) cetvelindeki bazı mallar için uygulanacak asgari maktu vergi tutarları Cumhurbaşkanı Kararıyla değiştirildi. Yeni tutarlar ve kapsamdaki ürünler kararın ekinde yer alıyor; bu listedeki malları üreten, ithal eden ve satan işletmelerin fiyat ve beyan hesaplarını gözden geçirmesi gerekiyor.",
+          "url": "https://www.resmigazete.gov.tr/13.12.2026"
+        },
+        {
+          "etiket": "FİNANS",
+          "baslik": "Malvarlığı dondurulacaklar listesinde değişiklik",
+          "metin": "BM Güvenlik Konseyi kararları kapsamında malvarlığı dondurulan kişi ve kuruluşları gösteren listede değişiklik yapıldı. Bankalar, finans kuruluşları ve MASAK yükümlüleri müşteri kontrollerinde güncel listeyi esas almalı.",
+          "url": "https://www.resmigazete.gov.tr/13.12.2026"
+        },
+        {
+          "etiket": "ÇALIŞMA",
+          "baslik": "Ulusal Meslek Standartları Tebliğinde değişiklik",
+          "metin": "Ulusal Meslek Standartlarına Dair Tebliğde (No: 2026/14) değişiklik yapıldı. Mesleki yeterlilik belgesi gerektiren işlerde çalışan ya da personel istihdam eden işletmeleri ilgilendirebilir.",
+          "url": "https://www.resmigazete.gov.tr/13.12.2026"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-12",
       "sayi": "33458",
@@ -469,13 +497,6 @@
       "sayi": "33430",
       "url": "https://www.resmigazete.gov.tr/14.11.2026",
       "ozet": "Vergi ve muhasebe açısından önemli bir düzenleme yok; sayıda ağırlıklı olarak kamulaştırma ve özelleştirme kararları var.",
-      "maddeler": []
-    },
-    {
-      "tarih": "2026-11-13",
-      "sayi": "33429",
-      "url": "https://www.resmigazete.gov.tr/13.11.2026",
-      "ozet": "Vergi ve muhasebe açısından önemli bir düzenleme yok.",
       "maddeler": []
     }
   ]
