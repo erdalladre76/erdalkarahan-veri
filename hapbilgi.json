@@ -1,6 +1,17 @@
 {
- "guncelleme": "2026-12-11",
+ "guncelleme": "2026-12-14",
  "hap": [
+  {
+   "id": "otv-bira-asgari-maktu-2026-12",
+   "tarih": "2026-12-13",
+   "etiket": "VERGİ",
+   "baslik": "Birada asgari maktu ÖTV 17,8270 TL’ye çıktı",
+   "metin": "13 Aralık 2026 tarihli Resmî Gazete’de yayımlanan Cumhurbaşkanı Kararıyla malttan üretilen biralarda asgari maktu ÖTV tutarı 14,4937 TL’den 17,8270 TL’ye yükseltildi (yaklaşık %23). %63’lük nispi oran değişmedi. Yeni tutar yayım günü yürürlüğe girdi; üretici, ithalatçı ve satıcıların fiyat ve beyan hesaplarını güncellemesi gerekiyor.",
+   "kaynak": {
+    "ad": "Resmî Gazete 13.12.2026 (Sayı 33459) · Dünya Gazetesi",
+    "url": "https://www.dunya.com/ekonomi/birada-otv-artisi-yeni-karar-resmi-gazetede-yayimlandi-haberi-850799"
+   }
+  },
   {
    "id": "7599-gss-2017-oncesi-silindi",
    "tarih": "2026-12-10",
@@ -236,17 +247,6 @@
    "kaynak": {
     "ad": "VUK Genel Tebliği (Sıra No: 597) – NTV Para",
     "url": "https://www.ntv.com.tr/ntvpara/galeri-vergi-yuzsuzleri-aciklanacak-iste-tarihler-1750199"
-   }
-  },
-  {
-   "id": "yd-2026-3",
-   "tarih": "2026-10-30",
-   "etiket": "VERGİ",
-   "baslik": "3. dönem yeniden değerleme oranı %19,64",
-   "metin": "2026 yılı 3. geçici vergi dönemi için VUK mükerrer 298/Ç kapsamındaki yeniden değerleme oranı %19,64 olarak açıklandı. 2025–2027’de enflasyon düzeltmesi yapılmadığından, amortismana tabi varlıklarını yeniden değerlemek isteyenler bu oranı kullanabilir. 1. veya 2. dönemde yeniden değerleme yapanlar oranı tekrar uygulamaz; yıl başı değerlerinden hesaplayıp farkı kaydeder.",
-   "kaynak": {
-    "ad": "GİB KVK Sirküleri No: 74",
-    "url": "https://www.alomaliye.com/2026/10/30/5520-sayili-kurumlar-vergisi-kanunu-sirkuleri-74/"
    }
   },
   {
