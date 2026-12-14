@@ -1,7 +1,28 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-13",
+  "guncelleme": "2026-12-14",
   "gunler": [
+    {
+      "tarih": "2026-12-14",
+      "sayi": "33460",
+      "url": "https://www.resmigazete.gov.tr/14.12.2026",
+      "ozet": "Kasım 2026 dönemine ait dahilde ve hariçte işleme izin belgeleri ile yurt içi satış ve teslim belgelerinin listeleri yayımlandı; bunun dışında vergi ve muhasebe açısından önemli bir düzenleme yok. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "Dahilde ve hariçte işleme izin belgesi listeleri (Kasım 2026)",
+          "metin": "Kasım ayında düzenlenen dahilde işleme (D1), yurt içi satış ve teslim (D3) ve hariçte işleme (H1) belgelerinin listeleri tebliğlerle duyuruldu. İhracat amaçlı ithalat ve işleme rejiminden yararlanan firmalar kendi belgelerini listeden kontrol edebilir.",
+          "url": "https://www.resmigazete.gov.tr/14.12.2026"
+        },
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "İptal edilen dahilde işleme izin belgeleri",
+          "metin": "Firma talebiyle ve resen iptal edilen dahilde işleme izin belgelerinin listeleri ayrı tebliğlerle yayımlandı. Belgesi iptal edilen firmaların taahhüt ve teminat durumlarını gözden geçirmesi gerekebilir.",
+          "url": "https://www.resmigazete.gov.tr/14.12.2026"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-13",
       "sayi": "33459",
@@ -491,13 +512,6 @@
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261115-6.htm"
         }
       ]
-    },
-    {
-      "tarih": "2026-11-14",
-      "sayi": "33430",
-      "url": "https://www.resmigazete.gov.tr/14.11.2026",
-      "ozet": "Vergi ve muhasebe açısından önemli bir düzenleme yok; sayıda ağırlıklı olarak kamulaştırma ve özelleştirme kararları var.",
-      "maddeler": []
     }
   ]
 }
