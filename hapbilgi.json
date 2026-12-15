@@ -1,6 +1,17 @@
 {
- "guncelleme": "2026-12-14",
+ "guncelleme": "2026-12-15",
  "hap": [
+  {
+   "id": "hal-hakem-siniri-2027",
+   "tarih": "2026-12-15",
+   "etiket": "ŞİRKETLER",
+   "baslik": "Hal hakem heyetine zorunlu başvuru sınırı 1.422.886,56 TL oldu",
+   "metin": "Sebze ve meyve ticaretinde (5957 sayılı Kanun) hal hakem heyetine başvurunun zorunlu olduğu parasal sınır, %27,83 yeniden değerleme oranıyla artırıldı. 1 Ocak 2027’den itibaren 1.422.886,56 TL’nin altındaki uyuşmazlıklarda önce heyete gidilecek. Bu tutar ve üzerindeki uyuşmazlıklarda heyet kararı asliye ticaret mahkemesinde delil olarak kullanılabilecek.",
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı Tebliği · RG 15.12.2026 (Sayı 33461)",
+    "url": "https://www.alomaliye.com/2026/12/15/5957-sayili-hal-kanununda-parasal-sinirlarin-artirilmasina-iliskin-teblig/"
+   }
+  },
   {
    "id": "otv-bira-asgari-maktu-2026-12",
    "tarih": "2026-12-13",
@@ -270,18 +281,6 @@
    "kaynak": {
     "ad": "GİB Gerekli Programlar",
     "url": "https://dijital.gib.gov.tr/gerekliProgramlar"
-   }
-  },
-  {
-   "id": "e-tebligat-596",
-   "tarih": "2026-10-11",
-   "etiket": "Vergi",
-   "onemli": true,
-   "baslik": "e-Tebligat zorunluluğu: başvuru süresi 30 Kasım 2026’da doldu",
-   "metin": "596 sıra no’lu VUK Genel Tebliği ile e-Tebligat zorunluluğu genişletildi. Mevcut mükellefler için başvuru süresi 30 Kasım 2026’da doldu; henüz başvurmayanlar gecikmeden Dijital Vergi Dairesi’nden başvurmalı. Yeni işe başlayanlar işe başlama tarihinden itibaren 15 gün içinde başvurur.",
-   "kaynak": {
-    "ad": "Dijital Vergi Dairesi",
-    "url": "https://dijital.gib.gov.tr/"
    }
   }
  ]
