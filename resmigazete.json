@@ -1,7 +1,48 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-14",
+  "guncelleme": "2026-12-15",
   "gunler": [
+    {
+      "tarih": "2026-12-15",
+      "sayi": "33461",
+      "url": "https://www.resmigazete.gov.tr/15.12.2026",
+      "ozet": "Zorunlu trafik sigortasında teminatlar ve indirimler 2027 için yenilendi, hal hakem heyetlerine başvuru sınırı yükseltildi; sigorta şirketleri, Hazine taşınmazları ve gümrük müdürlükleriyle ilgili değişiklikler de yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "SİGORTA",
+          "onemli": true,
+          "baslik": "Zorunlu trafik sigortasında yeni teminatlar ve indirimler",
+          "metin": "1 Ocak 2027'den itibaren maddi hasar teminatı araç başına 550 bin TL, kaza başına 1 milyon 100 bin TL; sağlık gideri ile sakatlanma ve ölüm teminatları kişi başına ayrı ayrı 5 milyon TL olacak. Tamamen elektrikli araçlara yüzde 10, elektrikli motorlu bisikletlere yüzde 20 indirim geliyor; aracı olan işletmelerin yenileme poliçelerinde dikkate alması yararlı olur.",
+          "url": "https://www.resmigazete.gov.tr/15.12.2026"
+        },
+        {
+          "etiket": "TİCARET",
+          "onemli": true,
+          "baslik": "Hal hakem heyetine başvuru sınırı 2027 için yükseltildi",
+          "metin": "Sebze ve meyve ticaretinde hal hakem heyetine başvurunun zorunlu olduğu parasal sınır, yüzde 27,83 artışla 1.422.886,56 TL oldu. Yeni sınır 1 Ocak 2027'de yürürlüğe girecek; bu tutarın altındaki uyuşmazlıklarda önce heyete başvurulması gerekiyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-7.htm"
+        },
+        {
+          "etiket": "FİNANS",
+          "baslik": "Sigorta ve emeklilik şirketlerinin mali kuralları değişti",
+          "metin": "Sigorta, reasürans ve emeklilik şirketlerinin mali bünye, sermaye yeterliliği ve teknik karşılık yönetmeliklerinde değişiklik yapıldı. Teknik karşılıkların yatırım fonlarında tutulabilecek kısmına fon türüne göre sınırlar getirildi; doğrudan bu şirketleri ilgilendiriyor.",
+          "url": "https://www.resmigazete.gov.tr/15.12.2026"
+        },
+        {
+          "etiket": "TEŞVİK",
+          "baslik": "Yatırımcıya Hazine taşınmazı satışında ön izin süresi",
+          "metin": "Yatırımcının kusuru dışındaki nedenlerle işlemler tamamlanamazsa ön izin süresi birer yıl uzatılabilecek, toplam süre dört yılı geçemeyecek. Tebliğdeki yatırım teşvik mevzuatı atıfları ve yetkili kurumlar da güncellendi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-6.htm"
+        },
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "Gümrük Genel Tebliğinde değişiklik (Seri No: 220)",
+          "metin": "Gümrük İşlemleri Tebliğinde (Seri No: 102) değişiklik yapıldı. Haberlere göre tebliğdeki gümrük müdürlükleri listesine Tekirdağ ve Marmaraereğlisi gümrük müdürlükleri eklendi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-8.htm"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-14",
       "sayi": "33460",
@@ -498,20 +539,6 @@
       "url": "https://www.resmigazete.gov.tr/16.11.2026",
       "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca iki üniversitenin eğitim-öğretim yönetmelikleri yayımlandı.",
       "maddeler": []
-    },
-    {
-      "tarih": "2026-11-15",
-      "sayi": "33431",
-      "url": "https://www.resmigazete.gov.tr/15.11.2026",
-      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok.",
-      "maddeler": [
-        {
-          "etiket": "ÇALIŞMA",
-          "baslik": "Ulusal meslek standartları tebliği (No: 2026/13)",
-          "metin": "Mesleki Yeterlilik Kurumu’nun yeni ve güncellenen ulusal meslek standartları yayımlandı. Mesleki yeterlilik belgesi zorunlu olan işlerde çalışan işyerleri kendi mesleklerinin listede olup olmadığına bakabilir.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261115-6.htm"
-        }
-      ]
     }
   ]
 }
