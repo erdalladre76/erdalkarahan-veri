@@ -1,6 +1,40 @@
 {
- "guncelleme": "2026-12-15",
+ "guncelleme": "2026-12-16",
  "hap": [
+  {
+   "id": "vuk-600-ynokc-kagit-cikti",
+   "tarih": "2026-12-16",
+   "etiket": "E-BELGE",
+   "onemli": true,
+   "baslik": "Yazarkasadan kesilen e-Belgede kâğıt çıktı zorunlu oluyor",
+   "metin": "1 Ocak 2027’den itibaren ödeme, e-Belge düzenleyebilen yeni nesil yazarkasadan alınırsa belgenin kâğıt çıktısı da cihazdan alınıp müşteriye verilecek. Nakit ya da kart fark etmiyor. 16 Aralık 2026’da yürürlüğe giren 601 sıra no.lu Tebliğe göre yerel serviste onarılamayan cihaz için üretici veya ithalatçının onarım süresi en fazla 10 gün.",
+   "kaynak": {
+    "ad": "VUK Genel Tebliği Sıra No: 600 · RG 16.12.2026 (Sayı 33462)",
+    "url": "https://www.alomaliye.com/2026/12/16/vergi-usul-kanunu-genel-tebligi-sira-no-600/"
+   }
+  },
+  {
+   "id": "perakende-eticaret-cezalari-2027",
+   "tarih": "2026-12-16",
+   "etiket": "ŞİRKETLER",
+   "baslik": "Perakende ve e-ticarette 2027 cezaları %27,83 arttı",
+   "metin": "6585 ve 6563 sayılı kanunlardaki idari para cezalarının 1 Ocak 2027’den itibaren uygulanacak tutarları açıklandı. Fahiş fiyat artışının cezası 230.882 – 2.308.836 TL, stokçuluğun cezası 2.308.836 – 27.706.040 TL oldu. Onay almadan ticari SMS ya da e-posta göndermenin cezası 3.654 – 18.291 TL; aynı anda birden fazla kişiye gönderilirse on katına kadar çıkabiliyor.",
+   "kaynak": {
+    "ad": "Ticaret Bakanlığı tebliğleri · RG 16.12.2026 (Sayı 33462) · Dünya Gazetesi",
+    "url": "https://www.dunya.com/ekonomi/marketlere-ve-e-ticaret-sitelerine-yeni-ceza-tarifesi-stokculukta-ceza-27-milyon-lirayi-asacak-haberi-851130"
+   }
+  },
+  {
+   "id": "kv-beyannamesi-e-beyan-test-2026",
+   "tarih": "2026-12-15",
+   "etiket": "VERGİ",
+   "baslik": "Kurumlar vergisi beyannamesi e-Beyan Test’te açıldı",
+   "metin": "GİB, 0010 kodlu kurumlar vergisi beyannamesini Dijital Vergi Dairesi’ndeki “e-Beyan Test” bölümünde denemeye açtı. e-Beyanname yetkisi olan mükellefler ve meslek mensupları kendi şifreleriyle girip deneyebiliyor. 2026 yılı beyannamesinin gerçek uygulamada 1 Nisan 2027’de açılması planlanıyor.",
+   "kaynak": {
+    "ad": "Dijital Vergi Dairesi duyurusu 15.12.2026 · MuhasebeTR",
+    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7279"
+   }
+  },
   {
    "id": "hal-hakem-siniri-2027",
    "tarih": "2026-12-15",
@@ -193,17 +227,6 @@
    }
   },
   {
-   "id": "yd-2027-yillik",
-   "tarih": "2026-11-03",
-   "etiket": "VERGİ",
-   "baslik": "2027 için yeniden değerleme oranı %27,83 olarak hesaplandı",
-   "metin": "TÜİK’in Ekim 2026 Yİ-ÜFE verisine göre 2027 yılında uygulanacak yeniden değerleme oranı %27,83 çıktı (2026’da %25,49). Maktu vergi, harç ve cezalar ile vergi kanunlarındaki pek çok had ve tutar 1 Ocak 2027’den itibaren bu oranla güncellenecek. Oranı ilan eden VUK Genel Tebliği’nin Kasım sonunda Resmî Gazete’de yayımlanması bekleniyor.",
-   "kaynak": {
-    "ad": "TÜİK Yİ-ÜFE Ekim 2026 (Müşavirler Kulübü)",
-    "url": "https://musavirlerkulubu.com.tr/makale/2027-yeniden-degerleme-orani-yuzde-2783-olarak-aciklandi"
-   }
-  },
-  {
    "id": "taksi-mali-cihaz-25-aralik",
    "tarih": "2026-11-13",
    "etiket": "VERGİ",
@@ -227,17 +250,6 @@
    }
   },
   {
-   "id": "teklif-gss-kv-2026-kasim",
-   "tarih": "2026-11-12",
-   "etiket": "VERGİ · SGK",
-   "baslik": "Yasalaştı: 2017 öncesi GSS borçları silindi (7599 sayılı Kanun)",
-   "metin": "12 Kasım’da Meclis’e sunulan teklife göre 1 Ocak 2017 öncesi dönemlere ait ödenmemiş genel sağlık sigortası primleri, gecikme cezası ve zammıyla birlikte terkin edilecek; daha önce ödenenler iade edilmeyecek. Teklif ayrıca kıymetli maden ve petrol rafinerileri, tütün ve alkollü içki üreticileri sanayi siciline bağlı üretimde %12,5 indirimli kurumlar vergisi kapsamından çıkarıyor. Güncelleme: Teklif 7599 sayılı Kanun olarak 10.12.2026’da Resmî Gazete’de yayımlandı; kabul edilen metinde elektrik üreticileri kapsamdan çıkarılmadı (yalnız rafineriler ile tütün ve alkollü içki üreticileri).",
-   "kaynak": {
-    "ad": "Bloomberg HT – Vergi düzenlemesi de içeren kanun teklifi (12.11.2026)",
-    "url": "https://www.bloomberght.com/vergi-duzenlemesi-de-iceren-kanun-teklifi-meclis-e-sunuldu-3794428"
-   }
-  },
-  {
    "id": "kdv1-511-kumulatif-2026-ekim",
    "tarih": "2026-11-12",
    "etiket": "VERGİ",
@@ -258,17 +270,6 @@
    "kaynak": {
     "ad": "VUK Genel Tebliği (Sıra No: 597) – NTV Para",
     "url": "https://www.ntv.com.tr/ntvpara/galeri-vergi-yuzsuzleri-aciklanacak-iste-tarihler-1750199"
-   }
-  },
-  {
-   "id": "kira-artis-kasim-2026",
-   "tarih": "2026-11-03",
-   "etiket": "VERGİ",
-   "baslik": "Kasım kira yenilemelerinde azami artış %31,23",
-   "metin": "TÜİK’in 3 Kasım’da açıkladığı Ekim 2026 TÜFE verisine göre 12 aylık ortalama değişim %31,23 oldu. Kasım 2026’da yenilenen konut ve işyeri kira sözleşmelerinde artış bu oranı aşamaz. Aylık TÜFE %2,58, yıllık TÜFE %29,77 olarak açıklandı.",
-   "kaynak": {
-    "ad": "TÜİK · Tüketici Fiyat Endeksi, Ekim 2026",
-    "url": "https://www.tuik.gov.tr/"
    }
   },
   {
