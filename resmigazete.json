@@ -1,7 +1,55 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-15",
+  "guncelleme": "2026-12-16",
   "gunler": [
+    {
+      "tarih": "2026-12-16",
+      "sayi": "33462",
+      "url": "https://www.resmigazete.gov.tr/16.12.2026",
+      "ozet": "Yeni nesil yazarkasadan düzenlenen e-Belgelerde kâğıt çıktı zorunluluğu geldi, akaryakıtta ÖTV tutarları yeniden belirlendi, perakende ve e-ticaret cezalarının 2027 tutarları açıklandı; yazarkasa, zorunlu karşılık ve sigorta muhasebesiyle ilgili değişiklikler de yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "Yazarkasadan düzenlenen e-Belgede kâğıt çıktı zorunluluğu (VUK Tebliği 600)",
+          "metin": "Ödeme, e-Belge düzenleyebilen yeni nesil ödeme kaydedici cihazdan alındığında, ödeme türü ne olursa olsun e-Belgenin kâğıt çıktısının cihazdan alınıp alıcıya verilmesi gerekecek. 435 sıra no.lu tebliğde yapılan değişiklik 1 Ocak 2027'de yürürlüğe giriyor.",
+          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+        },
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "Benzin ve motorinde ÖTV tutarları yeniden belirlendi",
+          "metin": "12131 sayılı Cumhurbaşkanı Kararıyla litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL oldu. Haberlere göre artış, petrol fiyatlarındaki düşüşle dengelendiği için pompa fiyatına zam olarak yansımayacak.",
+          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+        },
+        {
+          "etiket": "TİCARET",
+          "onemli": true,
+          "baslik": "Perakende ve e-ticarette 2027 idari para cezaları",
+          "metin": "6585 ve 6563 sayılı kanunlardaki idari para cezaları yüzde 27,83 artırıldı; yeni tutarlar 1 Ocak - 31 Aralık 2027 arasında uygulanacak. Perakendede fahiş fiyat cezasının üst sınırı 2.308.836 TL, stokçuluk cezasının üst sınırı 27.706.040 TL oldu.",
+          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+        },
+        {
+          "etiket": "VERGİ",
+          "baslik": "Yeni nesil yazarkasa bildirim ve servis kuralları (VUK Tebliği 601)",
+          "metin": "Cihaz kayıt listelerinin Gelir İdaresi'ne elektronik gönderilmesi ve servis işlemleriyle ilgili 465 sıra no.lu tebliğ güncellendi; yayımı tarihinde yürürlüğe girdi. Yerel serviste onarılamayan cihazlar için üretici ya da ithalatçı firmaya en fazla 10 günlük onarım süresi tanındı.",
+          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+        },
+        {
+          "etiket": "FİNANS",
+          "baslik": "Kredi büyümesine bağlı zorunlu karşılık uygulaması uzatıldı",
+          "metin": "Merkez Bankası, kredi büyümesine bağlı zorunlu karşılık uygulamasının 31 Aralık 2026'da dolacak süresini 28 Ocak 2028'e uzattı. Düzenleme doğrudan bankaları ve finansman kuruluşlarını ilgilendiriyor; işletmelerin kredi koşullarına dolaylı etkisi olabilir.",
+          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+        },
+        {
+          "etiket": "SİGORTA",
+          "baslik": "Sigorta şirketlerinde yeni finansal raporlama düzeni ertelendi",
+          "metin": "Sigorta, reasürans ve emeklilik şirketlerinin yeni finansal raporlama kuralları ile hesap planına geçişi bir yıl ertelenerek 1 Ocak 2028'e bırakıldı.",
+          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-15",
       "sayi": "33461",
@@ -531,13 +579,6 @@
       "sayi": "33433",
       "url": "https://www.resmigazete.gov.tr/17.11.2026",
       "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca Adli Tıp Kurumu personeline ilişkin bir yönetmelik değişikliği, bir üniversite merkez yönetmeliğinin kaldırılması ve bir Anayasa Mahkemesi kararı yayımlandı.",
-      "maddeler": []
-    },
-    {
-      "tarih": "2026-11-16",
-      "sayi": "33432",
-      "url": "https://www.resmigazete.gov.tr/16.11.2026",
-      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca iki üniversitenin eğitim-öğretim yönetmelikleri yayımlandı.",
       "maddeler": []
     }
   ]
