@@ -1,6 +1,117 @@
 {
  "yazilar": [
   {
+   "slug": "kagit-fatura-bitiyor-yazarkasadan-e-belge-kagit-cikti-zorunlu-1-ocak-2027",
+   "baslik": "1 Ocak 2027’de Fatura ve Yazarkasada Üç Değişiklik: Kâğıt Fatura Bitiyor, Bilgi Fişi Kalkıyor, Cihazdan Kesilen e-Belgenin Çıktısı Müşteriye Verilecek",
+   "ozet": "16 Aralık 2026 tarihli Resmî Gazete’de yayımlanan 600 sıra no.lu Vergi Usul Kanunu Genel Tebliği, ödeme e-Belge düzenleyebilen yeni nesil yazarkasadan alındığında e-Belgenin kâğıt çıktısının müşteriye verilmesini zorunlu kılıyor. Aynı tarihte bilgi fişi kalkıyor, işletme defteri tutanlar ve basit usule tabi olanlar için 3.000 TL’ye kadar kâğıt fatura imkânı da sona eriyor. Kimin ne yapması gerektiğini, örnek hesabı ve muhasebe kaydını derledik.",
+   "tarih": "2026-12-16",
+   "etiketler": [
+    "Vergi Usul Kanunu",
+    "e-Arşiv fatura",
+    "Yazarkasa",
+    "ÖKC",
+    "e-Belge",
+    "Basit usul",
+    "Mevzuat"
+   ],
+   "bolumler": [
+    {
+     "baslik": "ÖNCE KISA CEVAP",
+     "liste": [
+      "Kâğıt fatura: İşletme defteri tutanlar ile basit usule tabi olanların vergiler dahil 3.000 TL’ye kadar kâğıt fatura kesebildiği süre 31.12.2026’da bitiyor. 1 Ocak 2027’den itibaren tutarı ne olursa olsun bütün faturalar e-Arşiv (satıcı ve alıcı e-Fatura’ya kayıtlıysa e-Fatura) olacak (589 sıra no.lu VUK Genel Tebliği).",
+      "Bilgi fişi: “Bilgi fişi” tanımı ve yazarkasadan alınan fatura bilgi fişi uygulaması 1 Ocak 2027’de kalkıyor; uygun cihazlardan doğrudan e-Belge düzenlenebilecek (598 sıra no.lu VUK Genel Tebliği).",
+      "Kâğıt çıktı: Ödeme, e-Belge düzenleyebilen yeni nesil yazarkasadan alınırsa, ödeme türü ne olursa olsun e-Belgenin kâğıt çıktısı cihazdan alınıp müşteriye verilecek (600 sıra no.lu VUK Genel Tebliği)."
+     ]
+    },
+    {
+     "baslik": "1) KÂĞIT FATURA KİMİN İÇİN BİTİYOR?",
+     "paragraflar": [
+      "509 sıra no.lu VUK Genel Tebliğine göre, e-Fatura ve e-Arşiv Fatura uygulamalarına dahil olmayan mükellefler de belirli tutarı aşan faturalarını GİB’in ücretsiz e-Arşiv Portalından düzenlemek zorunda. 2026 başından itibaren bilanço esasına göre defter tutanlarda tutar sınırı kalkmıştı. 31 Aralık 2025 tarihli Resmî Gazete’de yayımlanan 589 sıra no.lu Tebliğ, işletme hesabı esasına göre defter tutanlar ve basit usule tabi olanlar için vergiler dahil 3.000 TL sınırını bir yıl daha, 31.12.2026’ya kadar sürdürdü. Bu süre doluyor."
+     ],
+     "liste": [
+      "1 Ocak 2027’den itibaren bu mükelleflerin 500 TL’lik faturası da e-Arşiv olarak düzenlenir.",
+      "Esnaf odalarından alınan kâğıt faturalar kullanılamaz.",
+      "Fatura düzenlemenin zorunlu olmadığı satışlarda yazarkasa fişi ya da perakende satış fişi verilmeye devam eder; bu kural değişmedi.",
+      "Mali mühür, e-imza ya da cihazın arızalanması veya çalınması gibi belgelenebilen hâllerde geçici olarak kâğıt belge düzenlenebilir; diğer istisnalar 509 sıra no.lu Tebliğin V.7 ve VIII. bölümlerinde sayılıyor."
+     ]
+    },
+    {
+     "baslik": "2) BİLGİ FİŞİ KALKIYOR",
+     "paragraflar": [
+      "Mağazada e-Arşiv fatura kesip yazarkasadan ayrıca “fatura bilgi fişi” veren işletmeler için bu uygulama 1 Ocak 2027’de sona eriyor. GİB’in e-Belge düzenlemesine izin verdiği yeni nesil ödeme kaydedici cihazlardan (YN ÖKC) e-Belge doğrudan düzenlenebilecek; belge cihazın mali sertifikasıyla imzalanacak ve bu imza iş sahibinin imzası yerine geçecek. Cihazında bu özellik olmayanlar e-Arşiv faturayı GİB portalından ya da özel entegratörden düzenlemeye devam edecek; yeni cihaz alma zorunluluğu getirilmedi."
+     ]
+    },
+    {
+     "baslik": "3) CİHAZDAN KÂĞIT ÇIKTI ZORUNLULUĞU (600 SIRA NO.LU TEBLİĞ)",
+     "paragraflar": [
+      "600 sıra no.lu Tebliğ, 435 sıra no.lu Tebliğin “Yeni Nesil Ödeme Kaydedici Cihaz Fişleri” bölümünün altıncı fıkrasını değiştirdi. Yeni kurala göre ödeme, e-Belge düzenleyebilen YN ÖKC’den yapılıyorsa düzenlenen e-Belgenin alıcıya verilmek üzere cihazdan kâğıt çıktısının alınması zorunlu. Çıktının biçimi ynokc.gib.gov.tr adresinde yayımlanacak teknik kılavuzlarla belirlenecek."
+     ],
+     "liste": [
+      "Nakit, banka kartı ya da başka bir ödeme yolu arasında fark yok.",
+      "Değiştirilen fıkrada “müşteri istemezse verilmez” gibi bir istisna yer almıyor; belge e-posta ile gönderilse bile cihazdan çıktı alınmalı.",
+      "Kural, ödemenin böyle bir cihazdan alındığı hâller için. Havale ile ödenen ya da ödemesi bu cihazdan geçmeyen e-Arşiv faturalar 509 sıra no.lu Tebliğdeki genel teslim kurallarına tabi."
+     ]
+    },
+    {
+     "baslik": "SERVİS VE ARIZA: 601 SIRA NO.LU TEBLİĞ",
+     "paragraflar": [
+      "Aynı gün yayımlanan ve 16 Aralık 2026’da yürürlüğe giren 601 sıra no.lu Tebliğe göre, yerel serviste onarılamayacak kadar arızalı cihaz için yetkili servis gerekçeli raporla üretici ya da ithalatçı firmaya başvurur. Firmanın arızayı onarma süresi en çok 10 gündür. Arıza süresince düzenlenen kâğıt belgelerin yanında servis kaydını da saklayın."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK HESAP",
+     "paragraflar": [
+      "Örnek (varsayımsal rakamlar): İşletme defteri tutan bir tamirci, bir şirkete KDV dahil 2.400 TL’lik hizmet veriyor. Bedel 2.400 / 1,20 = 2.000 TL, KDV (%20) 400 TL. İşlem 30 Aralık 2026’da yapılırsa tutar 3.000 TL’yi aşmadığı için kâğıt fatura kesilebilir. Aynı hizmet 4 Ocak 2027’de verilirse tutara bakılmaksızın e-Arşiv fatura düzenlenir.",
+      "İkinci örnek: Bilanço esasına tabi bir mağaza, 5 Ocak 2027’de KDV dahil 18.000 TL’lik satışın bedelini e-Belge düzenleyebilen yazarkasadan kredi kartıyla tahsil ediyor. Bedel 18.000 / 1,20 = 15.000 TL, KDV 3.000 TL. e-Arşiv fatura cihazdan düzenlenir, kâğıt çıktısı müşteriye verilir; ayrıca bilgi fişi verilmez."
+     ]
+    },
+    {
+     "baslik": "MUHASEBE KAYDI (İKİNCİ ÖRNEK)",
+     "paragraflar": [
+      "Belgenin cihazdan düzenlenmesi muhasebe kaydını değiştirmez; kaydın dayanağı bilgi fişi değil e-Arşiv faturadır. Kredi kartı alacağı bankadan tahsil edilene kadar 108 hesapta izlenebilir (uygulamada 127 ya da 120 hesabı kullanan işletmeler de var)."
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "108 Diğer Hazır Değerler (kredi kartı)",
+       "18.000,00",
+       ""
+      ],
+      [
+       "600 Yurt İçi Satışlar",
+       "",
+       "15.000,00"
+      ],
+      [
+       "391 Hesaplanan KDV",
+       "",
+       "3.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "YIL BİTMEDEN YAPILACAKLAR",
+     "liste": [
+      "İşletme defteri tutuyorsanız ya da basit usuldeyseniz GİB e-Arşiv Portalı kullanıcı kodu ve şifrenizi şimdiden alın, deneme amaçlı taslak fatura hazırlayıp ekranı tanıyın.",
+      "Elinizde kalan kâğıt faturaları 2027’de kullanmayın; iptali için muhasebecinize danışın.",
+      "Yazarkasanızın e-Belge düzenleyebilen bir model olup olmadığını ve yazılım güncellemesinin ne zaman yükleneceğini satıcınıza ya da yetkili servise sorun.",
+      "Kasadaki personele, cihazdan kesilen e-Belgenin çıktısının müşteriye verilmesi gerektiğini anlatın.",
+      "Belge düzenlenmemesi hâlinde uygulanan cezalar için sitedeki ‘Güncel cezalar’ sekmesine (VUK 353), durumunuza göre ayrıntı için ‘e-Belgede 2027 değişiklikleri’ sihirbazına bakabilirsiniz."
+     ]
+    }
+   ],
+   "kaynaklar": [
+    "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600), RG 16.12.2026, Sayı 33462 – https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm",
+    "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601), RG 16.12.2026, Sayı 33462 – https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm",
+    "PwC Türkiye – 598 sıra no.lu VUK Genel Tebliği (RG 24.11.2026, Sayı 33440) – https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/dolayli-vergi/bultenler/e-donusum-bultenleri/2026/vergi-usul-kanunu-genel-tebligi-509-degisiklik-598.html",
+    "TÜRMOB / MuhasebeTR – 589 sıra no.lu VUK Genel Tebliği (RG 31.12.2025) – https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7116"
+   ]
+  },
+  {
    "slug": "bahamalar-curacao-odemelerde-yuzde-30-vergi-kesintisi-1-ocak-2027",
    "baslik": "Bahamalar ve Curaçao’ya Yapılan Ödemelerde 1 Ocak 2027’den İtibaren %30 Vergi Kesintisi: Kimler Kesinti Yapar, Hangi Ödemeler Kapsamda?",
    "ozet": "10 Aralık 2026 tarihli Resmî Gazete’de yayımlanan 12107 sayılı Cumhurbaşkanı Kararı ile Gelir Vergisi Kanunu 94/2 ve Kurumlar Vergisi Kanunu 30/7 hükümleri ilk kez uygulanabilir hâle geldi. Bahamalar ve Curaçao’da yerleşik ya da faaliyette bulunanlara yapılan ödemelerde 1 Ocak 2027’den itibaren kural olarak %30 vergi kesintisi yapılacak. Kapsamı, %0 uygulanan ödemeleri, kapsam dışı kalanları, örnek hesabı ve muhasebe kaydını derledik.",

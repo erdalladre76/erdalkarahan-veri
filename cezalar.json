@@ -13,7 +13,8 @@
    "alomaliye.com – 2026 Yılı 4857 Sayılı İş Kanunu İdari Para Cezaları; 2026 Yılı Çalışma İzni Olmaksızın Çalışan/Çalıştırılan Yabancılara İlişkin İdari Para Cezaları",
    "PwC Türkiye (Celal Özcan) – İş kazası sigortası ve 2026 yılı idari para cezası tutarları",
    "fatiharas.com – VUK 344 ve 376 açıklamaları (7524 sayılı Kanun değişiklikleri)",
-   "6102 sayılı TTK’ya göre 2027 yılında uygulanacak idari para cezalarına ilişkin Tebliğ, RG 10.12.2026 Sayı 33456 (metin: musavirlerkulubu.com.tr, paratic.com) – yeniden değerleme oranı %27,83 (VUK 599)"
+   "6102 sayılı TTK’ya göre 2027 yılında uygulanacak idari para cezalarına ilişkin Tebliğ, RG 10.12.2026 Sayı 33456 (metin: musavirlerkulubu.com.tr, paratic.com) – yeniden değerleme oranı %27,83 (VUK 599)",
+   "6585 ve 6563 sayılı kanunlara göre 2027 yılında uygulanacak idari para cezalarına ilişkin tebliğler, RG 16.12.2026 Sayı 33462 (tutarlar: dunya.com, cnbce.com, memurlar.net)"
   ],
   "not": "Tutarlar 2026 yılı (01.01.2026–31.12.2026) için geçerlidir; derleme tarihi 03.11.2026. VUK tutarları 588 Sıra No.lu Tebliğ ile %25,49 oranında yeniden değerlenmiş tutarlardır. SGK cezaları fiilin işlendiği tarihteki brüt asgari ücret (2026: 33.030,00 TL) üzerinden hesaplanır. İş Kanunu cezaları %25,49 yeniden değerleme oranıyla artırılmış ÇSGB tutarlarıdır (1 TL altı kesirler dikkate alınmaz). Bu tablo genel bilgilendirme amaçlıdır; somut olayda güncel mevzuat metni esas alınmalıdır."
  },
@@ -664,6 +665,60 @@
    ],
    "unverified": [
     "562/1 fıkrasının bentlere göre ayrımı ikincil kaynaklardan derlendi; resmî metinle karşılaştırılmalı"
+   ]
+  },
+  {
+   "k": "ticaret2027",
+   "ad": "Perakende ve e-ticaret idari para cezaları – 2027 (01.01.2027’den itibaren)",
+   "aciklama": "6585 sayılı Perakende Ticaretin Düzenlenmesi Hakkında Kanun md. 18 ve 6563 sayılı Elektronik Ticaretin Düzenlenmesi Hakkında Kanun md. 12’ye göre 2027’de uygulanacak idari para cezaları (Ticaret Bakanlığı tebliğleri, RG 16.12.2026 Sayı 33462). Tutarlar %27,83 yeniden değerleme oranıyla artırıldı; 01.01.2027–31.12.2027 arasında uygulanır. En çok karşılaşılan fiiller listelendi.",
+   "kolonlar": [
+    "Kanun",
+    "Konu",
+    "2027 tutarı"
+   ],
+   "satirlar": [
+    [
+     "6585 md. 18 (ek 1/1)",
+     "Üretici, tedarikçi ve perakende işletmelerin fahiş fiyat artışı yapması",
+     "230.882 – 2.308.836 TL"
+    ],
+    [
+     "6585 md. 18 (ek 1/2)",
+     "Stokçuluk: piyasada darlık yaratma, serbest rekabeti bozma, tüketicinin mala ulaşmasını engelleme",
+     "2.308.836 – 27.706.040 TL"
+    ],
+    [
+     "6585 md. 18/1-(j)",
+     "Denetimde istenen bilgi ve belgeyi vermeme, eksik verme ya da denetimi engelleme",
+     "182.927 – 914.644 TL"
+    ],
+    [
+     "6563 md. 12",
+     "Önceden onay alınması gerekirken onaysız ticari elektronik ileti (SMS, e-posta, arama) gönderme",
+     "3.654 – 18.291 TL; bir defada birden fazla kişiye gönderilirse on katına kadar"
+    ],
+    [
+     "6563 md. 12",
+     "Ticari iletiyi reddetme hakkına ilişkin yükümlülüklere uymama",
+     "7.315 – 54.877 TL"
+    ],
+    [
+     "6563 md. 12",
+     "Aracı hizmet sağlayıcının satıcıyı kampanyalı satışa zorlaması",
+     "Her satıcı için 1.829.289 TL"
+    ],
+    [
+     "6563 md. 12",
+     "Aracı hizmet sağlayıcının diğer haksız ticari uygulamaları",
+     "Etkilenen her satıcı için 36.584 – 365.857 TL"
+    ]
+   ],
+   "notlar": [
+    "2026’da işlenen fiillere 2026 tutarları uygulanır.",
+    "Bağlayıcı olan Resmî Gazete metnidir: https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-8.htm (6585) ve https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-7.htm (6563)"
+   ],
+   "unverified": [
+    "Tutarlar 16.12.2026 tarihli basın haberlerinden (Dünya, CNBC-e, Memurlar.Net) derlendi; resmî metinle karşılaştırılmalı"
    ]
   }
  ]
