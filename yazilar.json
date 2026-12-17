@@ -1,6 +1,176 @@
 {
  "yazilar": [
   {
+   "slug": "reeskont-avans-faizi-yuzde-37-75-yil-sonu-senet-cek-reeskontu-2026",
+   "baslik": "Avans Faizi %37,75’e İndi: 2026 Yıl Sonunda Senet ve Çek Reeskontu Nasıl Hesaplanır?",
+   "ozet": "17 Aralık 2026 tarihli Resmî Gazete’de yayımlanan Merkez Bankası tebliğiyle reeskont oranı %36,75’e, avans faizi %37,75’e indi. Yıl sonunda senet ve vadeli çeklerin değerlemesinde yeni oran kullanılacak. Kimlerin reeskont yapabileceğini, örnek hesabı, muhasebe kayıtlarını ve kanuni faize etkisini derledik.",
+   "tarih": "2026-12-17",
+   "etiketler": [
+    "Reeskont",
+    "Avans faizi",
+    "Dönem sonu işlemleri",
+    "Vergi Usul Kanunu",
+    "Kanuni faiz",
+    "Muhasebe kaydı"
+   ],
+   "bolumler": [
+    {
+     "baslik": "ÖNCE KISA CEVAP",
+     "liste": [
+      "Yıllık avans faizi 17 Aralık 2026’dan itibaren %39,75’ten %37,75’e, reeskont oranı %38,75’ten %36,75’e indi.",
+      "Üzerinde faiz oranı yazmayan TL senetlerin ve vadeli çeklerin 31.12.2026 değerlemesinde reeskont oranı değil, avans faizi (%37,75) kullanılır.",
+      "Reeskont yapmak isteğe bağlıdır. Ancak alacak senetlerini reeskonta tabi tutan, borç senetlerini de reeskonta tabi tutmak zorundadır.",
+      "Merkez Bankası yıl bitmeden oranı yeniden değiştirirse 31 Aralık’ta geçerli olan oran esas alınır."
+     ]
+    },
+    {
+     "baslik": "KİMLER, HANGİ SENETLER İÇİN YAPABİLİR?",
+     "paragraflar": [
+      "Reeskont, vadesi gelmemiş senetli alacak ve borçların değerleme günündeki değerine indirgenmesidir. Dayanağı Vergi Usul Kanunu’nun 281 ve 285. maddeleridir. Banka ve sigorta şirketleri dışındaki mükellefler için isteğe bağlıdır."
+     ],
+     "liste": [
+      "Bilanço esasına göre defter tutulmalıdır. İşletme hesabı esasında ve serbest meslek kazanç defterinde reeskont yapılmaz.",
+      "Alacak ya da borç senede veya vadeli çeke bağlı olmalıdır. Açık hesap (cari hesap) alacaklarına uygulanmaz. Vadeli çekler VUK Sirküleri/64 ile kapsama alınmıştır.",
+      "Vade, değerleme gününden sonra olmalıdır.",
+      "Senet işletmenin kayıtlarında bulunmalı ve ticari bir işlemden doğmalıdır. Hatır senetleri, avans ve teminat için alınan senetler, ciro edilmiş çekler ve karşılık ayrılmış şüpheli alacaklar hesaba katılmaz.",
+      "Geçici vergi dönemlerinde de yapılabilir. Bir dönemde yapmak sonraki dönemlerde yapmayı zorunlu kılmaz."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK HESAP (31.12.2026)",
+     "paragraflar": [
+      "238 sıra no.lu VUK Genel Tebliği iç iskonto yöntemini öngörür: Reeskont = Tutar − [Tutar × 360 ÷ (360 + oran × gün)]. Gün sayısı, değerleme gününden vadeye kadar olan süredir.",
+      "Bir limited şirketin elinde 28.02.2027 vadeli 1.200.000 TL’lik müşteri çeki var; kendisi de 31.01.2027 vadeli 500.000 TL’lik borç senedi vermiş. Her ikisinde de faiz oranı yazmıyor."
+     ],
+     "liste": [
+      "Müşteri çeki (59 gün): 1.200.000 − [1.200.000 × 360 ÷ (360 + 0,3775 × 59)] = 69.916,09 TL gider.",
+      "Borç senedi (31 gün): 500.000 − [500.000 × 360 ÷ (360 + 0,3775 × 31)] = 15.741,76 TL gelir.",
+      "2026 kurum kazancını azaltan net tutar: 54.174,33 TL. %25 oranla 13.543,58 TL vergi 2027’ye ertelenir.",
+      "Eski oran (%39,75) yanlışlıkla kullanılırsa çekin reeskontu 73.393,71 TL çıkar ve 3.477,62 TL fazla gider yazılmış olur."
+     ]
+    },
+    {
+     "baslik": "MUHASEBE KAYITLARI",
+     "paragraflar": [
+      "31.12.2026, alacak reeskontu:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "657 Reeskont Faiz Giderleri",
+       "69.916,09",
+       ""
+      ],
+      [
+       "122 Alacak Senetleri Reeskontu",
+       "",
+       "69.916,09"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "31.12.2026, borç reeskontu:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "322 Borç Senetleri Reeskontu",
+       "15.741,76",
+       ""
+      ],
+      [
+       "647 Reeskont Faiz Gelirleri",
+       "",
+       "15.741,76"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "01.01.2027, alacak reeskontunun iptali:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "122 Alacak Senetleri Reeskontu",
+       "69.916,09",
+       ""
+      ],
+      [
+       "647 Reeskont Faiz Gelirleri",
+       "",
+       "69.916,09"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "01.01.2027, borç reeskontunun iptali:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "657 Reeskont Faiz Giderleri",
+       "15.741,76",
+       ""
+      ],
+      [
+       "322 Borç Senetleri Reeskontu",
+       "",
+       "15.741,76"
+      ]
+     ]
+    },
+    {
+     "baslik": "YENİ ORAN BAŞKA NEYİ ETKİLER?",
+     "liste": [
+      "Kanuni faiz: 3095 sayılı Kanunun 7589 sayılı Kanunla değişen 1. maddesine göre kanuni faiz, önceki yılın 31 Aralık günündeki reeskont oranının %80’idir. Bugün %31 uygulanıyor. Reeskont oranı yıl sonuna kadar %36,75 kalırsa 1 Ocak 2027’den itibaren %29,40 olur.",
+      "Ticari işlerde temerrüt faizi: Sözleşmede oran yoksa alacaklı, önceki yılın 31 Aralık günündeki avans faizini isteyebilir. 2026 için bu oran %39,75’tir. Avans faizi yıl sonuna kadar değişmezse 2027 başından itibaren %37,75 uygulanır.",
+      "30 Haziran’daki oran, önceki 31 Aralık’taki orandan beş puan veya daha fazla farklıysa yılın ikinci yarısında 30 Haziran oranı esas alınır.",
+      "Vergi gecikme zammı (aylık %3,2) ve tecil faizi (yıllık %29) bu tebliğden etkilenmez."
+     ]
+    },
+    {
+     "baslik": "YIL SONU KONTROL LİSTESİ",
+     "liste": [
+      "Senet ve çek portföyünü vade tarihleriyle çıkarın; 31.12.2026’dan sonraya kalanları ayırın.",
+      "Önceki geçici vergi döneminde yapılan reeskont kayıtlarının iptal edildiğini kontrol edin.",
+      "31 Aralık 2026’da geçerli avans faizini yeniden kontrol edin.",
+      "Borç senetlerini ve verdiğiniz vadeli çekleri hesaba katmayı unutmayın.",
+      "Senette KDV varsa idarenin yerleşik uygulaması KDV dahil tutar üzerinden hesap yapılmasıdır; aksi yönde görüşler bulunduğunu bilerek karar verin.",
+      "Sitedeki “Senet ve çek reeskontu sihirbazı” (erdalkarahan.com/#h-reeskont) tutarı ve muhasebe kayıtlarını çıkarır."
+     ]
+    }
+   ],
+   "kaynaklar": [
+    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf",
+    "https://aa.com.tr/tr/ekonomi/merkez-bankasi-reeskont-ve-avans-faiz-oranlarini-dusurdu/4162121",
+    "https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/bultenler/2025/yeni-reeskont-orani-202530.html",
+    "https://www.muhasebetr.com/yazarlarimiz/cevdet/0118/",
+    "https://hukukegitim.com/mevzuat/kanun/3095-kanuni-faiz-ve-temerrut-faizine-iliskin-kanun"
+   ]
+  },
+  {
    "slug": "kagit-fatura-bitiyor-yazarkasadan-e-belge-kagit-cikti-zorunlu-1-ocak-2027",
    "baslik": "1 Ocak 2027’de Fatura ve Yazarkasada Üç Değişiklik: Kâğıt Fatura Bitiyor, Bilgi Fişi Kalkıyor, Cihazdan Kesilen e-Belgenin Çıktısı Müşteriye Verilecek",
    "ozet": "16 Aralık 2026 tarihli Resmî Gazete’de yayımlanan 600 sıra no.lu Vergi Usul Kanunu Genel Tebliği, ödeme e-Belge düzenleyebilen yeni nesil yazarkasadan alındığında e-Belgenin kâğıt çıktısının müşteriye verilmesini zorunlu kılıyor. Aynı tarihte bilgi fişi kalkıyor, işletme defteri tutanlar ve basit usule tabi olanlar için 3.000 TL’ye kadar kâğıt fatura imkânı da sona eriyor. Kimin ne yapması gerektiğini, örnek hesabı ve muhasebe kaydını derledik.",
@@ -801,7 +971,7 @@
     {
      "baslik": "NE YAYIMLANDI?",
      "paragraflar": [
-      "Not (11.12.2026): 20 Kasım 2026 tarihi geçmiştir; listeler 1–15 Aralık’ta vergi dairelerinde, 16–30 Aralık’ta GİB internet sitesinde yayımlanır.",
+      "Güncelleme (17.12.2026): Listeler 16 Aralık 2026’da Gelir İdaresi Başkanlığı internet sitesinde yayımlandı ve 30 Aralık’a kadar açık kalacak. Aşağıdaki 20 Kasım 2026 tarihi geçmiştir.",
       "10 Kasım 2026 tarihli ve 33426 sayılı Resmî Gazete’de Vergi Usul Kanunu Genel Tebliği (Sıra No: 597) yayımlandı. Tebliğ, VUK’un 5. maddesinin dördüncü fıkrasındaki yetkiye dayanıyor ve iki ayrı liste açıklanmasını öngörüyor.",
       "Açıklamanın usulü 293 sıra numaralı VUK Genel Tebliği’ndeki esaslara göre yapılıyor; 597 sayılı Tebliğ bu yılın tutarını, tarihlerini ve kapsam dışı kalan alacakları belirliyor."
      ]

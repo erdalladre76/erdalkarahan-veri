@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-11",
+ "guncelleme": "2026-12-17",
  "aciklama": "Resmî oran ve tutarlar değiştiğinde yalnızca bu dosyayı (ve gerekirse cezalar.json, beyan_vergi.json, sgk_formlar.json, yazilar.json) güncelleyin; site yeni değerleri otomatik kullanır.",
  "kidemTavan": [
   {
@@ -57,6 +57,23 @@
   {
    "bas": "2026-11-27",
    "oran": 3.2
+  }
+ ],
+ "avans": [
+  {
+   "bas": "2025-09-17",
+   "reeskont": 41.25,
+   "avans": 42.25
+  },
+  {
+   "bas": "2025-12-20",
+   "reeskont": 38.75,
+   "avans": 39.75
+  },
+  {
+   "bas": "2026-12-17",
+   "reeskont": 36.75,
+   "avans": 37.75
   }
  ],
  "kira": [
@@ -163,7 +180,8 @@
   "kidemTavan": "kıdem tazminatı tavanı dönemleri",
   "gz": "6183 gecikme zammı (aylık %) yürürlük tarihleriyle",
   "kira": "kira artış oranı (12 aylık TÜFE ortalaması), ay = kira döneminin başladığı ay",
-  "pratik": "Pratik bilgiler kartlarını anahtarına göre günceller: {anahtar:{t,rows:[[etiket,değer]],note}}; null verilirse kart kaldırılır; yeni anahtar eklenirse kart eklenir"
+  "pratik": "Pratik bilgiler kartlarını anahtarına göre günceller: {anahtar:{t,rows:[[etiket,değer]],note}}; null verilirse kart kaldırılır; yeni anahtar eklenirse kart eklenir",
+  "avans": "TCMB reeskont ve avans faiz oranları (yıllık %), yürürlük tarihleriyle; #h-reeskont sihirbazı avans oranını kullanır"
  },
  "P26": {
   "asg": 33030,
@@ -314,9 +332,21 @@
     [
      "13.11.2025–26.11.2026 arası",
      "Aylık %3,7 · tecil yıllık %39"
+    ],
+    [
+     "TCMB avans faizi (17.12.2026’dan)",
+     "Yıllık %37,75 · önceki %39,75"
+    ],
+    [
+     "TCMB reeskont oranı (17.12.2026’dan)",
+     "Yıllık %36,75 · önceki %38,75"
+    ],
+    [
+     "Kanuni faiz (31.07.2026’dan)",
+     "Yıllık %31"
     ]
    ],
-   "note": "CBK 12028 (RG 27.11.2026/33443) ve Tahsilat Genel Tebliği Seri: C Sıra No: 10. 27.11.2026’dan önceki süreler eski oranla, sonrası yeni oranla hesaplanır. Tahsilat Genel Tebliği Seri: B Sıra No: 21 (RG 03.12.2026/33449): vergi dairesine olan ve vadesi 30.11.2026’ya kadar gelmiş borçlar 05.02.2027’ye kadar başvuruyla yıllık %18 faizle 36/48/60/72 taksite bölünebilir (ÖTV, BSMV ve 2026 geçici vergileri hariç); devam eden teciller kalan taksitlerde 03.12.2026’dan itibaren başvurusuz %18 faize tabi."
+   "note": "CBK 12028 (RG 27.11.2026/33443) ve Tahsilat Genel Tebliği Seri: C Sıra No: 10. 27.11.2026’dan önceki süreler eski oranla, sonrası yeni oranla hesaplanır. Tahsilat Genel Tebliği Seri: B Sıra No: 21 (RG 03.12.2026/33449): vergi dairesine olan ve vadesi 30.11.2026’ya kadar gelmiş borçlar 05.02.2027’ye kadar başvuruyla yıllık %18 faizle 36/48/60/72 taksite bölünebilir (ÖTV, BSMV ve 2026 geçici vergileri hariç); devam eden teciller kalan taksitlerde 03.12.2026’dan itibaren başvurusuz %18 faize tabi. TCMB reeskont ve avans oranları: RG 17.12.2026/33463; yıl sonu senet ve çek reeskontunda avans faizi kullanılır. Kanuni faiz, önceki yılın 31 Aralık günündeki reeskont oranının %80’idir (3095 s. Kanun md. 1); reeskont oranı yıl sonuna kadar değişmezse 01.01.2027’den itibaren %29,40 olur."
   },
   "kira": {
    "t": "Kira artış oranı (yasal üst sınır)",
