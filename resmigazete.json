@@ -1,7 +1,41 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-16",
+  "guncelleme": "2026-12-17",
   "gunler": [
+    {
+      "tarih": "2026-12-17",
+      "sayi": "33463",
+      "url": "https://www.resmigazete.gov.tr/17.12.2026",
+      "ozet": "Merkez Bankası reeskont ve avans faiz oranlarını düşürdü; Anayasa Mahkemesi'nin karşı vekâlet ücretinde KDV tevkifatı ve kripto varlık düzenlemeleriyle ilgili kararları da yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "FİNANS",
+          "onemli": true,
+          "baslik": "Reeskont ve avans faiz oranları düştü",
+          "metin": "17 Aralık 2026'dan itibaren reeskont işlemlerinde iskonto oranı yıllık yüzde 36,75, avans işlemlerinde faiz oranı yüzde 37,75 oldu. Avans oranı, senetlerin dönem sonu reeskontunda ve ticari işlerde temerrüt faizinde esas alındığı için yıl sonu işlemlerinde yeni oranın dikkate alınması gerekiyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf"
+        },
+        {
+          "etiket": "VERGİ",
+          "baslik": "Karşı vekâlet ücretinde KDV tevkifatı: Anayasa Mahkemesi ihlal görmedi",
+          "metin": "Bir avukat, sigorta şirketinin ödediği karşı vekâlet ücretinden KDV tevkifatı yapılmasının mülkiyet hakkını ihlal ettiğini ileri sürmüştü. Mahkeme, kesintinin KDV Kanunu'nda açık dayanağı bulunduğunu belirterek ihlal olmadığına karar verdi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-10.pdf"
+        },
+        {
+          "etiket": "FİNANS",
+          "baslik": "Kripto varlık düzenlemelerinde SPK yetkilerine kısmi iptal",
+          "metin": "Anayasa Mahkemesi, SPK'nın kripto varlık hizmet sağlayıcıların kuruluş ve sermaye şartları ile müşteri sözleşmelerini doğrudan belirleme ve internet içeriğine erişimi engelleme yetkilerinin bir bölümünü iptal etti. İptal 17 Eylül 2027'de yürürlüğe girecek; o tarihe kadar mevcut kurallar ve SPK izni zorunluluğu sürüyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-5.pdf"
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "Doğal çiçek soğanlarının 2027 ihracat listesi",
+          "metin": "Doğadan toplanan ve üretilen çiçek soğanlarından hangilerinin 2027'de ihraç edilebileceğini, hangilerinin kotaya ya da yasağa tabi olduğunu gösteren liste yayımlandı. Yalnızca bu ürünleri ihraç eden firmaları ilgilendiriyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-3.htm"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-16",
       "sayi": "33462",
@@ -573,13 +607,6 @@
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261118-6.pdf"
         }
       ]
-    },
-    {
-      "tarih": "2026-11-17",
-      "sayi": "33433",
-      "url": "https://www.resmigazete.gov.tr/17.11.2026",
-      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca Adli Tıp Kurumu personeline ilişkin bir yönetmelik değişikliği, bir üniversite merkez yönetmeliğinin kaldırılması ve bir Anayasa Mahkemesi kararı yayımlandı.",
-      "maddeler": []
     }
   ]
 }
