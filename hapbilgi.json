@@ -1,6 +1,39 @@
 {
- "guncelleme": "2026-12-16",
+ "guncelleme": "2026-12-17",
  "hap": [
+  {
+   "id": "tcmb-reeskont-avans-2026-12",
+   "tarih": "2026-12-17",
+   "etiket": "VERGİ",
+   "baslik": "Avans faizi %37,75’e, reeskont oranı %36,75’e indi",
+   "metin": "Merkez Bankası, 17 Aralık 2026’dan itibaren avans faizini %39,75’ten %37,75’e, reeskont oranını %38,75’ten %36,75’e indirdi. Yıl sonuna kadar yeni bir değişiklik olmazsa, üzerinde faiz oranı yazmayan TL senet ve vadeli çeklerin 31.12.2026 reeskontunda %37,75 kullanılacak. Aynı varsayımla 2027’de kanuni faiz %31’den %29,40’a iner.",
+   "kaynak": {
+    "ad": "TCMB Tebliği · RG 17.12.2026 (Sayı 33463)",
+    "url": "https://www.alomaliye.com/2026/12/17/reeskont-ve-avans-islemlerinde-uygulanacak-faiz-oranlari-17-12-2026/"
+   }
+  },
+  {
+   "id": "aym-karsi-vekalet-kdv-tevkifati",
+   "tarih": "2026-12-17",
+   "etiket": "VERGİ",
+   "baslik": "AYM: karşı vekâlet ücretinde KDV tevkifatı hak ihlali değil",
+   "metin": "Bir avukat, sigorta şirketinin ödediği karşı vekâlet ücretinden KDV kesmesinin mülkiyet hakkını ihlal ettiğini öne sürmüştü. Anayasa Mahkemesi, kesintinin KDV Kanunu’nda öngörülebilir bir dayanağı bulunduğunu belirterek ihlal görmedi. Karar yeni bir yükümlülük getirmiyor; mevcut uygulama sürüyor.",
+   "kaynak": {
+    "ad": "AYM kararı, Başvuru No: 2024/59944 · RG 17.12.2026 (Sayı 33463)",
+    "url": "https://ozbekcpa.com/tr/karsi-vekalet-ucretlerinin-kdv-ye-tabi-tutulmasi-mulkiyet-hakki-ihlali-sayilmadi/"
+   }
+  },
+  {
+   "id": "vergi-borclulari-listesi-gib-2026",
+   "tarih": "2026-12-16",
+   "etiket": "VERGİ",
+   "baslik": "5 milyon TL üzeri vergi borçluları listesi GİB sitesinde",
+   "metin": "GİB, vadesi geçmiş borcu 5 milyon TL’yi aşan mükelleflerin ve bu tutarı aşan kesinleşmiş tarhiyatların listesini yayımladı. Listede 17.870 gerçek ve 61.341 tüzel kişi olmak üzere 79.211 borçlu var; toplam borç yaklaşık 2 trilyon 275 milyar TL. Listeler 30 Aralık 2026’ya kadar GİB’in internet sitesinde ilanda kalacak.",
+   "kaynak": {
+    "ad": "GİB duyurusu 16.12.2026 · VUK Genel Tebliği Sıra No: 597 · Yeni Şafak",
+    "url": "https://www.yenisafak.com/galeri/ekonomi/gib-vergi-yuzsuzleri-listesini-acikladi-sirketler-ve-isimler-belli-oldu-4883480"
+   }
+  },
   {
    "id": "vuk-600-ynokc-kagit-cikti",
    "tarih": "2026-12-16",
@@ -247,41 +280,6 @@
    "kaynak": {
     "ad": "SGK Genelgesi 2026/23 (MuhasebeTR)",
     "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7261"
-   }
-  },
-  {
-   "id": "kdv1-511-kumulatif-2026-ekim",
-   "tarih": "2026-11-12",
-   "etiket": "VERGİ",
-   "baslik": "KDV beyannamesine 511 satırı eklendi, kümülatif bedel alanı kalktı",
-   "metin": "Ekim 2026 döneminden itibaren KDV beyannamesinin ‘Diğer İşlemler’ tablosunda 511 kodlu ‘Vergiye Tabi Olmayan İşlemler’ satırı yer alıyor; bu satırın matrahı toplam matraha katılmıyor, vergisi ise hesaplanan KDV’ye ekleniyor. ‘Sonuç Hesapları’ndaki kümülatif teslim ve hizmet bedeli alanı beyannameden ve PDF çıktısından çıkarıldı. Değişiklik Defter-Beyan Sistemi’ndeki KDV beyannamesine de yansıtıldı.",
-   "kaynak": {
-    "ad": "GİB Dijital Vergi Dairesi duyurusu",
-    "url": "https://dijital.gib.gov.tr/duyurular"
-   }
-  },
-  {
-   "id": "vuk-597-borclu-listesi-2026",
-   "tarih": "2026-11-10",
-   "etiket": "VERGİ",
-   "onemli": true,
-   "baslik": "5 milyon TL üzeri vergi borçluları Aralık’ta ilan edilecek",
-   "metin": "10 Kasım 2026 tarihli Resmî Gazete’de yayımlanan VUK Genel Tebliği (Sıra No: 597) ile vergi dairesi bazında 5 milyon TL ve üzeri borcu olanların listesi açıklanacak. 31.12.2025’e kadar vadesi geçip 20 Kasım 2026 itibarıyla ödenmemiş vergi ve cezalar kapsamda. Listeler 1–15 Aralık’ta vergi dairelerinde, 16–30 Aralık’ta GİB internet sitesinde yayımlanacak. 1.6.2025–31.5.2026 arasında kesinleşen tarhiyatlar da ayrıca ilan edilecek.",
-   "kaynak": {
-    "ad": "VUK Genel Tebliği (Sıra No: 597) – NTV Para",
-    "url": "https://www.ntv.com.tr/ntvpara/galeri-vergi-yuzsuzleri-aciklanacak-iste-tarihler-1750199"
-   }
-  },
-  {
-   "id": "muhtasar-phb-2026-ekim",
-   "tarih": "2026-11-02",
-   "etiket": "Vergi · SGK",
-   "onemli": true,
-   "baslik": "Muhtasar ve prim hizmet beyannamesinde değişiklik",
-   "metin": "2026/Ekim vergilendirme döneminden itibaren (1 Kasım 2026’dan sonra verilecek beyannameler) muhtasar ve prim hizmet beyannamesinde değişiklik yapıldı. Beyannameyi e-Beyanname sisteminden verenlerin Dijital Vergi Dairesi’nde “Gerekli Programlar” menüsündeki Beyanname Düzenleme Programı’nı (BDP) güncellemesi gerekiyor.",
-   "kaynak": {
-    "ad": "GİB Gerekli Programlar",
-    "url": "https://dijital.gib.gov.tr/gerekliProgramlar"
    }
   }
  ]
