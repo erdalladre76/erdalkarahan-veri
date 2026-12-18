@@ -1,6 +1,29 @@
 {
- "guncelleme": "2026-12-17",
+ "guncelleme": "2026-12-18",
  "hap": [
+  {
+   "id": "gvk-336-taksi-hasilat-esasli",
+   "tarih": "2026-12-18",
+   "etiket": "VERGİ",
+   "onemli": true,
+   "baslik": "Taksicilere hasılatın %10’u üzerinden kazanç tespiti imkânı",
+   "metin": "Hasılatının tamamını taksi mali cihazıyla belgeleyen taksiciler, yazılı talepte bulunursa kazançlarını gider düşmeden gayrisafi hasılatın %10’u olarak belirleyebilecek. Usul talebi izleyen yılın başından başlar, en çok 3 yıl sürer ve 2 yıl dolmadan çıkılamaz. 2027’de yararlanmak için talebin 2026 içinde vergi dairesine verilmesi gerekiyor.",
+   "kaynak": {
+    "ad": "Gelir Vergisi Genel Tebliği Seri No: 336 (RG 18.12.2026)",
+    "url": "https://www.alomaliye.com/2026/12/18/gelir-vergisi-genel-tebligi-seri-no-336/"
+   }
+  },
+  {
+   "id": "gekap-2027-1",
+   "tarih": "2026-12-18",
+   "etiket": "VERGİ",
+   "baslik": "Geri kazanım katılım payları 2027 için %27,83 artırıldı",
+   "metin": "Poşet, lastik, akü, madeni yağ, elektronik eşya ve ilaç gibi ürünlerde ödenen geri kazanım katılım payı tutarları 2026 yeniden değerleme oranı esas alınarak güncellendi. Yeni tutarlar 1 Ocak 2027’den itibaren uygulanacak; bu ürünleri piyasaya süren ve ithal eden işletmeler beyanlarında yeni tutarları kullanmalı.",
+   "kaynak": {
+    "ad": "Geri Kazanım Katılım Payı Tutarları Tebliği 2027/1 (RG 18.12.2026)",
+    "url": "https://www.alomaliye.com/2026/12/18/geri-kazanim-katilim-payi-tutarlari-tebligi-2027-1/"
+   }
+  },
   {
    "id": "tcmb-reeskont-avans-2026-12",
    "tarih": "2026-12-17",
@@ -249,17 +272,6 @@
    }
   },
   {
-   "id": "vuk-598-bilgi-fisi-e-arsiv",
-   "tarih": "2026-11-24",
-   "etiket": "E-BELGE",
-   "baslik": "Bilgi fişi kalkıyor: yeni nesil ÖKC’den e-Arşiv fatura dönemi",
-   "metin": "598 Sıra No.lu VUK Genel Tebliği ile 509 sayılı tebliğdeki bilgi fişi tanımı ve ÖKC’den alınan fatura/e-Bilet bilgi fişi ibareleri kaldırıldı. e-Arşiv’e dahil olmayan mükellefler de faturalarını izinli yeni nesil ÖKC, taksi mali cihazı ya da güvenli mobil ödeme sistemi üzerinden e-Arşiv fatura olarak düzenleyebilecek. e-SMM düzenleyen yeni nesil ÖKC kullanan hekim, diş hekimi ve veteriner hekimlerin ayrıca POS bulundurma zorunluluğu kalkıyor. Değişiklikler 1 Ocak 2027’de yürürlüğe giriyor.",
-   "kaynak": {
-    "ad": "VUK Genel Tebliği Sıra No: 598 (RG 24.11.2026, 33440)",
-    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7264"
-   }
-  },
-  {
    "id": "taksi-mali-cihaz-25-aralik",
    "tarih": "2026-11-13",
    "etiket": "VERGİ",
@@ -269,17 +281,6 @@
    "kaynak": {
     "ad": "GİB · 591 Sıra No.lu VUK Genel Tebliğine İlişkin Süre Uzatım Duyurusu",
     "url": "https://dijital.gib.gov.tr/duyurular"
-   }
-  },
-  {
-   "id": "sgk-2026-23-ihale",
-   "tarih": "2026-11-13",
-   "etiket": "SGK",
-   "baslik": "İhalelerde SGK prim borcu sınırı 50.000 TL oldu",
-   "metin": "SGK 2026/23 Genelgesi ile kamu ihalelerinde dikkate alınan kesinleşmiş prim borcu sınırı 5.000 TL’den 50.000 TL’ye çıkarıldı. 15.11.2026 ve sonrasında ilan edilen ihalelerde yeni sınır uygulanıyor. Taksitleri düzenli ödenen yapılandırılmış borçlar sınır hesabına katılmıyor.",
-   "kaynak": {
-    "ad": "SGK Genelgesi 2026/23 (MuhasebeTR)",
-    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7261"
    }
   }
  ]
