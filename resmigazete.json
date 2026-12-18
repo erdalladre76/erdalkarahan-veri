@@ -6,14 +6,13 @@
       "tarih": "2026-12-18",
       "sayi": "33464",
       "url": "https://www.resmigazete.gov.tr/18.12.2026",
-      "ozet": "Taksicilere hasılat esaslı kazanç tespiti imkânı getirildi, kredi kartı faizinde dönem borcu kademe sınırları 2027 için yükseltildi ve geri kazanım katılım payı tutarları yeniden değerlendi. (Resmî metinden henüz doğrulanmadı.)",
-      "dogrulanmadi": true,
+      "ozet": "Taksicilere hasılat esaslı kazanç tespiti imkânı getirildi, kredi kartı faizinde dönem borcu kademe sınırları 2027 için yükseltildi ve geri kazanım katılım payı tutarları yeniden değerlendi.",
       "maddeler": [
         {
           "etiket": "VERGİ",
           "onemli": true,
           "baslik": "Taksicilere hasılat esaslı kazanç tespiti",
-          "metin": "Tüm hasılatını taksi mali cihazıyla kayda alan taksiciler, kazançlarını gayrisafi hasılatın yüzde 10'u olarak, gider düşmeden belirleyebilecek. Bu usulden en fazla üç yıl yararlanılabiliyor ve seçenler iki yıl dolmadan çıkamıyor.",
+          "metin": "Tüm hasılatını taksi mali cihazıyla kayda alan taksiciler, talep etmeleri hâlinde kazançlarını gayrisafi hasılatın %10'u olarak, gider düşmeden belirleyebilecek. Bu usulden en fazla üç yıl yararlanılabiliyor; seçenler iki yıl geçmeden çıkamıyor.",
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm"
         },
         {
@@ -27,13 +26,13 @@
           "etiket": "ÇEVRE",
           "onemli": true,
           "baslik": "Geri kazanım katılım payı tutarları 2027 için güncellendi",
-          "metin": "Poşet, lastik, akü, madeni yağ, elektronik eşya ve ilaç gibi ürünlerde ödenen geri kazanım katılım payları, 2026 yeniden değerleme oranı olan yüzde 27,83 esas alınarak artırıldı. Yeni tutarlar 1 Ocak 2027'den itibaren uygulanacak; bu ürünleri piyasaya süren ve ithal eden işletmelerin beyanlarında dikkate alınmalı.",
+          "metin": "Poşet, lastik, akü, madeni yağ, elektronik eşya ve ilaç gibi ürünlerde ödenen geri kazanım katılım payları, 2026 yeniden değerleme oranı olan %27,83 esas alınarak yeniden belirlendi. Yeni tutarlar 1 Ocak 2027'den itibaren uygulanacak; bu ürünleri piyasaya süren ve ithal eden işletmelerin beyanlarında dikkate alınmalı.",
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-6.htm"
         },
         {
           "etiket": "FİNANS",
           "baslik": "Banka ücretlerinin sınırları her yıl aralıkta belirlenecek",
-          "metin": "Bankaların hem bireysel hem ticari müşterilerden alabileceği ücretlerin parasal sınırları ve azami tutarları her yıl aralık ayında, Merkez Bankası'nın enflasyon hedefleri gözetilerek belirlenecek ve izleyen yılın başından itibaren uygulanacak.",
+          "metin": "Bankaların bireysel ve ticari müşterilerden alabileceği ücretlerin parasal sınırları her yıl Merkez Bankasınca belirlenecek ve izleyen yılın ilk gününden geçerli olmak üzere internet sitesinde ilan edilecek.",
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-10.htm"
         }
       ]
@@ -42,26 +41,25 @@
       "tarih": "2026-12-17",
       "sayi": "33463",
       "url": "https://www.resmigazete.gov.tr/17.12.2026",
-      "ozet": "Merkez Bankası reeskont ve avans faiz oranlarını düşürdü; Anayasa Mahkemesi'nin karşı vekâlet ücretinde KDV tevkifatı ve kripto varlık düzenlemeleriyle ilgili kararları da yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
-      "dogrulanmadi": true,
+      "ozet": "Merkez Bankası reeskont ve avans faiz oranlarını düşürdü; Anayasa Mahkemesi'nin karşı vekâlet ücretinde KDV tevkifatı ve kripto varlık düzenlemeleriyle ilgili kararları da yayımlandı.",
       "maddeler": [
         {
           "etiket": "FİNANS",
           "onemli": true,
           "baslik": "Reeskont ve avans faiz oranları düştü",
-          "metin": "17 Aralık 2026'dan itibaren reeskont işlemlerinde iskonto oranı yıllık yüzde 36,75, avans işlemlerinde faiz oranı yüzde 37,75 oldu. Avans oranı, senetlerin dönem sonu reeskontunda ve ticari işlerde temerrüt faizinde esas alındığı için yıl sonu işlemlerinde yeni oranın dikkate alınması gerekiyor.",
+          "metin": "17 Aralık 2026'dan itibaren vadesine en çok 3 ay kalan senetlerin reeskont işlemlerinde iskonto oranı yıllık %36,75, avans işlemlerinde faiz oranı yıllık %37,75 oldu. Avans oranı, senetlerin dönem sonu reeskontunda ve ticari işlerde temerrüt faizinde esas alındığı için yıl sonu işlemlerinde yeni oranın dikkate alınması gerekiyor.",
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-4.pdf"
         },
         {
           "etiket": "VERGİ",
           "baslik": "Karşı vekâlet ücretinde KDV tevkifatı: Anayasa Mahkemesi ihlal görmedi",
-          "metin": "Bir avukat, sigorta şirketinin ödediği karşı vekâlet ücretinden KDV tevkifatı yapılmasının mülkiyet hakkını ihlal ettiğini ileri sürmüştü. Mahkeme, kesintinin KDV Kanunu'nda açık dayanağı bulunduğunu belirterek ihlal olmadığına karar verdi.",
+          "metin": "Bir avukat, aldığı karşı vekâlet ücretinden KDV tevkifatı yapılmasının mülkiyet hakkını ihlal ettiğini ileri sürmüştü. Anayasa Mahkemesi, Danıştay içtihadının bu ücretleri KDV'ye tabi saydığını ve kesintinin orantısız bir külfet oluşturmadığını belirterek oybirliğiyle ihlal olmadığına karar verdi.",
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-10.pdf"
         },
         {
           "etiket": "FİNANS",
           "baslik": "Kripto varlık düzenlemelerinde SPK yetkilerine kısmi iptal",
-          "metin": "Anayasa Mahkemesi, SPK'nın kripto varlık hizmet sağlayıcıların kuruluş ve sermaye şartları ile müşteri sözleşmelerini doğrudan belirleme ve internet içeriğine erişimi engelleme yetkilerinin bir bölümünü iptal etti. İptal 17 Eylül 2027'de yürürlüğe girecek; o tarihe kadar mevcut kurallar ve SPK izni zorunluluğu sürüyor.",
+          "metin": "Anayasa Mahkemesi, SPK'nın kripto varlık hizmet sağlayıcılarıyla ilgili bazı düzenleme yetkilerini öngören hükümleri inceledi ve bir kısmını iptal etti. İptal edilen hükümlerin hangi tarihte yürürlükten kalkacağı kararda belirtiliyor; bu alanda faaliyet gösterenlerin kararın tam metnine bakması gerekir.",
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261217-5.pdf"
         },
         {
@@ -76,47 +74,46 @@
       "tarih": "2026-12-16",
       "sayi": "33462",
       "url": "https://www.resmigazete.gov.tr/16.12.2026",
-      "ozet": "Yeni nesil yazarkasadan düzenlenen e-Belgelerde kâğıt çıktı zorunluluğu geldi, akaryakıtta ÖTV tutarları yeniden belirlendi, perakende ve e-ticaret cezalarının 2027 tutarları açıklandı; yazarkasa, zorunlu karşılık ve sigorta muhasebesiyle ilgili değişiklikler de yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
-      "dogrulanmadi": true,
+      "ozet": "Yeni nesil yazarkasadan düzenlenen e-Belgelerde kâğıt çıktı zorunluluğu geldi, akaryakıtta ÖTV tutarları yeniden belirlendi, perakende ve e-ticaret cezalarının 2027 tutarları açıklandı; yazarkasa, zorunlu karşılık ve sigorta muhasebesiyle ilgili değişiklikler de yayımlandı.",
       "maddeler": [
         {
           "etiket": "VERGİ",
           "onemli": true,
           "baslik": "Yazarkasadan düzenlenen e-Belgede kâğıt çıktı zorunluluğu (VUK Tebliği 600)",
           "metin": "Ödeme, e-Belge düzenleyebilen yeni nesil ödeme kaydedici cihazdan alındığında, ödeme türü ne olursa olsun e-Belgenin kâğıt çıktısının cihazdan alınıp alıcıya verilmesi gerekecek. 435 sıra no.lu tebliğde yapılan değişiklik 1 Ocak 2027'de yürürlüğe giriyor.",
-          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm"
         },
         {
           "etiket": "VERGİ",
           "onemli": true,
           "baslik": "Benzin ve motorinde ÖTV tutarları yeniden belirlendi",
-          "metin": "12131 sayılı Cumhurbaşkanı Kararıyla litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL oldu. Haberlere göre artış, petrol fiyatlarındaki düşüşle dengelendiği için pompa fiyatına zam olarak yansımayacak.",
-          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+          "metin": "12131 sayılı Cumhurbaşkanı Kararıyla litre başına ÖTV motorinde 16,0166 TL, 95 oktan benzinde 16,2777 TL, 98 oktan benzinde 16,9937 TL olarak belirlendi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf"
         },
         {
           "etiket": "TİCARET",
           "onemli": true,
           "baslik": "Perakende ve e-ticarette 2027 idari para cezaları",
-          "metin": "6585 ve 6563 sayılı kanunlardaki idari para cezaları yüzde 27,83 artırıldı; yeni tutarlar 1 Ocak - 31 Aralık 2027 arasında uygulanacak. Perakendede fahiş fiyat cezasının üst sınırı 2.308.836 TL, stokçuluk cezasının üst sınırı 27.706.040 TL oldu.",
-          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+          "metin": "6585 sayılı Perakende Ticaret ve 6563 sayılı Elektronik Ticaret kanunlarındaki idari para cezalarının 1 Ocak – 31 Aralık 2027 arasında uygulanacak yeni tutarları ayrı tebliğlerle belirlendi. Tutarlar tebliğlerin ekindeki tablolarda yer alıyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-8.htm"
         },
         {
           "etiket": "VERGİ",
           "baslik": "Yeni nesil yazarkasa bildirim ve servis kuralları (VUK Tebliği 601)",
-          "metin": "Cihaz kayıt listelerinin Gelir İdaresi'ne elektronik gönderilmesi ve servis işlemleriyle ilgili 465 sıra no.lu tebliğ güncellendi; yayımı tarihinde yürürlüğe girdi. Yerel serviste onarılamayan cihazlar için üretici ya da ithalatçı firmaya en fazla 10 günlük onarım süresi tanındı.",
-          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+          "metin": "Cihaz kayıt bilgilerinin Gelir İdaresine elektronik gönderilmesi ve servis işlemleriyle ilgili 465 sıra no.lu tebliğ güncellendi; yayımı tarihinde yürürlüğe girdi. Yetkili serviste onarılamayan cihazlarda cihaz firmasının onarım süresi en fazla 10 gün olarak belirlendi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm"
         },
         {
           "etiket": "FİNANS",
           "baslik": "Kredi büyümesine bağlı zorunlu karşılık uygulaması uzatıldı",
           "metin": "Merkez Bankası, kredi büyümesine bağlı zorunlu karşılık uygulamasının 31 Aralık 2026'da dolacak süresini 28 Ocak 2028'e uzattı. Düzenleme doğrudan bankaları ve finansman kuruluşlarını ilgilendiriyor; işletmelerin kredi koşullarına dolaylı etkisi olabilir.",
-          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-13.htm"
         },
         {
           "etiket": "SİGORTA",
           "baslik": "Sigorta şirketlerinde yeni finansal raporlama düzeni ertelendi",
           "metin": "Sigorta, reasürans ve emeklilik şirketlerinin yeni finansal raporlama kuralları ile hesap planına geçişi bir yıl ertelenerek 1 Ocak 2028'e bırakıldı.",
-          "url": "https://www.resmigazete.gov.tr/16.12.2026"
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-3.htm"
         }
       ]
     },
@@ -124,15 +121,14 @@
       "tarih": "2026-12-15",
       "sayi": "33461",
       "url": "https://www.resmigazete.gov.tr/15.12.2026",
-      "ozet": "Zorunlu trafik sigortasında teminatlar ve indirimler 2027 için yenilendi, hal hakem heyetlerine başvuru sınırı yükseltildi; sigorta şirketleri, Hazine taşınmazları ve gümrük müdürlükleriyle ilgili değişiklikler de yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
-      "dogrulanmadi": true,
+      "ozet": "Zorunlu trafik sigortası tarife kurallarında 2027 için değişiklik yapıldı, hal hakem heyetlerine başvuru sınırı yükseltildi; sigorta şirketleri, Hazine taşınmazları ve gümrük işlemleriyle ilgili değişiklikler de yayımlandı.",
       "maddeler": [
         {
           "etiket": "SİGORTA",
           "onemli": true,
-          "baslik": "Zorunlu trafik sigortasında yeni teminatlar ve indirimler",
-          "metin": "1 Ocak 2027'den itibaren maddi hasar teminatı araç başına 550 bin TL, kaza başına 1 milyon 100 bin TL; sağlık gideri ile sakatlanma ve ölüm teminatları kişi başına ayrı ayrı 5 milyon TL olacak. Tamamen elektrikli araçlara yüzde 10, elektrikli motorlu bisikletlere yüzde 20 indirim geliyor; aracı olan işletmelerin yenileme poliçelerinde dikkate alması yararlı olur.",
-          "url": "https://www.resmigazete.gov.tr/15.12.2026"
+          "baslik": "Zorunlu trafik sigortası tarife kurallarında değişiklik",
+          "metin": "Sürücü takip ve analiz sistemi bulunan araçlara %20'ye kadar ek indirim getirilebilecek; motorlu bisikletlere motosiklet azami priminin %40 indirimlisi uygulanacak. En az üç dönem 8. basamakta kalanlarda ilk hasar sonrası prim artırımı yapılmayacak; bu hükümler ile genel şartlardaki değişiklik 1 Ocak 2027'de yürürlüğe giriyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-2.htm"
         },
         {
           "etiket": "TİCARET",
@@ -144,8 +140,8 @@
         {
           "etiket": "FİNANS",
           "baslik": "Sigorta ve emeklilik şirketlerinin mali kuralları değişti",
-          "metin": "Sigorta, reasürans ve emeklilik şirketlerinin mali bünye, sermaye yeterliliği ve teknik karşılık yönetmeliklerinde değişiklik yapıldı. Teknik karşılıkların yatırım fonlarında tutulabilecek kısmına fon türüne göre sınırlar getirildi; doğrudan bu şirketleri ilgilendiriyor.",
-          "url": "https://www.resmigazete.gov.tr/15.12.2026"
+          "metin": "Sigorta, reasürans ve emeklilik şirketlerinin mali bünye, sermaye yeterliliği ve teknik karşılık yönetmeliklerinde değişiklik yapıldı. Teknik karşılıkları karşılayan varlıklar arasında sayılan yatırım fonlarına yeni sınırlamalar getirildi; doğrudan bu şirketleri ilgilendiriyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-5.htm"
         },
         {
           "etiket": "TEŞVİK",
@@ -156,7 +152,7 @@
         {
           "etiket": "GÜMRÜK",
           "baslik": "Gümrük Genel Tebliğinde değişiklik (Seri No: 220)",
-          "metin": "Gümrük İşlemleri Tebliğinde (Seri No: 102) değişiklik yapıldı. Haberlere göre tebliğdeki gümrük müdürlükleri listesine Tekirdağ ve Marmaraereğlisi gümrük müdürlükleri eklendi.",
+          "metin": "Gümrük İşlemleri Tebliğinin (Seri No: 102) 3. maddesindeki tabloya yeni satırlar eklendi; tebliğ yayımı tarihinde yürürlüğe girdi.",
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261215-8.htm"
         }
       ]
@@ -165,20 +161,19 @@
       "tarih": "2026-12-14",
       "sayi": "33460",
       "url": "https://www.resmigazete.gov.tr/14.12.2026",
-      "ozet": "Kasım 2026 dönemine ait dahilde ve hariçte işleme izin belgeleri ile yurt içi satış ve teslim belgelerinin listeleri yayımlandı; bunun dışında vergi ve muhasebe açısından önemli bir düzenleme yok. (Resmî metinden henüz doğrulanmadı.)",
-      "dogrulanmadi": true,
+      "ozet": "Kasım 2026 dönemine ait dahilde ve hariçte işleme izin belgeleri ile yurt içi satış ve teslim belgelerinin listeleri yayımlandı; bunun dışında vergi ve muhasebe açısından önemli bir düzenleme yok.",
       "maddeler": [
         {
           "etiket": "GÜMRÜK",
           "baslik": "Dahilde ve hariçte işleme izin belgesi listeleri (Kasım 2026)",
           "metin": "Kasım ayında düzenlenen dahilde işleme (D1), yurt içi satış ve teslim (D3) ve hariçte işleme (H1) belgelerinin listeleri tebliğlerle duyuruldu. İhracat amaçlı ithalat ve işleme rejiminden yararlanan firmalar kendi belgelerini listeden kontrol edebilir.",
-          "url": "https://www.resmigazete.gov.tr/14.12.2026"
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-4.pdf"
         },
         {
           "etiket": "GÜMRÜK",
           "baslik": "İptal edilen dahilde işleme izin belgeleri",
           "metin": "Firma talebiyle ve resen iptal edilen dahilde işleme izin belgelerinin listeleri ayrı tebliğlerle yayımlandı. Belgesi iptal edilen firmaların taahhüt ve teminat durumlarını gözden geçirmesi gerekebilir.",
-          "url": "https://www.resmigazete.gov.tr/14.12.2026"
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261214-7.pdf"
         }
       ]
     },
@@ -186,27 +181,26 @@
       "tarih": "2026-12-13",
       "sayi": "33459",
       "url": "https://www.resmigazete.gov.tr/13.12.2026",
-      "ozet": "Bazı mallarda uygulanan asgari maktu ÖTV tutarları Cumhurbaşkanı Kararıyla yeniden belirlendi; ayrıca malvarlığı dondurma listesinde ve ulusal meslek standartlarında değişiklik yapıldı. (Resmî metinden henüz doğrulanmadı.)",
-      "dogrulanmadi": true,
+      "ozet": "Bazı mallarda uygulanan asgari maktu ÖTV tutarları Cumhurbaşkanı Kararıyla yeniden belirlendi; ayrıca malvarlığı dondurma listesinde ve ulusal meslek standartlarında değişiklik yapıldı.",
       "maddeler": [
         {
           "etiket": "VERGİ",
           "onemli": true,
           "baslik": "Asgari maktu ÖTV tutarları yeniden belirlendi",
           "metin": "ÖTV Kanunu'na ekli (III) sayılı listenin (A) cetvelindeki bazı mallar için uygulanacak asgari maktu vergi tutarları Cumhurbaşkanı Kararıyla değiştirildi. Yeni tutarlar ve kapsamdaki ürünler kararın ekinde yer alıyor; bu listedeki malları üreten, ithal eden ve satan işletmelerin fiyat ve beyan hesaplarını gözden geçirmesi gerekiyor.",
-          "url": "https://www.resmigazete.gov.tr/13.12.2026"
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf"
         },
         {
           "etiket": "FİNANS",
           "baslik": "Malvarlığı dondurulacaklar listesinde değişiklik",
           "metin": "BM Güvenlik Konseyi kararları kapsamında malvarlığı dondurulan kişi ve kuruluşları gösteren listede değişiklik yapıldı. Bankalar, finans kuruluşları ve MASAK yükümlüleri müşteri kontrollerinde güncel listeyi esas almalı.",
-          "url": "https://www.resmigazete.gov.tr/13.12.2026"
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-1.pdf"
         },
         {
           "etiket": "ÇALIŞMA",
           "baslik": "Ulusal Meslek Standartları Tebliğinde değişiklik",
           "metin": "Ulusal Meslek Standartlarına Dair Tebliğde (No: 2026/14) değişiklik yapıldı. Mesleki yeterlilik belgesi gerektiren işlerde çalışan ya da personel istihdam eden işletmeleri ilgilendirebilir.",
-          "url": "https://www.resmigazete.gov.tr/13.12.2026"
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-5.htm"
         }
       ]
     },
@@ -214,8 +208,7 @@
       "tarih": "2026-12-12",
       "sayi": "33458",
       "url": "https://www.resmigazete.gov.tr/12.12.2026",
-      "ozet": "SGK Sağlık Uygulama Tebliğinde değişiklik yapıldı; bunun dışında vergi ve muhasebe açısından doğrudan önemli bir düzenleme yok. (Resmî metinden henüz doğrulanmadı.)",
-      "dogrulanmadi": true,
+      "ozet": "SGK Sağlık Uygulama Tebliğinde değişiklik yapıldı; bunun dışında vergi ve muhasebe açısından doğrudan önemli bir düzenleme yok.",
       "maddeler": [
         {
           "etiket": "SGK",
