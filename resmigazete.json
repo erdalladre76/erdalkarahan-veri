@@ -1,7 +1,40 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-18",
+  "guncelleme": "2026-12-19",
   "gunler": [
+    {
+      "tarih": "2026-12-19",
+      "sayi": "33465",
+      "url": "https://www.resmigazete.gov.tr/19.12.2026",
+      "ozet": "Yapı müteahhitlerinin yetki belgesi ve ekonomik yeterlilik kuralları yenilendi, bazı araçlarda takip sistemi ve kamera zorunluluğunun geçiş takvimi model yılına göre uzatıldı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "İNŞAAT",
+          "baslik": "Müteahhit yetki belgesi kuralları değişti",
+          "metin": "Yapı müteahhitlerinin yetki belgesi başvurusu, ekonomik yeterlilik koşulları ve belge yenileme işlemleri yeniden düzenlendi; sahte belgeyle başlatılan inşaatlar için ağır yaptırımlar getirildi. Değişiklikler 1 Ocak 2027'de yürürlüğe giriyor.",
+          "url": "https://www.resmigazete.gov.tr/19.12.2026"
+        },
+        {
+          "etiket": "ULAŞIM",
+          "baslik": "Araç takip ve kamera zorunluluğuna yeni takvim",
+          "metin": "Kapsamdaki araçlarda takip sistemi, kamera, görüntü kayıt cihazı ve acil durum butonu zorunluluğu model yılına göre 1 Ocak 2028 ile 1 Ocak 2032 arasına yayıldı. Bu donanımlar ilgili tarihten sonraki ilk muayeneye kadar aranmayacak.",
+          "url": "https://www.resmigazete.gov.tr/19.12.2026"
+        },
+        {
+          "etiket": "ENERJİ",
+          "baslik": "Elektrik piyasasında talep tarafı katılımı ödemeleri",
+          "metin": "Elektrik piyasası yan hizmetlerinde toplayıcılara yapılacak kapasite ve aktivasyon ödemelerinin hesaplanması yeniden düzenlendi, bir geçiş süresi de uzatıldı.",
+          "url": "https://www.resmigazete.gov.tr/19.12.2026"
+        },
+        {
+          "etiket": "MEDYA",
+          "baslik": "İnternet haber sitelerinde resmî ilan ölçütleri",
+          "metin": "Resmî ilan alacak internet haber sitelerinin trafik ölçümünde gerçek okuyucu davranışı ve sayfada kalma süresi esas alınacak; otomatik üretilen içerikler özgün sayılmayacak.",
+          "url": "https://www.resmigazete.gov.tr/19.12.2026"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-18",
       "sayi": "33464",
@@ -596,13 +629,6 @@
       "sayi": "33436",
       "url": "https://www.resmigazete.gov.tr/20.11.2026",
       "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca belediye meclislerinin çalışmasına ilişkin bir yönetmelik değişikliği, akaryakıt ve LPG piyasasına dönük iki EPDK kararı ile Nükleer Düzenleme Kurulu kararları yayımlandı.",
-      "maddeler": []
-    },
-    {
-      "tarih": "2026-11-19",
-      "sayi": "33435",
-      "url": "https://www.resmigazete.gov.tr/19.11.2026",
-      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca pilot lisanslarına ilişkin bir yönetmelik değişikliği ile iki üniversite yönetmeliği yayımlandı.",
       "maddeler": []
     }
   ]
