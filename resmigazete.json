@@ -1,7 +1,22 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-19",
+  "guncelleme": "2026-12-20",
   "gunler": [
+    {
+      "tarih": "2026-12-20",
+      "sayi": "33466",
+      "url": "https://www.resmigazete.gov.tr/20.12.2026",
+      "ozet": "Hafif çelik binalara ilişkin tasarım ve yapım yönetmeliğinin yürürlüğü bir yıl ertelendi; vergi ve muhasebe açısından doğrudan bir düzenleme yok. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "İNŞAAT",
+          "baslik": "Hafif çelik bina yönetmeliği ertelendi",
+          "metin": "Hafif çelik binaların tasarım, hesap ve yapım esaslarını belirleyen yönetmeliğin yürürlük tarihi 1 Ocak 2027'den 1 Ocak 2028'e kaydırıldı. İnşaat ve yapı malzemesi firmaları yeni teknik kurallara uyum için bir yıl daha süre kazandı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261220-1.htm"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-19",
       "sayi": "33465",
@@ -622,13 +637,6 @@
       "sayi": "33437",
       "url": "https://www.resmigazete.gov.tr/21.11.2026",
       "ozet": "Bugün vergi ve muhasebe açısından yeni bir mevzuat düzenlemesi yok. Milletlerarası anlaşmalara ilişkin onay kararları (aralarında kırsal kalkınma desteklerine dönük IPARD III anlaşması da var), atama kararları, ilaç tanıtımına ilişkin bir yönetmelik değişikliği ve Danıştay Dördüncü Dairesinin bir kararı yayımlandı.",
-      "maddeler": []
-    },
-    {
-      "tarih": "2026-11-20",
-      "sayi": "33436",
-      "url": "https://www.resmigazete.gov.tr/20.11.2026",
-      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca belediye meclislerinin çalışmasına ilişkin bir yönetmelik değişikliği, akaryakıt ve LPG piyasasına dönük iki EPDK kararı ile Nükleer Düzenleme Kurulu kararları yayımlandı.",
       "maddeler": []
     }
   ]
