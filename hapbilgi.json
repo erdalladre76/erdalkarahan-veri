@@ -1,6 +1,17 @@
 {
- "guncelleme": "2026-12-18",
+ "guncelleme": "2026-12-22",
  "hap": [
+  {
+   "id": "plastik-poset-2027",
+   "tarih": "2026-12-19",
+   "etiket": "ŞİRKETLER",
+   "baslik": "Plastik poşetin satış bedeli 2027’de 1,30 TL oluyor",
+   "metin": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, satış noktalarında müşteriye verilen plastik poşetin 2027 bedelini vergiler dahil adet başına 1,30 TL olarak belirledi; 2026’da bu tutar 1 TL’ydi. Yeni bedel boyut ve içerikten bağımsız olarak 1 Ocak 2027’den itibaren uygulanacak. Market ve perakende işletmelerinin kasa ve etiket ayarlarını yılbaşından önce güncellemesi gerekiyor.",
+   "kaynak": {
+    "ad": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı (DHA haberi)",
+    "url": "https://www.cumhuriyet.com.tr/turkiye/plastik-posete-zam-geldi-1-ocak-2027-den-itibaren-gecerli-olacak-2566272"
+   }
+  },
   {
    "id": "gvk-336-taksi-hasilat-esasli",
    "tarih": "2026-12-18",
@@ -258,17 +269,6 @@
    "kaynak": {
     "ad": "Resmî Gazete 30.11.2026 · AYM E: 2025/149, K: 2026/159",
     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf"
-   }
-  },
-  {
-   "id": "yd-2026-4",
-   "tarih": "2026-11-24",
-   "etiket": "VERGİ",
-   "baslik": "Yeniden değerleme oranı %27,83 resmîleşti; 4. dönemde de geçerli",
-   "metin": "599 Sıra No.lu VUK Genel Tebliği 24 Kasım 2026 Resmî Gazete’de yayımlandı ve 2026 yılı yeniden değerleme oranını %27,83 olarak ilan etti. Aynı oran, 2026’nın son (Ekim–Aralık) geçici vergi döneminde VUK mük. 298/Ç yeniden değerlemesinde de kullanılacak. Maktu vergi, harç ve cezalar ile kanunlardaki had ve tutarlar 2027’de bu oranla güncellenecek.",
-   "kaynak": {
-    "ad": "VUK Genel Tebliği Sıra No: 599 (RG 24.11.2026, 33440)",
-    "url": "https://www.bdturkey.com/vergi-usul-kanunu-genel-tebligi-sira-no-599"
    }
   },
   {
