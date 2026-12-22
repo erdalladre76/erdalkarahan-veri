@@ -1,6 +1,205 @@
 {
  "yazilar": [
   {
+   "slug": "supheli-alacak-karsiligi-vuk-323-yil-sonu-2026-degersiz-alacak-kdv",
+   "baslik": "Tahsil Edilemeyen Alacaklar: 2026 Yıl Sonunda Şüpheli Alacak Karşılığı Nasıl Ayrılır, Değersiz Alacakta KDV Ne Olur?",
+   "ozet": "Vadesi geçmiş ve ödenmeyen ticari alacaklar için Vergi Usul Kanunu’nun 323. maddesine göre karşılık ayrılarak gider yazılabilir; ama bunun için dava ya da icra takibinin değerleme gününe kadar başlamış olması gerekir. Şartları, 31 Aralık’a kadar yapılacakları, örnek muhasebe kayıtlarını ve alacak değersiz hâle gelince KDV’nin nasıl indirileceğini derledik.",
+   "tarih": "2026-12-22",
+   "etiketler": [
+    "Şüpheli alacak",
+    "Değersiz alacak",
+    "Dönem sonu işlemleri",
+    "Vergi Usul Kanunu",
+    "KDV",
+    "Muhasebe kaydı"
+   ],
+   "bolumler": [
+    {
+     "baslik": "ÖNCE KISA CEVAP",
+     "liste": [
+      "Bilanço esasına göre defter tutan işletmeler, dava ya da icra safhasındaki ticari alacakları için karşılık ayırıp bunu gider yazabilir (VUK 323). Karşılık ayırmak isteğe bağlıdır.",
+      "Karşılığın 2026 kazancından düşülebilmesi için dava açılmış ya da icra takibi başlatılmış olması 31.12.2026’ya kadar gerçekleşmelidir. Ocak 2027’de başlatılan takip 2027’ye ait karşılık doğurur.",
+      "İdarenin görüşü, karşılığın alacağın şüpheli hâle geldiği yılda ayrılması yönündedir; sonraki bir yıla bırakılan karşılık incelemede tartışma konusu olabilir.",
+      "Şüpheli alacak aşamasında KDV düzeltilmez. Alacak VUK 322’ye göre değersiz hâle gelip zarar yazıldığında, daha önce beyan edilen KDV o dönemde indirilebilir (KDVK 29/4)."
+     ]
+    },
+    {
+     "baslik": "HANGİ ALACAKLAR İÇİN KARŞILIK AYRILIR?",
+     "paragraflar": [
+      "Vergi Usul Kanunu’nun 323. maddesi, ticari ve zirai kazancın tespitinde tahsili şüpheli hâle gelen iki tür alacak için karşılık ayrılmasına izin verir. Rehin ya da ipotekle teminat altına alınmış alacaklarda yalnız teminattan geri kalan kısım şüpheli alacak sayılır."
+     ],
+     "liste": [
+      "Dava veya icra safhasındaki alacaklar: Alacak için mahkemede dava açılmış ya da icra takibi başlatılmış olmalıdır. Takip ciddi yürütülmelidir; itirazlara cevap verilmemesi, masrafların yatırılmaması gibi durumlar karşılığın reddine yol açabilir.",
+      "Dava ve icra takibine değmeyecek kadar küçük alacaklar: Borç, protesto (noter) ya da yazıyla birden fazla kez istenmiş ve ödenmemiş olmalıdır. Kanun bir tutar sınırı koymaz; alacak tutarı ile dava ve takibin yaklaşık maliyeti (harç, avukatlık ücreti, noter ve posta giderleri) karşılaştırılır ve her alacak ayrı değerlendirilir.",
+      "Alacak ticari faaliyetten doğmalı ve daha önce hasılat olarak kayda alınmış olmalıdır. Verilen avanslar, ortaklardan alacaklar ya da borç olarak verilen paralar için idare bu karşılığı kabul etmemektedir.",
+      "Bilanço esasına göre defter tutulmalıdır. İşletme hesabı esasında defter tutanlar ve serbest meslek erbabı bu karşılığı ayıramaz.",
+      "Karşılık, alacağın KDV dahil tutarı üzerinden ayrılabilir; alacağın bir kısmı için de ayrılabilir. Geçici vergi dönemlerinde de ayrılabilir."
+     ]
+    },
+    {
+     "baslik": "31 ARALIK 2026’YA KADAR YAPILACAKLAR",
+     "liste": [
+      "Vadesi geçmiş müşteri alacaklarının listesini çıkarın; hangileri için dava ya da icra takibi başlatılacağına karar verin.",
+      "Takip başlatılacaksa icra dairesine başvurunun ya da dava dilekçesinin tarihinin 2026 içinde kalmasına dikkat edin; takip dosya numarasını ve tarihini saklayın.",
+      "Küçük alacaklar için borçluya birden fazla kez yazılı ihtar gönderin (noter ya da iadeli taahhütlü posta); her yazının ulaştığını gösteren belgeyi dosyalayın.",
+      "İpotekli ya da rehinli alacaklarda karşılığı yalnız teminatı aşan kısım için ayırın.",
+      "Karşılık ayırdığınız alacağı ayrıca senet reeskontuna konu etmeyin; karşılık ayrılmış şüpheli alacaklar reeskont hesabına girmez."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK HESAP VE MUHASEBE KAYITLARI",
+     "paragraflar": [
+      "Örnek (varsayımsal rakamlar): Bir limited şirket 31.08.2026’da bir müşterisine 120.000 TL + %20 KDV 24.000 TL = 144.000 TL fatura kesti. Alacak ödenmedi; şirket 10.11.2026’da icra takibi başlattı. Teminat yok.",
+      "31.12.2026, alacağın şüpheli alacaklara aktarılması:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "128 Şüpheli Ticari Alacaklar",
+       "144.000,00",
+       ""
+      ],
+      [
+       "120 Alıcılar",
+       "",
+       "144.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "31.12.2026, karşılık ayrılması (gider olarak indirilir, kanunen kabul edilmeyen gider değildir):"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "654 Karşılık Giderleri",
+       "144.000,00",
+       ""
+      ],
+      [
+       "129 Şüpheli Ticari Alacaklar Karşılığı (−)",
+       "",
+       "144.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "Karşılık 2026 kurum kazancını 144.000 TL azaltır; %25 oranla 36.000 TL daha az kurumlar vergisi hesaplanır.",
+      "2027’de borçludan icra yoluyla 50.000 TL tahsil edildi. Tahsil edilen kısım, tahsil edildiği yılda gelir yazılır:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "102 Bankalar",
+       "50.000,00",
+       ""
+      ],
+      [
+       "128 Şüpheli Ticari Alacaklar",
+       "",
+       "50.000,00"
+      ],
+      [
+       "129 Şüpheli Ticari Alacaklar Karşılığı (−)",
+       "50.000,00",
+       ""
+      ],
+      [
+       "644 Konusu Kalmayan Karşılıklar",
+       "",
+       "50.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "ALACAK DEĞERSİZ HÂLE GELİRSE",
+     "paragraflar": [
+      "VUK 322’ye göre mahkeme kararı, kanuni bir uzlaşma (konkordato gibi) ya da borçlunun aciz vesikasıyla tahsil imkânı kalmadığı belgelenen alacaklar değersiz alacaktır ve değersiz hâle geldikleri yılda zarar yazılır. Karşılık daha önce ayrılmışsa alacak karşılıkla kapatılır; ayrıca gider yazılmaz.",
+      "Örnekte kalan 94.000 TL için 2027’de kesin aciz vesikası alındığını varsayalım:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "129 Şüpheli Ticari Alacaklar Karşılığı (−)",
+       "94.000,00",
+       ""
+      ],
+      [
+       "128 Şüpheli Ticari Alacaklar",
+       "",
+       "94.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "KDV: 1 Ocak 2019’dan itibaren, değersiz hâle gelen alacaklara ait hesaplanıp beyan edilmiş KDV, alacağın zarar yazıldığı dönemde indirim konusu yapılabilir (KDVK 29/4; KDV Genel Uygulama Tebliği III/C-1). Karşılık KDV dahil tutar üzerinden gider yazılmışsa, KDV’nin indirilebilmesi için karşılığın KDV’ye isabet eden kısmının gelir olarak dikkate alınması gerekir.",
+      "Örnekte 94.000 TL içindeki KDV: 94.000 × 20 ÷ 120 = 15.666,67 TL. Bu tutar zarar yazma dönemindeki KDV beyannamesinde indirilir ve aynı tutar gelir yazılır:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "191 İndirilecek KDV",
+       "15.666,67",
+       ""
+      ],
+      [
+       "644 Konusu Kalmayan Karşılıklar",
+       "",
+       "15.666,67"
+      ]
+     ]
+    },
+    {
+     "baslik": "SIK YAPILAN HATALAR",
+     "liste": [
+      "Takip Ocak ayında başlatıldığı hâlde karşılığı önceki yılın bilançosuna almak.",
+      "Yalnızca vadesi geçti diye, dava, icra ya da yazılı ihtar olmadan karşılık ayırmak.",
+      "Şüpheli alacak aşamasında KDV’yi indirmek ya da fatura iptaliyle KDV’yi geri almaya çalışmak.",
+      "Karşılık ayrılan alacağın sonradan tahsil edilen kısmını gelir yazmayı unutmak.",
+      "İcra takibini başlatıp sonra takipsiz bırakmak; takibin ciddi yürütülmediği kanaatine varılırsa karşılık reddedilebilir."
+     ]
+    },
+    {
+     "baslik": "NOT",
+     "paragraflar": [
+      "Bu yazıdaki rakamlar örnektir. Somut bir alacak için karşılık ya da değersiz alacak işlemi yapmadan önce takip dosyasını ve belgeleri mali müşavirinizle birlikte değerlendirin."
+     ]
+    }
+   ],
+   "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4",
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3065&MevzuatTur=1&MevzuatTertip=5",
+    "https://www.alomaliye.com/2021/03/08/supheli-alacaklar/",
+    "https://www.alomaliye.com/2020/10/09/degersiz-alacaklara-iliskin-kdv-indirimi-2/"
+   ]
+  },
+  {
    "slug": "taksici-hasilat-esasli-kazanc-yuzde-10-gvk-336-tebligi-2027",
    "baslik": "Taksiciler 2027’den İtibaren Hasılatın %10’u Üzerinden Vergilendirilebilecek: 336 Seri No.lu Gelir Vergisi Genel Tebliği",
    "ozet": "18 Aralık 2026 tarihli Resmî Gazete’de yayımlanan 336 seri no.lu Gelir Vergisi Genel Tebliği, hasılatının tamamını taksi mali cihazıyla belgeleyen taksicilere, talep etmeleri hâlinde kazançlarını gider düşmeden gayrisafi hasılatın %10’u olarak belirleme imkânı getirdi. Şartları, talep zamanını, örnek hesabı ve dikkat edilecek noktaları derledik.",
