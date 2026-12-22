@@ -1,7 +1,15 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-21",
+  "guncelleme": "2026-12-22",
   "gunler": [
+    {
+      "tarih": "2026-12-22",
+      "sayi": "33468",
+      "url": "https://www.resmigazete.gov.tr/22.12.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": []
+    },
     {
       "tarih": "2026-12-21",
       "sayi": "33467",
@@ -631,13 +639,6 @@
       "sayi": "33439",
       "url": "https://www.resmigazete.gov.tr/23.11.2026",
       "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca bir üniversiteye ait iki yönetmelik değişikliği yayımlandı.",
-      "maddeler": []
-    },
-    {
-      "tarih": "2026-11-22",
-      "sayi": "33438",
-      "url": "https://www.resmigazete.gov.tr/22.11.2026",
-      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca iki üniversite yönetmeliği yayımlandı.",
       "maddeler": []
     }
   ]
