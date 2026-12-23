@@ -1,7 +1,34 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-22",
+  "guncelleme": "2026-12-23",
   "gunler": [
+    {
+      "tarih": "2026-12-23",
+      "sayi": "33469",
+      "url": "https://www.resmigazete.gov.tr/23.12.2026",
+      "ozet": "Çevre Kanunu kapsamındaki idari para cezaları 2027 için yeniden belirlendi; alkol ve etil alkol ticaretine ilişkin uygulama tebliğleri ile lisanslı depo ücret tarifesi yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "ÇEVRE",
+          "baslik": "Çevre Kanunu idari para cezaları (2027/1)",
+          "metin": "2872 sayılı Çevre Kanunu uyarınca işletmelere uygulanacak idari para cezalarının 2027 yılında geçerli olacak tutarları belirlendi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-5.htm"
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "Alkol ve etil alkol ticaretine ilişkin tebliğler",
+          "metin": "Alkollü içkilerin satışı, üretim tesisleri, iç ve dış ticareti ile etil alkol ve metanol ticaretine ilişkin yönetmeliklerin belirli maddelerinin uygulanmasını düzenleyen dört tebliğ yayımlandı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-9.htm"
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "Lisanslı yediemin depoları ücret tarifesi",
+          "metin": "Lisanslı yediemin depolarında uygulanacak ücretleri gösteren tarife yayımlandı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261223-3.htm"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-22",
       "sayi": "33468",
@@ -633,13 +660,6 @@
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-4.htm"
         }
       ]
-    },
-    {
-      "tarih": "2026-11-23",
-      "sayi": "33439",
-      "url": "https://www.resmigazete.gov.tr/23.11.2026",
-      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca bir üniversiteye ait iki yönetmelik değişikliği yayımlandı.",
-      "maddeler": []
     }
   ]
 }
