@@ -1,6 +1,196 @@
 {
  "yazilar": [
   {
+   "slug": "yil-sonu-kur-degerlemesi-vuk-280-doviz-alis-kuru-kambiyo-kari-zarari-2026",
+   "baslik": "2026 Yıl Sonu Kur Değerlemesi: Döviz Hesapları, Alacak ve Borçlar Hangi Kurla Değerlenir, Kambiyo Kârı ve Zararı Nasıl Kaydedilir?",
+   "ozet": "Bilanço esasına göre defter tutan işletmeler 31 Aralık 2026 itibarıyla kasadaki ve bankadaki dövizlerini, döviz cinsinden alacak ve borçlarını Vergi Usul Kanunu’nun 280 ve 285. maddelerine göre değerler. Hangi kurun kullanılacağını, örnek hesabı, muhasebe kayıtlarını ve KDV açısından dikkat edilecek noktaları derledik.",
+   "tarih": "2026-12-23",
+   "etiketler": [
+    "Kur değerlemesi",
+    "Dönem sonu işlemleri",
+    "Vergi Usul Kanunu",
+    "Kambiyo kârı",
+    "Muhasebe kaydı",
+    "KDV"
+   ],
+   "bolumler": [
+    {
+     "baslik": "ÖNCE KISA CEVAP",
+     "liste": [
+      "Yabancı paralar ve yabancı para cinsinden alacak ve borçlar her değerleme gününde (geçici vergi dönem sonları ve 31 Aralık) Türk lirasına çevrilerek yeniden değerlenir (VUK 280 ve 285).",
+      "Türkiye’de yabancı paralar için borsa rayici oluşmadığından yıl sonu değerlemesinde Hazine ve Maliye Bakanlığının VUK Genel Tebliğiyle ilan ettiği kurlar kullanılır. 2025 yılı için bu liste 590 sıra no.lu Tebliğle (RG 24.01.2026) ilan edildi; 2026 yılı sonu listesi de Ocak 2027’de benzer bir tebliğle yayımlanacaktır.",
+      "Bakanlık bir para için kur ilan etmemişse TCMB kurları esas alınır: efektif (nakit) yabancı paralarda efektif alış kuru (yoksa döviz alış kuru), döviz cinsinden hesaplarda döviz alış kuru (590 sıra no.lu Tebliğ md. 4). Borçlar da alacaklar gibi alış kuruyla değerlenir.",
+      "Değerlemede çıkan lehte fark kambiyo kârı (646), aleyhte fark kambiyo zararı (656) olarak o yılın kazancına girer.",
+      "Değerlemeden doğan kur farkı için fatura düzenlenmez ve KDV hesaplanmaz; KDV konusu, tahsilat ya da ödeme sırasında ortaya çıkan kur farkıdır."
+     ]
+    },
+    {
+     "baslik": "NELER DEĞERLENİR?",
+     "liste": [
+      "Kasadaki efektif yabancı paralar (100 Kasa hesabının döviz alt hesapları).",
+      "Bankadaki döviz tevdiat ve vadeli döviz hesapları (102 Bankalar).",
+      "Döviz cinsinden müşteri alacakları ve verilen depozito gibi parasal alacaklar (120, 126, 136 vb.).",
+      "Döviz cinsinden satıcı borçları, döviz kredileri ve ortaklara döviz borçları (320, 300/400, 331 vb.).",
+      "Senede bağlı döviz alacak ve borçlarda, kur değerlemesinin yanında reeskont da yapılacaksa önce kur değerlemesi yapılır, reeskont değerlenmiş tutar üzerinden hesaplanır.",
+      "Değerleme hükümleri bilanço esasına göre defter tutanlar içindir. Geçici vergi dönemlerinde (31 Mart, 30 Haziran, 30 Eylül) de aynı yöntemle değerleme yapılır; yıl sonunda bu değerlemeler son kurla yeniden yapılır."
+     ]
+    },
+    {
+     "baslik": "HANGİ KUR?",
+     "paragraflar": [
+      "Vergi Usul Kanunu’nun 280. maddesine göre yabancı paralar borsa rayici ile, borsada rayiç oluşmamışsa Bakanlıkça tespit ve ilan edilen kurla değerlenir; 285. madde yabancı para borçlar için de aynı hükmü uygular. Bakanlık her yıl sonu için kurları ocak ayında bir VUK Genel Tebliğiyle ilan eder.",
+      "Tebliğ yayımlanana kadar kapanış çalışmalarında TCMB’nin 31.12.2026 için ilan ettiği döviz alış ve efektif alış kurlarıyla ön hesap yapabilirsiniz. Tebliğ yayımlandığında listedeki kurlarla karşılaştırıp fark varsa kayıtları düzeltin. Satış kuru ya da banka ekranındaki kur kullanılmaz (bankaların kendi alış kurlarını kullanma imkânı yalnız bankalara tanınmıştır)."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK HESAP VE MUHASEBE KAYITLARI",
+     "paragraflar": [
+      "Örnek (varsayımsal rakamlar ve kurlar): Bir limited şirketin 31.12.2026 itibarıyla kayıtlarında şu döviz kalemleri var. Değerleme kurları varsayımsaldır: USD döviz alış 43,00 TL; EUR döviz alış 50,20 TL; EUR efektif alış 50,00 TL.",
+      "Bankadaki 10.000 USD 400.000 TL ile kayıtlı (ortalama 40,00). Değerlenmiş tutar 10.000 × 43,00 = 430.000 TL; fark 30.000 TL kambiyo kârı:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "102 Bankalar (USD hesabı)",
+       "30.000,00",
+       ""
+      ],
+      [
+       "646 Kambiyo Kârları",
+       "",
+       "30.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "Kasadaki 2.000 EUR efektif 96.000 TL ile kayıtlı. 2.000 × 50,00 (efektif alış) = 100.000 TL; fark 4.000 TL kâr:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "100 Kasa (EUR)",
+       "4.000,00",
+       ""
+      ],
+      [
+       "646 Kambiyo Kârları",
+       "",
+       "4.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "Yurt içindeki bir müşteriden 8.000 USD alacak, fatura tarihindeki 40,50 kurla 324.000 TL kayıtlı. 8.000 × 43,00 = 344.000 TL; fark 20.000 TL kâr:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "120 Alıcılar (USD)",
+       "20.000,00",
+       ""
+      ],
+      [
+       "646 Kambiyo Kârları",
+       "",
+       "20.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "Yurt dışındaki bir satıcıya 5.000 EUR borç, 47,00 kurla 235.000 TL kayıtlı. 5.000 × 50,20 = 251.000 TL; fark 16.000 TL kambiyo zararı:"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "656 Kambiyo Zararları",
+       "16.000,00",
+       ""
+      ],
+      [
+       "320 Satıcılar (EUR)",
+       "",
+       "16.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "",
+     "paragraflar": [
+      "Sonuç: 30.000 + 4.000 + 20.000 − 16.000 = 38.000 TL net kambiyo kârı 2026 kazancına girer. Bu tutar gerçekleşmemiş olsa da vergiye tabidir; ertesi yıl tahsil ya da ödeme yapıldığında yalnız 31.12.2026’daki değerlenmiş tutar ile tahsil/ödeme günündeki tutar arasındaki fark 2027’nin kambiyo kârı ya da zararı olur.",
+      "Değerlemeyi her döviz cinsi ve her hesap için ayrı yapın; tablo hâlinde (döviz tutarı, kayıtlı TL, kur, değerlenmiş TL, fark) dosyalamanız inceleme sırasında işinizi kolaylaştırır."
+     ]
+    },
+    {
+     "baslik": "KDV VE FATURA",
+     "liste": [
+      "31 Aralık değerlemesinde çıkan kur farkı yalnız kayıt düzeltmesidir; bunun için kur farkı faturası düzenlenmez, KDV beyannamesine bir şey yansımaz.",
+      "Döviz cinsinden düzenlenen bir satış faturasının bedeli sonradan farklı bir kurla tahsil edilirse, fatura tarihindeki kur ile tahsil tarihindeki kur arasındaki fark KDV matrahını etkiler (KDVK 24/c). İdarenin özelgelerindeki görüşe göre lehine kur farkı oluşan taraf, farkın oluştuğu dönemde fatura düzenler ve KDV hesaplar.",
+      "Bu fark, fatura tarihindeki kura göre bulunur; yıl sonu değerlemesinde gelir ya da gider yazılmış olması hesabı değiştirmez.",
+      "Yurt dışındaki satıcıya yapılan ithalat ödemelerindeki kur farkları için ayrıca ithalat ve sorumlu sıfatıyla KDV kurallarına bakılır; burada ayrıntıya girilmemiştir."
+     ]
+    },
+    {
+     "baslik": "FİNANSMAN GİDER KISITLAMASI",
+     "paragraflar": [
+      "Yabancı kaynak kullanan ve yabancı kaynakları öz kaynaklarını aşan işletmelerde, kullanılan yabancı kaynaklara ilişkin kur farkı zararları da finansman gideri sayılır; aşan kısma isabet eden giderin %10’u kanunen kabul edilmeyen gider olarak dikkate alınır (KVK 11/1-i, GVK 41/1-5; 3490 sayılı Cumhurbaşkanı Kararı). Döviz kredisi ya da ortaklardan döviz borcu olan işletmeler sitedeki Finansman gider kısıtlaması sihirbazıyla hesap yapabilir."
+     ]
+    },
+    {
+     "baslik": "31 ARALIK 2026’YA KADAR VE OCAKTA YAPILACAKLAR",
+     "liste": [
+      "Banka ekstrelerindeki döviz bakiyelerini 31.12.2026 itibarıyla defter kayıtlarıyla mutabık hâle getirin; kasadaki efektifi sayıp tutanakla belgeleyin.",
+      "Döviz cinsinden müşteri ve satıcı bakiyeleri için cari hesap mutabakatı yapın.",
+      "Ocak 2027’de Bakanlığın 2026 yılı sonu değerleme kurlarını ilan eden VUK Genel Tebliğini kontrol edin; ön hesapta kullandığınız kurlar farklıysa kayıtları düzeltin.",
+      "Yıl içinde tahsil edilen döviz alacaklarda kur farkı faturalarının düzenlenip düzenlenmediğini gözden geçirin."
+     ]
+    },
+    {
+     "baslik": "SIK YAPILAN HATALAR",
+     "liste": [
+      "Değerlemede TCMB döviz satış kurunu ya da banka satış kurunu kullanmak.",
+      "Kasadaki efektif yabancı parayı döviz alış kuruyla değerlemek.",
+      "Döviz borçlarını değerlemeyi unutmak; yalnız alacakları ve bankadaki dövizi değerlemek.",
+      "Yıl sonu değerleme farkı için kur farkı faturası kesip KDV hesaplamak.",
+      "Ertesi yıl tahsilatta kur farkını yıl sonu değerlenmiş tutara göre faturalamak; KDV açısından esas olan fatura tarihindeki kurdur."
+     ]
+    },
+    {
+     "baslik": "NOT",
+     "paragraflar": [
+      "Bu yazıdaki kurlar ve tutarlar örnektir. 2026 yılı sonu değerleme kurları Bakanlık tebliği yayımlandığında kesinleşir; somut işlemler için kayıtlarınızı mali müşavirinizle birlikte değerlendirin."
+     ]
+    }
+   ],
+   "kaynaklar": [
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=213&MevzuatTur=1&MevzuatTertip=4",
+    "https://www.alomaliye.com/2026/01/24/vergi-usul-kanunu-genel-tebligi-sira-no-590/",
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3065&MevzuatTur=1&MevzuatTertip=5",
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5520&MevzuatTur=1&MevzuatTertip=5"
+   ]
+  },
+  {
    "slug": "supheli-alacak-karsiligi-vuk-323-yil-sonu-2026-degersiz-alacak-kdv",
    "baslik": "Tahsil Edilemeyen Alacaklar: 2026 Yıl Sonunda Şüpheli Alacak Karşılığı Nasıl Ayrılır, Değersiz Alacakta KDV Ne Olur?",
    "ozet": "Vadesi geçmiş ve ödenmeyen ticari alacaklar için Vergi Usul Kanunu’nun 323. maddesine göre karşılık ayrılarak gider yazılabilir; ama bunun için dava ya da icra takibinin değerleme gününe kadar başlamış olması gerekir. Şartları, 31 Aralık’a kadar yapılacakları, örnek muhasebe kayıtlarını ve alacak değersiz hâle gelince KDV’nin nasıl indirileceğini derledik.",
