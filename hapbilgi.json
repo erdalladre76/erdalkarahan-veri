@@ -1,287 +1,288 @@
 {
- "guncelleme": "2026-12-22",
- "hap": [
-  {
-   "id": "plastik-poset-2027",
-   "tarih": "2026-12-19",
-   "etiket": "ŞİRKETLER",
-   "baslik": "Plastik poşetin satış bedeli 2027’de 1,30 TL oluyor",
-   "metin": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, satış noktalarında müşteriye verilen plastik poşetin 2027 bedelini vergiler dahil adet başına 1,30 TL olarak belirledi; 2026’da bu tutar 1 TL’ydi. Yeni bedel boyut ve içerikten bağımsız olarak 1 Ocak 2027’den itibaren uygulanacak. Market ve perakende işletmelerinin kasa ve etiket ayarlarını yılbaşından önce güncellemesi gerekiyor.",
-   "kaynak": {
-    "ad": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı (DHA haberi)",
-    "url": "https://www.cumhuriyet.com.tr/turkiye/plastik-posete-zam-geldi-1-ocak-2027-den-itibaren-gecerli-olacak-2566272"
-   }
-  },
-  {
-   "id": "gvk-336-taksi-hasilat-esasli",
-   "tarih": "2026-12-18",
-   "etiket": "VERGİ",
-   "onemli": true,
-   "baslik": "Taksicilere hasılatın %10’u üzerinden kazanç tespiti imkânı",
-   "metin": "Hasılatının tamamını taksi mali cihazıyla belgeleyen taksiciler, yazılı talepte bulunursa kazançlarını gider düşmeden gayrisafi hasılatın %10’u olarak belirleyebilecek. Usul talebi izleyen yılın başından başlar, en çok 3 yıl sürer ve 2 yıl dolmadan çıkılamaz. 2027’de yararlanmak için talebin 2026 içinde vergi dairesine verilmesi gerekiyor.",
-   "kaynak": {
-    "ad": "Gelir Vergisi Genel Tebliği Seri No: 336 (RG 18.12.2026)",
-    "url": "https://www.alomaliye.com/2026/12/18/gelir-vergisi-genel-tebligi-seri-no-336/"
-   }
-  },
-  {
-   "id": "gekap-2027-1",
-   "tarih": "2026-12-18",
-   "etiket": "VERGİ",
-   "baslik": "Geri kazanım katılım payları 2027 için %27,83 artırıldı",
-   "metin": "Poşet, lastik, akü, madeni yağ, elektronik eşya ve ilaç gibi ürünlerde ödenen geri kazanım katılım payı tutarları 2026 yeniden değerleme oranı esas alınarak güncellendi. Yeni tutarlar 1 Ocak 2027’den itibaren uygulanacak; bu ürünleri piyasaya süren ve ithal eden işletmeler beyanlarında yeni tutarları kullanmalı.",
-   "kaynak": {
-    "ad": "Geri Kazanım Katılım Payı Tutarları Tebliği 2027/1 (RG 18.12.2026)",
-    "url": "https://www.alomaliye.com/2026/12/18/geri-kazanim-katilim-payi-tutarlari-tebligi-2027-1/"
-   }
-  },
-  {
-   "id": "tcmb-reeskont-avans-2026-12",
-   "tarih": "2026-12-17",
-   "etiket": "VERGİ",
-   "baslik": "Avans faizi %37,75’e, reeskont oranı %36,75’e indi",
-   "metin": "Merkez Bankası, 17 Aralık 2026’dan itibaren avans faizini %39,75’ten %37,75’e, reeskont oranını %38,75’ten %36,75’e indirdi. Yıl sonuna kadar yeni bir değişiklik olmazsa, üzerinde faiz oranı yazmayan TL senet ve vadeli çeklerin 31.12.2026 reeskontunda %37,75 kullanılacak. Aynı varsayımla 2027’de kanuni faiz %31’den %29,40’a iner.",
-   "kaynak": {
-    "ad": "TCMB Tebliği · RG 17.12.2026 (Sayı 33463)",
-    "url": "https://www.alomaliye.com/2026/12/17/reeskont-ve-avans-islemlerinde-uygulanacak-faiz-oranlari-17-12-2026/"
-   }
-  },
-  {
-   "id": "aym-karsi-vekalet-kdv-tevkifati",
-   "tarih": "2026-12-17",
-   "etiket": "VERGİ",
-   "baslik": "AYM: karşı vekâlet ücretinde KDV tevkifatı hak ihlali değil",
-   "metin": "Bir avukat, sigorta şirketinin ödediği karşı vekâlet ücretinden KDV kesmesinin mülkiyet hakkını ihlal ettiğini öne sürmüştü. Anayasa Mahkemesi, kesintinin KDV Kanunu’nda öngörülebilir bir dayanağı bulunduğunu belirterek ihlal görmedi. Karar yeni bir yükümlülük getirmiyor; mevcut uygulama sürüyor.",
-   "kaynak": {
-    "ad": "AYM kararı, Başvuru No: 2024/59944 · RG 17.12.2026 (Sayı 33463)",
-    "url": "https://ozbekcpa.com/tr/karsi-vekalet-ucretlerinin-kdv-ye-tabi-tutulmasi-mulkiyet-hakki-ihlali-sayilmadi/"
-   }
-  },
-  {
-   "id": "vergi-borclulari-listesi-gib-2026",
-   "tarih": "2026-12-16",
-   "etiket": "VERGİ",
-   "baslik": "5 milyon TL üzeri vergi borçluları listesi GİB sitesinde",
-   "metin": "GİB, vadesi geçmiş borcu 5 milyon TL’yi aşan mükelleflerin ve bu tutarı aşan kesinleşmiş tarhiyatların listesini yayımladı. Listede 17.870 gerçek ve 61.341 tüzel kişi olmak üzere 79.211 borçlu var; toplam borç yaklaşık 2 trilyon 275 milyar TL. Listeler 30 Aralık 2026’ya kadar GİB’in internet sitesinde ilanda kalacak.",
-   "kaynak": {
-    "ad": "GİB duyurusu 16.12.2026 · VUK Genel Tebliği Sıra No: 597 · Yeni Şafak",
-    "url": "https://www.yenisafak.com/galeri/ekonomi/gib-vergi-yuzsuzleri-listesini-acikladi-sirketler-ve-isimler-belli-oldu-4883480"
-   }
-  },
-  {
-   "id": "vuk-600-ynokc-kagit-cikti",
-   "tarih": "2026-12-16",
-   "etiket": "E-BELGE",
-   "onemli": true,
-   "baslik": "Yazarkasadan kesilen e-Belgede kâğıt çıktı zorunlu oluyor",
-   "metin": "1 Ocak 2027’den itibaren ödeme, e-Belge düzenleyebilen yeni nesil yazarkasadan alınırsa belgenin kâğıt çıktısı da cihazdan alınıp müşteriye verilecek. Nakit ya da kart fark etmiyor. 16 Aralık 2026’da yürürlüğe giren 601 sıra no.lu Tebliğe göre yerel serviste onarılamayan cihaz için üretici veya ithalatçının onarım süresi en fazla 10 gün.",
-   "kaynak": {
-    "ad": "VUK Genel Tebliği Sıra No: 600 · RG 16.12.2026 (Sayı 33462)",
-    "url": "https://www.alomaliye.com/2026/12/16/vergi-usul-kanunu-genel-tebligi-sira-no-600/"
-   }
-  },
-  {
-   "id": "perakende-eticaret-cezalari-2027",
-   "tarih": "2026-12-16",
-   "etiket": "ŞİRKETLER",
-   "baslik": "Perakende ve e-ticarette 2027 cezaları %27,83 arttı",
-   "metin": "6585 ve 6563 sayılı kanunlardaki idari para cezalarının 1 Ocak 2027’den itibaren uygulanacak tutarları açıklandı. Fahiş fiyat artışının cezası 230.882 – 2.308.836 TL, stokçuluğun cezası 2.308.836 – 27.706.040 TL oldu. Onay almadan ticari SMS ya da e-posta göndermenin cezası 3.654 – 18.291 TL; aynı anda birden fazla kişiye gönderilirse on katına kadar çıkabiliyor.",
-   "kaynak": {
-    "ad": "Ticaret Bakanlığı tebliğleri · RG 16.12.2026 (Sayı 33462) · Dünya Gazetesi",
-    "url": "https://www.dunya.com/ekonomi/marketlere-ve-e-ticaret-sitelerine-yeni-ceza-tarifesi-stokculukta-ceza-27-milyon-lirayi-asacak-haberi-851130"
-   }
-  },
-  {
-   "id": "kv-beyannamesi-e-beyan-test-2026",
-   "tarih": "2026-12-15",
-   "etiket": "VERGİ",
-   "baslik": "Kurumlar vergisi beyannamesi e-Beyan Test’te açıldı",
-   "metin": "GİB, 0010 kodlu kurumlar vergisi beyannamesini Dijital Vergi Dairesi’ndeki “e-Beyan Test” bölümünde denemeye açtı. e-Beyanname yetkisi olan mükellefler ve meslek mensupları kendi şifreleriyle girip deneyebiliyor. 2026 yılı beyannamesinin gerçek uygulamada 1 Nisan 2027’de açılması planlanıyor.",
-   "kaynak": {
-    "ad": "Dijital Vergi Dairesi duyurusu 15.12.2026 · MuhasebeTR",
-    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7279"
-   }
-  },
-  {
-   "id": "hal-hakem-siniri-2027",
-   "tarih": "2026-12-15",
-   "etiket": "ŞİRKETLER",
-   "baslik": "Hal hakem heyetine zorunlu başvuru sınırı 1.422.886,56 TL oldu",
-   "metin": "Sebze ve meyve ticaretinde (5957 sayılı Kanun) hal hakem heyetine başvurunun zorunlu olduğu parasal sınır, %27,83 yeniden değerleme oranıyla artırıldı. 1 Ocak 2027’den itibaren 1.422.886,56 TL’nin altındaki uyuşmazlıklarda önce heyete gidilecek. Bu tutar ve üzerindeki uyuşmazlıklarda heyet kararı asliye ticaret mahkemesinde delil olarak kullanılabilecek.",
-   "kaynak": {
-    "ad": "Ticaret Bakanlığı Tebliği · RG 15.12.2026 (Sayı 33461)",
-    "url": "https://www.alomaliye.com/2026/12/15/5957-sayili-hal-kanununda-parasal-sinirlarin-artirilmasina-iliskin-teblig/"
-   }
-  },
-  {
-   "id": "otv-bira-asgari-maktu-2026-12",
-   "tarih": "2026-12-13",
-   "etiket": "VERGİ",
-   "baslik": "Birada asgari maktu ÖTV 17,8270 TL’ye çıktı",
-   "metin": "13 Aralık 2026 tarihli Resmî Gazete’de yayımlanan Cumhurbaşkanı Kararıyla malttan üretilen biralarda asgari maktu ÖTV tutarı 14,4937 TL’den 17,8270 TL’ye yükseltildi (yaklaşık %23). %63’lük nispi oran değişmedi. Yeni tutar yayım günü yürürlüğe girdi; üretici, ithalatçı ve satıcıların fiyat ve beyan hesaplarını güncellemesi gerekiyor.",
-   "kaynak": {
-    "ad": "Resmî Gazete 13.12.2026 (Sayı 33459) · Dünya Gazetesi",
-    "url": "https://www.dunya.com/ekonomi/birada-otv-artisi-yeni-karar-resmi-gazetede-yayimlandi-haberi-850799"
-   }
-  },
-  {
-   "id": "7599-gss-2017-oncesi-silindi",
-   "tarih": "2026-12-10",
-   "etiket": "SGK",
-   "baslik": "2017 öncesi ödenmemiş GSS primleri silindi",
-   "metin": "5510 sayılı Kanun 60/1-(g) kapsamındaki genel sağlık sigortalılarının 1 Ocak 2017’den önceki dönemlere ait ödenmemiş primleri, gecikme cezası ve zammıyla birlikte tahsil edilmeyecek. Başvuru şartı yok; önceden ödenen tutarlar iade ya da mahsup edilmiyor. 4/a, 4/b prim borçları ve 2017 sonrası GSS borçları kapsam dışında.",
-   "kaynak": {
-    "ad": "7599 sayılı Kanun · RG 10.12.2026",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
-   }
-  },
-  {
-   "id": "7599-06111-2028",
-   "tarih": "2026-12-10",
-   "etiket": "SGK",
-   "baslik": "06111 istihdam teşvikinde işe alım süresi 31.12.2028’e uzadı",
-   "metin": "Genç, kadın ve mesleki belgeli işsizlerin ilave istihdamında uygulanan prim teşvikinin (4447 geçici 10) işe alım süresi 31.12.2026’dan 31.12.2028’e uzatıldı. Cumhurbaşkanı bu süreyi 31.12.2029’a kadar uzatabilecek. İlave istihdam, son 6 ay işsizlik ve bildirgelerin zamanında verilmesi gibi şartlar aynen sürüyor.",
-   "kaynak": {
-    "ad": "7599 sayılı Kanun · RG 10.12.2026",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
-   }
-  },
-  {
-   "id": "7599-kv-12-5-rafineri-tutun-alkol",
-   "tarih": "2026-12-10",
-   "etiket": "VERGİ",
-   "baslik": "Rafineri ve tütün-alkol üreticileri %12,5 KV oranından çıkarıldı",
-   "metin": "Sanayi sicil belgeli kurumların üretim kazancına 2027’den itibaren uygulanacak %12,5 kurumlar vergisi oranından kıymetli maden ve petrol rafinerileri ile tütün mamulü ve alkollü içki üreticileri yararlanamayacak. Bu kurumlar 2027 dönemi kazançlarını (2027/1. geçici vergi dahil) genel oranla vergilendirecek.",
-   "kaynak": {
-    "ad": "7599 sayılı Kanun · RG 10.12.2026",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
-   }
-  },
-  {
-   "id": "cbk-12107-bahamalar-curacao-30",
-   "tarih": "2026-12-10",
-   "etiket": "VERGİ",
-   "onemli": true,
-   "baslik": "Bahamalar ve Curaçao’ya ödemelerde 1 Ocak 2027’den itibaren %30 kesinti",
-   "metin": "12107 sayılı Cumhurbaşkanı Kararı ile GVK 94/2 ve KVK 30/7’deki zararlı vergi rekabeti listesi ilk kez belirlendi: Bahamalar ve Curaçao. Bu ülkelerde yerleşik ya da faaliyette olanlara yapılan ödemelerden 1 Ocak 2027’den itibaren kural olarak %30 kesinti yapılacak. Emsaline uygun bedelle alınan mal ve iştirak hisseleri için oran %0.",
-   "kaynak": {
-    "ad": "Cumhurbaşkanı Kararı 12107 · RG 10.12.2026/33456",
-    "url": "https://www.alomaliye.com/2026/12/10/cumhurbaskani-karari-karar-sayisi-12107/"
-   }
-  },
-  {
-   "id": "ttk-idari-para-cezalari-2027",
-   "tarih": "2026-12-10",
-   "etiket": "ŞİRKETLER",
-   "baslik": "TTK idari para cezaları 2027 için %27,83 artırıldı",
-   "metin": "Ticaret Bakanlığı, Türk Ticaret Kanunu’na göre 2027’de uygulanacak idari para cezalarını yayımladı. Tutarlar yeniden değerleme oranı kadar arttı; örneğin TTK 562/1 kapsamındaki ceza 113.764 TL oldu. Yeni tutarlar 1 Ocak 2027’den itibaren işlenen fiillere uygulanacak.",
-   "kaynak": {
-    "ad": "TTK 2027 İdari Para Cezaları Tebliği · RG 10.12.2026/33456",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.htm"
-   }
-  },
-  {
-   "id": "arac-kiralama-yonetmelik-2027",
-   "tarih": "2026-12-07",
-   "etiket": "ŞİRKETLER",
-   "baslik": "Araç kiralama yönetmeliği 1 Ocak 2027’de yürürlüğe giriyor",
-   "metin": "Ticaret Bakanlığı, 15 Ağustos 2026 tarihli Resmî Gazete’de yayımlanan Motorlu Kara Taşıtlarının Kiralanması Hakkında Yönetmeliğin 1 Ocak 2027’de uygulanmaya başlayacağını hatırlattı. Depozito kiralama süresine göre sınırlanıyor (6 güne kadar en çok 3 günlük, 7–29 gün için en çok 7 günlük kira bedeli) ve sözleşme bitiminden sonra 7 gün içinde iade edilmesi gerekiyor. Mevcut kiralama işletmeleri yetki belgesini 1 Temmuz 2027’ye kadar almak zorunda.",
-   "kaynak": {
-    "ad": "Ticaret Bakanlığı açıklaması (07.12.2026) · RG 15.08.2026/33341",
-    "url": "https://www.ekonomist.com.tr/gundem/arac-kiralamada-yeni-donem-basliyor-1-ocak-2027-den-itibaren-neler-degisecek--81672"
-   }
-  },
-  {
-   "id": "dvd-e-belge-bilgilerim",
-   "tarih": "2026-12-04",
-   "etiket": "E-BELGE",
-   "baslik": "Dijital Vergi Dairesi’nde “e-Belge Bilgilerim” menüsü açıldı",
-   "metin": "GİB, Dijital Vergi Dairesi’ne “e-Belge Bilgilerim” adlı yeni bir menü ekledi. Sisteme giriş yapan kullanıcılar adlarına düzenlenen e-Arşiv faturaları ve e-Serbest Meslek Makbuzlarını bu menüden görüntüleyebiliyor. Kayıt dışı belge kontrolü ve gider belgelerinin takibi için pratik bir araç.",
-   "kaynak": {
-    "ad": "GİB Dijital Vergi Dairesi duyurusu (04.12.2026)",
-    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7274"
-   }
-  },
-  {
-   "id": "sgk-2026-24-tecil-18",
-   "tarih": "2026-12-03",
-   "etiket": "SGK",
-   "onemli": true,
-   "baslik": "SGK prim borçlarına da %18 faizle 72 aya kadar tecil: son gün 1 Şubat",
-   "metin": "SGK’nın 2026/24 sayılı Genelgesiyle Kasım 2026 ve önceki dönemlere ait prim, işsizlik sigortası primi ve kesinleşmiş idari para cezası borçları yıllık %18 faizle tecil edilebilecek. Likidite oranı 0,50’nin üzerindeyse en çok 48, altındaysa 72 eşit taksit uygulanıyor. Başvuru ve ilk taksitin ödenmesi için son gün 1 Şubat 2027; süren tecillerde faiz 3 Aralık 2026’dan itibaren başvurusuz %18’e indi.",
-   "kaynak": {
-    "ad": "SGK Genelgesi 2026/24 (03.12.2026)",
-    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7273"
-   }
-  },
-  {
-   "id": "tahsilat-b21-tecil-18",
-   "tarih": "2026-12-03",
-   "etiket": "VERGİ",
-   "onemli": true,
-   "baslik": "Vergi borçlarına %18 faizle 72 aya kadar taksit: başvuru 5 Şubat 2027",
-   "metin": "Vadesi 30 Kasım 2026’ya kadar gelmiş vergi dairesi borçları, 5 Şubat 2027’ye kadar başvurulursa yıllık %18 tecil faiziyle taksitlendirilebilecek. Taksit sayısı borç türüne ve mükellefin durumuna göre 36 ile 72 arasında değişiyor; ÖTV, BSMV ve 2026 geçici vergileri kapsam dışı. Hâlen ödenen teciller de 3 Aralık 2026’dan itibaren başvuru aranmadan %18 faize geçiyor.",
-   "kaynak": {
-    "ad": "Tahsilat Genel Tebliği Seri: B Sıra No: 21 (RG 03.12.2026/33449)",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-4.htm"
-   }
-  },
-  {
-   "id": "kira-artis-aralik-2026",
-   "tarih": "2026-12-03",
-   "etiket": "VERGİ",
-   "baslik": "Aralık kira yenilemelerinde azami artış %31,13",
-   "metin": "TÜİK’in Kasım 2026 enflasyon verisiyle 12 aylık TÜFE ortalaması %31,13 oldu. Aralık 2026’da yenilenen konut ve işyeri kira sözleşmelerinde artış bu oranı geçemez; sözleşmede daha düşük oran varsa o uygulanır. Kasım ayında TÜFE aylık %1,11, yıllık %30,08 arttı.",
-   "kaynak": {
-    "ad": "TÜİK Tüketici Fiyat Endeksi, Kasım 2026",
-    "url": "https://www.alomaliye.com/2026/12/03/enflasyon-rakamlari-tufe-kasim-2026/"
-   }
-  },
-  {
-   "id": "konaklama-vergisi-1-2027",
-   "tarih": "2026-11-28",
-   "etiket": "VERGİ",
-   "baslik": "Konaklama vergisinde %1 oran 2027 sonuna kadar uzatıldı",
-   "metin": "28 Kasım 2026 tarihli Resmî Gazete’de yayımlanan 12059 sayılı Cumhurbaşkanı Kararı ile konaklama vergisinde uygulanan %1 oranın süresi 31 Aralık 2026’dan 31 Aralık 2027’ye uzatıldı. Otel, pansiyon ve benzeri tesisler 2027 yılı boyunca da konaklama bedeli üzerinden %1 vergi hesaplamaya devam edecek. Karar 1 Ocak 2027’de yürürlüğe giriyor.",
-   "kaynak": {
-    "ad": "Resmî Gazete, 28.11.2026 – CK 12059",
-    "url": "https://www.ekonomim.com/sektorler/turizm/resmi-gazetede-yayimlandi-konaklama-vergisinde-yuzde-1-donemi-uzatildi-haberi-933941"
-   }
-  },
-  {
-   "id": "gecikme-zammi-3-2-tecil-29",
-   "tarih": "2026-11-27",
-   "etiket": "VERGİ · SGK",
-   "onemli": true,
-   "baslik": "Gecikme zammı aylık %3,2’ye, tecil faizi yıllık %29’a indi",
-   "metin": "27 Kasım 2026’dan itibaren vadesinde ödenmeyen vergi ve SGK gibi kamu alacaklarında gecikme zammı her ay için %3,7 yerine %3,2 uygulanıyor; gecikme faizi ve pişmanlık zammı da bu orana bağlı. Tecil faizi yıllık %39’dan %29’a düştü. 27 Kasım’dan önceki süreler eski, sonrası yeni oranla hesaplanır.",
-   "kaynak": {
-    "ad": "Resmî Gazete 27.11.2026 · CBK 12028 ve Tahsilat Genel Tebliği C-10",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf"
-   }
-  },
-  {
-   "id": "aym-kidem-tavani-ret-2026",
-   "tarih": "2026-11-30",
-   "etiket": "ÇALIŞMA",
-   "baslik": "AYM: kıdem tazminatı tavanı Anayasa’ya aykırı değil",
-   "metin": "Anayasa Mahkemesi, 1475 sayılı İş Kanunu’nun 14. maddesindeki kıdem tazminatı üst sınırının iptali istemini reddetti. Kıdem tazminatı hesaplarında tavan uygulaması aynen sürüyor.",
-   "kaynak": {
-    "ad": "Resmî Gazete 30.11.2026 · AYM E: 2025/149, K: 2026/159",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf"
-   }
-  },
-  {
-   "id": "taksi-mali-cihaz-25-aralik",
-   "tarih": "2026-11-13",
-   "etiket": "VERGİ",
-   "onemli": true,
-   "baslik": "Taksi mali cihazına geçişte son tarih 25 Aralık 2026 oldu",
-   "metin": "GİB, taksi işletmecilerinin onaylı taksi mali cihazını alıp kullanmaya başlaması için tanınan süreyi 16 Kasım’dan 25 Aralık 2026’ya uzattı. Basit usul dahil tüm taksi işletmecilerini kapsıyor; yalnızca sipariş vermek yeterli sayılmıyor, cihazın bu tarihe kadar kullanımda olması gerekiyor. Yükümlülük kaldırılmadı, yalnızca geçiş süresi değişti.",
-   "kaynak": {
-    "ad": "GİB · 591 Sıra No.lu VUK Genel Tebliğine İlişkin Süre Uzatım Duyurusu",
-    "url": "https://dijital.gib.gov.tr/duyurular"
-   }
-  }
- ]
+  "guncelleme": "2026-12-23",
+  "hap": [
+    {
+      "id": "asgari-ucret-2027",
+      "tarih": "2026-12-22",
+      "etiket": "SGK",
+      "onemli": true,
+      "baslik": "2027 asgari ücreti net 36.521 TL olarak belirlendi",
+      "metin": "Asgari Ücret Tespit Komisyonu 1 Ocak 2027'den itibaren geçerli net asgari ücreti 36.521 TL olarak belirledi; 2026'daki 28.075,50 TL'ye göre artış yaklaşık %30,08. Gelir ve damga vergisi istisnası nedeniyle brüt tutar hesaben yaklaşık 42.966 TL'ye denk geliyor. Ocak bordroları, SGK prim tabanı ve asgari ücrete bağlı diğer tutarlar buna göre güncellenmeli; kesin brüt ve günlük tutar Resmî Gazete'deki kararla netleşecek.",
+      "kaynak": {
+        "ad": "ÇSGB açıklaması (22.12.2026) – Alomaliye",
+        "url": "https://www.alomaliye.com/2026/12/22/2027-yili-asgari-ucreti-aciklandi/"
+      }
+    },
+    {
+      "id": "plastik-poset-2027",
+      "tarih": "2026-12-19",
+      "etiket": "ŞİRKETLER",
+      "baslik": "Plastik poşetin satış bedeli 2027’de 1,30 TL oluyor",
+      "metin": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, satış noktalarında müşteriye verilen plastik poşetin 2027 bedelini vergiler dahil adet başına 1,30 TL olarak belirledi; 2026’da bu tutar 1 TL’ydi. Yeni bedel boyut ve içerikten bağımsız olarak 1 Ocak 2027’den itibaren uygulanacak. Market ve perakende işletmelerinin kasa ve etiket ayarlarını yılbaşından önce güncellemesi gerekiyor.",
+      "kaynak": {
+        "ad": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı (DHA haberi)",
+        "url": "https://www.cumhuriyet.com.tr/turkiye/plastik-posete-zam-geldi-1-ocak-2027-den-itibaren-gecerli-olacak-2566272"
+      }
+    },
+    {
+      "id": "gvk-336-taksi-hasilat-esasli",
+      "tarih": "2026-12-18",
+      "etiket": "VERGİ",
+      "onemli": true,
+      "baslik": "Taksicilere hasılatın %10’u üzerinden kazanç tespiti imkânı",
+      "metin": "Hasılatının tamamını taksi mali cihazıyla belgeleyen taksiciler, yazılı talepte bulunursa kazançlarını gider düşmeden gayrisafi hasılatın %10’u olarak belirleyebilecek. Usul talebi izleyen yılın başından başlar, en çok 3 yıl sürer ve 2 yıl dolmadan çıkılamaz. 2027’de yararlanmak için talebin 2026 içinde vergi dairesine verilmesi gerekiyor.",
+      "kaynak": {
+        "ad": "Gelir Vergisi Genel Tebliği Seri No: 336 (RG 18.12.2026)",
+        "url": "https://www.alomaliye.com/2026/12/18/gelir-vergisi-genel-tebligi-seri-no-336/"
+      }
+    },
+    {
+      "id": "gekap-2027-1",
+      "tarih": "2026-12-18",
+      "etiket": "VERGİ",
+      "baslik": "Geri kazanım katılım payları 2027 için %27,83 artırıldı",
+      "metin": "Poşet, lastik, akü, madeni yağ, elektronik eşya ve ilaç gibi ürünlerde ödenen geri kazanım katılım payı tutarları 2026 yeniden değerleme oranı esas alınarak güncellendi. Yeni tutarlar 1 Ocak 2027’den itibaren uygulanacak; bu ürünleri piyasaya süren ve ithal eden işletmeler beyanlarında yeni tutarları kullanmalı.",
+      "kaynak": {
+        "ad": "Geri Kazanım Katılım Payı Tutarları Tebliği 2027/1 (RG 18.12.2026)",
+        "url": "https://www.alomaliye.com/2026/12/18/geri-kazanim-katilim-payi-tutarlari-tebligi-2027-1/"
+      }
+    },
+    {
+      "id": "tcmb-reeskont-avans-2026-12",
+      "tarih": "2026-12-17",
+      "etiket": "VERGİ",
+      "baslik": "Avans faizi %37,75’e, reeskont oranı %36,75’e indi",
+      "metin": "Merkez Bankası, 17 Aralık 2026’dan itibaren avans faizini %39,75’ten %37,75’e, reeskont oranını %38,75’ten %36,75’e indirdi. Yıl sonuna kadar yeni bir değişiklik olmazsa, üzerinde faiz oranı yazmayan TL senet ve vadeli çeklerin 31.12.2026 reeskontunda %37,75 kullanılacak. Aynı varsayımla 2027’de kanuni faiz %31’den %29,40’a iner.",
+      "kaynak": {
+        "ad": "TCMB Tebliği · RG 17.12.2026 (Sayı 33463)",
+        "url": "https://www.alomaliye.com/2026/12/17/reeskont-ve-avans-islemlerinde-uygulanacak-faiz-oranlari-17-12-2026/"
+      }
+    },
+    {
+      "id": "aym-karsi-vekalet-kdv-tevkifati",
+      "tarih": "2026-12-17",
+      "etiket": "VERGİ",
+      "baslik": "AYM: karşı vekâlet ücretinde KDV tevkifatı hak ihlali değil",
+      "metin": "Bir avukat, sigorta şirketinin ödediği karşı vekâlet ücretinden KDV kesmesinin mülkiyet hakkını ihlal ettiğini öne sürmüştü. Anayasa Mahkemesi, kesintinin KDV Kanunu’nda öngörülebilir bir dayanağı bulunduğunu belirterek ihlal görmedi. Karar yeni bir yükümlülük getirmiyor; mevcut uygulama sürüyor.",
+      "kaynak": {
+        "ad": "AYM kararı, Başvuru No: 2024/59944 · RG 17.12.2026 (Sayı 33463)",
+        "url": "https://ozbekcpa.com/tr/karsi-vekalet-ucretlerinin-kdv-ye-tabi-tutulmasi-mulkiyet-hakki-ihlali-sayilmadi/"
+      }
+    },
+    {
+      "id": "vergi-borclulari-listesi-gib-2026",
+      "tarih": "2026-12-16",
+      "etiket": "VERGİ",
+      "baslik": "5 milyon TL üzeri vergi borçluları listesi GİB sitesinde",
+      "metin": "GİB, vadesi geçmiş borcu 5 milyon TL’yi aşan mükelleflerin ve bu tutarı aşan kesinleşmiş tarhiyatların listesini yayımladı. Listede 17.870 gerçek ve 61.341 tüzel kişi olmak üzere 79.211 borçlu var; toplam borç yaklaşık 2 trilyon 275 milyar TL. Listeler 30 Aralık 2026’ya kadar GİB’in internet sitesinde ilanda kalacak.",
+      "kaynak": {
+        "ad": "GİB duyurusu 16.12.2026 · VUK Genel Tebliği Sıra No: 597 · Yeni Şafak",
+        "url": "https://www.yenisafak.com/galeri/ekonomi/gib-vergi-yuzsuzleri-listesini-acikladi-sirketler-ve-isimler-belli-oldu-4883480"
+      }
+    },
+    {
+      "id": "vuk-600-ynokc-kagit-cikti",
+      "tarih": "2026-12-16",
+      "etiket": "E-BELGE",
+      "onemli": true,
+      "baslik": "Yazarkasadan kesilen e-Belgede kâğıt çıktı zorunlu oluyor",
+      "metin": "1 Ocak 2027’den itibaren ödeme, e-Belge düzenleyebilen yeni nesil yazarkasadan alınırsa belgenin kâğıt çıktısı da cihazdan alınıp müşteriye verilecek. Nakit ya da kart fark etmiyor. 16 Aralık 2026’da yürürlüğe giren 601 sıra no.lu Tebliğe göre yerel serviste onarılamayan cihaz için üretici veya ithalatçının onarım süresi en fazla 10 gün.",
+      "kaynak": {
+        "ad": "VUK Genel Tebliği Sıra No: 600 · RG 16.12.2026 (Sayı 33462)",
+        "url": "https://www.alomaliye.com/2026/12/16/vergi-usul-kanunu-genel-tebligi-sira-no-600/"
+      }
+    },
+    {
+      "id": "perakende-eticaret-cezalari-2027",
+      "tarih": "2026-12-16",
+      "etiket": "ŞİRKETLER",
+      "baslik": "Perakende ve e-ticarette 2027 cezaları %27,83 arttı",
+      "metin": "6585 ve 6563 sayılı kanunlardaki idari para cezalarının 1 Ocak 2027’den itibaren uygulanacak tutarları açıklandı. Fahiş fiyat artışının cezası 230.882 – 2.308.836 TL, stokçuluğun cezası 2.308.836 – 27.706.040 TL oldu. Onay almadan ticari SMS ya da e-posta göndermenin cezası 3.654 – 18.291 TL; aynı anda birden fazla kişiye gönderilirse on katına kadar çıkabiliyor.",
+      "kaynak": {
+        "ad": "Ticaret Bakanlığı tebliğleri · RG 16.12.2026 (Sayı 33462) · Dünya Gazetesi",
+        "url": "https://www.dunya.com/ekonomi/marketlere-ve-e-ticaret-sitelerine-yeni-ceza-tarifesi-stokculukta-ceza-27-milyon-lirayi-asacak-haberi-851130"
+      }
+    },
+    {
+      "id": "kv-beyannamesi-e-beyan-test-2026",
+      "tarih": "2026-12-15",
+      "etiket": "VERGİ",
+      "baslik": "Kurumlar vergisi beyannamesi e-Beyan Test’te açıldı",
+      "metin": "GİB, 0010 kodlu kurumlar vergisi beyannamesini Dijital Vergi Dairesi’ndeki “e-Beyan Test” bölümünde denemeye açtı. e-Beyanname yetkisi olan mükellefler ve meslek mensupları kendi şifreleriyle girip deneyebiliyor. 2026 yılı beyannamesinin gerçek uygulamada 1 Nisan 2027’de açılması planlanıyor.",
+      "kaynak": {
+        "ad": "Dijital Vergi Dairesi duyurusu 15.12.2026 · MuhasebeTR",
+        "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7279"
+      }
+    },
+    {
+      "id": "hal-hakem-siniri-2027",
+      "tarih": "2026-12-15",
+      "etiket": "ŞİRKETLER",
+      "baslik": "Hal hakem heyetine zorunlu başvuru sınırı 1.422.886,56 TL oldu",
+      "metin": "Sebze ve meyve ticaretinde (5957 sayılı Kanun) hal hakem heyetine başvurunun zorunlu olduğu parasal sınır, %27,83 yeniden değerleme oranıyla artırıldı. 1 Ocak 2027’den itibaren 1.422.886,56 TL’nin altındaki uyuşmazlıklarda önce heyete gidilecek. Bu tutar ve üzerindeki uyuşmazlıklarda heyet kararı asliye ticaret mahkemesinde delil olarak kullanılabilecek.",
+      "kaynak": {
+        "ad": "Ticaret Bakanlığı Tebliği · RG 15.12.2026 (Sayı 33461)",
+        "url": "https://www.alomaliye.com/2026/12/15/5957-sayili-hal-kanununda-parasal-sinirlarin-artirilmasina-iliskin-teblig/"
+      }
+    },
+    {
+      "id": "otv-bira-asgari-maktu-2026-12",
+      "tarih": "2026-12-13",
+      "etiket": "VERGİ",
+      "baslik": "Birada asgari maktu ÖTV 17,8270 TL’ye çıktı",
+      "metin": "13 Aralık 2026 tarihli Resmî Gazete’de yayımlanan Cumhurbaşkanı Kararıyla malttan üretilen biralarda asgari maktu ÖTV tutarı 14,4937 TL’den 17,8270 TL’ye yükseltildi (yaklaşık %23). %63’lük nispi oran değişmedi. Yeni tutar yayım günü yürürlüğe girdi; üretici, ithalatçı ve satıcıların fiyat ve beyan hesaplarını güncellemesi gerekiyor.",
+      "kaynak": {
+        "ad": "Resmî Gazete 13.12.2026 (Sayı 33459) · Dünya Gazetesi",
+        "url": "https://www.dunya.com/ekonomi/birada-otv-artisi-yeni-karar-resmi-gazetede-yayimlandi-haberi-850799"
+      }
+    },
+    {
+      "id": "7599-gss-2017-oncesi-silindi",
+      "tarih": "2026-12-10",
+      "etiket": "SGK",
+      "baslik": "2017 öncesi ödenmemiş GSS primleri silindi",
+      "metin": "5510 sayılı Kanun 60/1-(g) kapsamındaki genel sağlık sigortalılarının 1 Ocak 2017’den önceki dönemlere ait ödenmemiş primleri, gecikme cezası ve zammıyla birlikte tahsil edilmeyecek. Başvuru şartı yok; önceden ödenen tutarlar iade ya da mahsup edilmiyor. 4/a, 4/b prim borçları ve 2017 sonrası GSS borçları kapsam dışında.",
+      "kaynak": {
+        "ad": "7599 sayılı Kanun · RG 10.12.2026",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
+      }
+    },
+    {
+      "id": "7599-06111-2028",
+      "tarih": "2026-12-10",
+      "etiket": "SGK",
+      "baslik": "06111 istihdam teşvikinde işe alım süresi 31.12.2028’e uzadı",
+      "metin": "Genç, kadın ve mesleki belgeli işsizlerin ilave istihdamında uygulanan prim teşvikinin (4447 geçici 10) işe alım süresi 31.12.2026’dan 31.12.2028’e uzatıldı. Cumhurbaşkanı bu süreyi 31.12.2029’a kadar uzatabilecek. İlave istihdam, son 6 ay işsizlik ve bildirgelerin zamanında verilmesi gibi şartlar aynen sürüyor.",
+      "kaynak": {
+        "ad": "7599 sayılı Kanun · RG 10.12.2026",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
+      }
+    },
+    {
+      "id": "7599-kv-12-5-rafineri-tutun-alkol",
+      "tarih": "2026-12-10",
+      "etiket": "VERGİ",
+      "baslik": "Rafineri ve tütün-alkol üreticileri %12,5 KV oranından çıkarıldı",
+      "metin": "Sanayi sicil belgeli kurumların üretim kazancına 2027’den itibaren uygulanacak %12,5 kurumlar vergisi oranından kıymetli maden ve petrol rafinerileri ile tütün mamulü ve alkollü içki üreticileri yararlanamayacak. Bu kurumlar 2027 dönemi kazançlarını (2027/1. geçici vergi dahil) genel oranla vergilendirecek.",
+      "kaynak": {
+        "ad": "7599 sayılı Kanun · RG 10.12.2026",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
+      }
+    },
+    {
+      "id": "cbk-12107-bahamalar-curacao-30",
+      "tarih": "2026-12-10",
+      "etiket": "VERGİ",
+      "onemli": true,
+      "baslik": "Bahamalar ve Curaçao’ya ödemelerde 1 Ocak 2027’den itibaren %30 kesinti",
+      "metin": "12107 sayılı Cumhurbaşkanı Kararı ile GVK 94/2 ve KVK 30/7’deki zararlı vergi rekabeti listesi ilk kez belirlendi: Bahamalar ve Curaçao. Bu ülkelerde yerleşik ya da faaliyette olanlara yapılan ödemelerden 1 Ocak 2027’den itibaren kural olarak %30 kesinti yapılacak. Emsaline uygun bedelle alınan mal ve iştirak hisseleri için oran %0.",
+      "kaynak": {
+        "ad": "Cumhurbaşkanı Kararı 12107 · RG 10.12.2026/33456",
+        "url": "https://www.alomaliye.com/2026/12/10/cumhurbaskani-karari-karar-sayisi-12107/"
+      }
+    },
+    {
+      "id": "ttk-idari-para-cezalari-2027",
+      "tarih": "2026-12-10",
+      "etiket": "ŞİRKETLER",
+      "baslik": "TTK idari para cezaları 2027 için %27,83 artırıldı",
+      "metin": "Ticaret Bakanlığı, Türk Ticaret Kanunu’na göre 2027’de uygulanacak idari para cezalarını yayımladı. Tutarlar yeniden değerleme oranı kadar arttı; örneğin TTK 562/1 kapsamındaki ceza 113.764 TL oldu. Yeni tutarlar 1 Ocak 2027’den itibaren işlenen fiillere uygulanacak.",
+      "kaynak": {
+        "ad": "TTK 2027 İdari Para Cezaları Tebliği · RG 10.12.2026/33456",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.htm"
+      }
+    },
+    {
+      "id": "arac-kiralama-yonetmelik-2027",
+      "tarih": "2026-12-07",
+      "etiket": "ŞİRKETLER",
+      "baslik": "Araç kiralama yönetmeliği 1 Ocak 2027’de yürürlüğe giriyor",
+      "metin": "Ticaret Bakanlığı, 15 Ağustos 2026 tarihli Resmî Gazete’de yayımlanan Motorlu Kara Taşıtlarının Kiralanması Hakkında Yönetmeliğin 1 Ocak 2027’de uygulanmaya başlayacağını hatırlattı. Depozito kiralama süresine göre sınırlanıyor (6 güne kadar en çok 3 günlük, 7–29 gün için en çok 7 günlük kira bedeli) ve sözleşme bitiminden sonra 7 gün içinde iade edilmesi gerekiyor. Mevcut kiralama işletmeleri yetki belgesini 1 Temmuz 2027’ye kadar almak zorunda.",
+      "kaynak": {
+        "ad": "Ticaret Bakanlığı açıklaması (07.12.2026) · RG 15.08.2026/33341",
+        "url": "https://www.ekonomist.com.tr/gundem/arac-kiralamada-yeni-donem-basliyor-1-ocak-2027-den-itibaren-neler-degisecek--81672"
+      }
+    },
+    {
+      "id": "dvd-e-belge-bilgilerim",
+      "tarih": "2026-12-04",
+      "etiket": "E-BELGE",
+      "baslik": "Dijital Vergi Dairesi’nde “e-Belge Bilgilerim” menüsü açıldı",
+      "metin": "GİB, Dijital Vergi Dairesi’ne “e-Belge Bilgilerim” adlı yeni bir menü ekledi. Sisteme giriş yapan kullanıcılar adlarına düzenlenen e-Arşiv faturaları ve e-Serbest Meslek Makbuzlarını bu menüden görüntüleyebiliyor. Kayıt dışı belge kontrolü ve gider belgelerinin takibi için pratik bir araç.",
+      "kaynak": {
+        "ad": "GİB Dijital Vergi Dairesi duyurusu (04.12.2026)",
+        "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7274"
+      }
+    },
+    {
+      "id": "sgk-2026-24-tecil-18",
+      "tarih": "2026-12-03",
+      "etiket": "SGK",
+      "onemli": true,
+      "baslik": "SGK prim borçlarına da %18 faizle 72 aya kadar tecil: son gün 1 Şubat",
+      "metin": "SGK’nın 2026/24 sayılı Genelgesiyle Kasım 2026 ve önceki dönemlere ait prim, işsizlik sigortası primi ve kesinleşmiş idari para cezası borçları yıllık %18 faizle tecil edilebilecek. Likidite oranı 0,50’nin üzerindeyse en çok 48, altındaysa 72 eşit taksit uygulanıyor. Başvuru ve ilk taksitin ödenmesi için son gün 1 Şubat 2027; süren tecillerde faiz 3 Aralık 2026’dan itibaren başvurusuz %18’e indi.",
+      "kaynak": {
+        "ad": "SGK Genelgesi 2026/24 (03.12.2026)",
+        "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7273"
+      }
+    },
+    {
+      "id": "tahsilat-b21-tecil-18",
+      "tarih": "2026-12-03",
+      "etiket": "VERGİ",
+      "onemli": true,
+      "baslik": "Vergi borçlarına %18 faizle 72 aya kadar taksit: başvuru 5 Şubat 2027",
+      "metin": "Vadesi 30 Kasım 2026’ya kadar gelmiş vergi dairesi borçları, 5 Şubat 2027’ye kadar başvurulursa yıllık %18 tecil faiziyle taksitlendirilebilecek. Taksit sayısı borç türüne ve mükellefin durumuna göre 36 ile 72 arasında değişiyor; ÖTV, BSMV ve 2026 geçici vergileri kapsam dışı. Hâlen ödenen teciller de 3 Aralık 2026’dan itibaren başvuru aranmadan %18 faize geçiyor.",
+      "kaynak": {
+        "ad": "Tahsilat Genel Tebliği Seri: B Sıra No: 21 (RG 03.12.2026/33449)",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-4.htm"
+      }
+    },
+    {
+      "id": "kira-artis-aralik-2026",
+      "tarih": "2026-12-03",
+      "etiket": "VERGİ",
+      "baslik": "Aralık kira yenilemelerinde azami artış %31,13",
+      "metin": "TÜİK’in Kasım 2026 enflasyon verisiyle 12 aylık TÜFE ortalaması %31,13 oldu. Aralık 2026’da yenilenen konut ve işyeri kira sözleşmelerinde artış bu oranı geçemez; sözleşmede daha düşük oran varsa o uygulanır. Kasım ayında TÜFE aylık %1,11, yıllık %30,08 arttı.",
+      "kaynak": {
+        "ad": "TÜİK Tüketici Fiyat Endeksi, Kasım 2026",
+        "url": "https://www.alomaliye.com/2026/12/03/enflasyon-rakamlari-tufe-kasim-2026/"
+      }
+    },
+    {
+      "id": "gecikme-zammi-3-2-tecil-29",
+      "tarih": "2026-11-27",
+      "etiket": "VERGİ · SGK",
+      "onemli": true,
+      "baslik": "Gecikme zammı aylık %3,2’ye, tecil faizi yıllık %29’a indi",
+      "metin": "27 Kasım 2026’dan itibaren vadesinde ödenmeyen vergi ve SGK gibi kamu alacaklarında gecikme zammı her ay için %3,7 yerine %3,2 uygulanıyor; gecikme faizi ve pişmanlık zammı da bu orana bağlı. Tecil faizi yıllık %39’dan %29’a düştü. 27 Kasım’dan önceki süreler eski, sonrası yeni oranla hesaplanır.",
+      "kaynak": {
+        "ad": "Resmî Gazete 27.11.2026 · CBK 12028 ve Tahsilat Genel Tebliği C-10",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf"
+      }
+    },
+    {
+      "id": "aym-kidem-tavani-ret-2026",
+      "tarih": "2026-11-30",
+      "etiket": "ÇALIŞMA",
+      "baslik": "AYM: kıdem tazminatı tavanı Anayasa’ya aykırı değil",
+      "metin": "Anayasa Mahkemesi, 1475 sayılı İş Kanunu’nun 14. maddesindeki kıdem tazminatı üst sınırının iptali istemini reddetti. Kıdem tazminatı hesaplarında tavan uygulaması aynen sürüyor.",
+      "kaynak": {
+        "ad": "Resmî Gazete 30.11.2026 · AYM E: 2025/149, K: 2026/159",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf"
+      }
+    },
+    {
+      "id": "taksi-mali-cihaz-25-aralik",
+      "tarih": "2026-11-13",
+      "etiket": "VERGİ",
+      "onemli": true,
+      "baslik": "Taksi mali cihazına geçişte son tarih 25 Aralık 2026 oldu",
+      "metin": "GİB, taksi işletmecilerinin onaylı taksi mali cihazını alıp kullanmaya başlaması için tanınan süreyi 16 Kasım’dan 25 Aralık 2026’ya uzattı. Basit usul dahil tüm taksi işletmecilerini kapsıyor; yalnızca sipariş vermek yeterli sayılmıyor, cihazın bu tarihe kadar kullanımda olması gerekiyor. Yükümlülük kaldırılmadı, yalnızca geçiş süresi değişti.",
+      "kaynak": {
+        "ad": "GİB · 591 Sıra No.lu VUK Genel Tebliğine İlişkin Süre Uzatım Duyurusu",
+        "url": "https://dijital.gib.gov.tr/duyurular"
+      }
+    }
+  ]
 }
