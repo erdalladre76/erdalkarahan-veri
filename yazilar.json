@@ -1,6 +1,107 @@
 {
  "yazilar": [
   {
+   "slug": "taksi-kdv-hasilat-esasli-yuzde-1-5-kdvk-38-12144-cbk-2027",
+   "baslik": "Taksicilere KDV’de Hasılat Esaslı Usul: 1 Ocak 2027’den İtibaren KDV Dahil Hasılatın %1,5’i (12144 Sayılı Cumhurbaşkanı Kararı)",
+   "ozet": "24 Aralık 2026 tarihli Resmî Gazete’de yayımlanan 12144 sayılı Cumhurbaşkanı Kararıyla, hasılatının tamamını taksi mali cihazıyla belgeleyen taksi işletmeleri için KDV’de hasılat esaslı vergilendirme oranı %1,5 olarak belirlendi. Usulün nasıl işlediğini, örnek hesabı, muhasebe kaydını ve gelir vergisindeki %10’luk usulle ilişkisini derledik.",
+   "tarih": "2026-12-24",
+   "etiketler": [
+    "KDV",
+    "Hasılat esaslı vergilendirme",
+    "Taksi",
+    "Taksi mali cihazı",
+    "KDVK 38",
+    "Mevzuat"
+   ],
+   "bolumler": [
+    {
+     "baslik": "ÖNCE KISA CEVAP",
+     "liste": [
+      "Taksi ile yolcu taşıyan ve hasılatının tamamını taksi mali cihazıyla belgeleyen mükellefler için KDV’de hasılat esaslı vergilendirme oranı %1,5 olarak belirlendi (12144 sayılı Cumhurbaşkanı Kararı, RG 24.12.2026; 718 sayılı Kararda değişiklik).",
+      "Dayanak KDV Kanunu’nun 38. maddesi: bu usulde vergi, KDV dahil hasılata Cumhurbaşkanınca belirlenen oran uygulanarak hesaplanır ve indirilecek KDV ile ilişkilendirilmeden beyan edilip ödenir.",
+      "Düzenleme 1 Ocak 2027’de yürürlüğe giriyor.",
+      "Kararın kapsamına girmeyen başka bir faaliyeti de bulunan mükellefler bu usulden yararlanamaz."
+     ]
+    },
+    {
+     "baslik": "USUL NASIL İŞLER?",
+     "paragraflar": [
+      "Genel usulde taksici yolcudan tahsil ettiği bedel üzerinden KDV hesaplar, yakıt, bakım, lastik, araç alımı gibi alışlarında ödediği KDV’yi indirir ve aradaki farkı öder. Hasılat esaslı usulde ise indirim mekanizması çalışmaz: dönemin KDV dahil hasılatının %1,5’i, ödenecek KDV olarak beyan edilir.",
+      "KDV Kanunu’nun 38. maddesine göre bu usul talebe bağlıdır ve usule giren mükellef en az iki yıl geçmeden çıkamaz. Alış belgelerinde yer alan KDV ile bu usulde beyan edilip ödenen KDV, işlemin niteliğine göre gider ya da maliyet olarak dikkate alınır; yolcudan tahsil edilen KDV ise hasılatın parçası olarak gelir yazılır.",
+      "Bu usul daha önce otobüs ve dolmuş gibi şehir içi yolcu taşımacılığında hasılatını elektronik ücret toplama sistemleriyle elde edenler için %1,5 oranıyla uygulanıyordu. 12144 sayılı Kararla taksiler de aynı orana bağlandı."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK HESAP",
+     "liste": [
+      "Varsayımsal rakamlar: Bir taksicinin Ocak 2027’de taksi mali cihazıyla belgelenmiş KDV dahil hasılatı 120.000 TL, aynı ay yakıt ve bakım alışlarında ödediği KDV 9.000 TL olsun.",
+      "Hasılat esaslı usulde ödenecek KDV: 120.000 × %1,5 = 1.800 TL. 9.000 TL’lik alış KDV’si indirilmez; gider olarak dikkate alınır.",
+      "Genel usuldeki sonuç, yolcu taşıma bedeline uygulanan KDV oranına ve dönemin alış KDV’sine göre değişir; araç yenileme gibi yüksek KDV’li alış yapılan dönemlerde genel usulde devreden KDV oluşabilir. Karar vermeden önce kendi yıllık hasılatınız ve alışlarınızla iki hesabı da yapın; usule girdikten sonra iki yıl çıkış yasağı olduğunu unutmayın."
+     ]
+    },
+    {
+     "baslik": "MUHASEBE KAYDI",
+     "paragraflar": [
+      "Örnekteki Ocak 2027 hasılatı ve beyan edilen KDV için (işletme hesabı esasında aynı tutarlar gelir ve gider sütunlarına yazılır):"
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "100 Kasa / 102 Bankalar",
+       "120.000,00",
+       ""
+      ],
+      [
+       "600 Yurt İçi Satışlar",
+       "",
+       "120.000,00"
+      ],
+      [
+       "770 Genel Yönetim Giderleri (hasılat esaslı KDV)",
+       "1.800,00",
+       ""
+      ],
+      [
+       "360 Ödenecek Vergi ve Fonlar",
+       "",
+       "1.800,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "GELİR VERGİSİNDEKİ %10’LUK USULLE İLİŞKİSİ",
+     "liste": [
+      "18 Aralık 2026’da yayımlanan 336 seri no.lu Gelir Vergisi Genel Tebliğiyle taksicilere, talep etmeleri hâlinde kazançlarını gayrisafi hasılatın %10’u olarak belirleme imkânı getirilmişti (GVK 113). Bu usulde 2027’den yararlanmak için yazılı talebin en geç 31 Aralık 2026’da vergi dairesine verilmesi gerekiyor.",
+      "KDV’deki %1,5’lik usul ile gelir vergisindeki %10’luk usul ayrı düzenlemelerdir; her ikisinde de şart, hasılatın tamamının taksi mali cihazıyla belgelenmesidir.",
+      "KDV usulüne geçiş için başvuru şekli ve zamanı konusunda GİB’in uygulama düzenlemesini ve bağlı olduğunuz vergi dairesinin yönlendirmesini takip edin; düzenleme yayımlandığında bu yazı güncellenecektir."
+     ]
+    },
+    {
+     "baslik": "YIL BİTMEDEN YAPILACAKLAR",
+     "liste": [
+      "Taksi mali cihazınızı 25 Aralık 2026’ya kadar kullanmaya başlayın; cihaz olmadan iki usulden de yararlanılamaz.",
+      "Gelir vergisinde %10’luk usulü istiyorsanız talebinizi 31 Aralık 2026’ya kadar vergi dairesine verin.",
+      "KDV’de hasılat esaslı usul için vergi dairenize başvuru şeklini sorun; taksi dışında başka bir faaliyetiniz varsa usulden yararlanamayacağınızı hesaba katın."
+     ]
+    },
+    {
+     "baslik": "NOT",
+     "paragraflar": [
+      "Yazıdaki rakamlar örnektir. Bağlayıcı olan Resmî Gazete’de yayımlanan Karar metnidir; somut durumunuzu mali müşavirinizle birlikte değerlendirin."
+     ]
+    }
+   ],
+   "kaynaklar": [
+    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-16.pdf",
+    "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3065&MevzuatTur=1&MevzuatTertip=5",
+    "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm"
+   ]
+  },
+  {
    "slug": "yil-sonu-kur-degerlemesi-vuk-280-doviz-alis-kuru-kambiyo-kari-zarari-2026",
    "baslik": "2026 Yıl Sonu Kur Değerlemesi: Döviz Hesapları, Alacak ve Borçlar Hangi Kurla Değerlenir, Kambiyo Kârı ve Zararı Nasıl Kaydedilir?",
    "ozet": "Bilanço esasına göre defter tutan işletmeler 31 Aralık 2026 itibarıyla kasadaki ve bankadaki dövizlerini, döviz cinsinden alacak ve borçlarını Vergi Usul Kanunu’nun 280 ve 285. maddelerine göre değerler. Hangi kurun kullanılacağını, örnek hesabı, muhasebe kayıtlarını ve KDV açısından dikkat edilecek noktaları derledik.",
@@ -445,7 +546,7 @@
       "Usulden yararlananlar taşımacılık faaliyetine ilişkin gider ve maliyetleri kazançlarından düşemez.",
       "Başka bir faaliyetiniz de varsa, taksi faaliyetinin giderlerini o faaliyetin kazancından da düşemezsiniz. Ortak genel giderler, cari yıldaki maliyet oranına göre faaliyetler arasında dağıtılır.",
       "Taksi hasılatı ile diğer faaliyetlerin hasılat, maliyet ve giderleri kayıtlarda ayrı izlenmelidir.",
-      "Usul yalnız gelir ya da kurumlar vergisi kazancının tespitine ilişkindir; KDV ve diğer beyan yükümlülükleri ayrıca devam eder.",
+      "Bu usul yalnız gelir ya da kurumlar vergisi kazancının tespitine ilişkindir. KDV’de ise ayrı bir düzenlemeyle (12144 sayılı Cumhurbaşkanı Kararı, RG 24.12.2026) 1 Ocak 2027’den itibaren hasılatının tamamını taksi mali cihazıyla belgeleyen taksiciler için KDV dahil hasılatın %1,5’i oranında hasılat esaslı KDV usulü açıldı; ayrıntılar “Taksicilere KDV’de Hasılat Esaslı Usul” yazımızda.",
       "Cumhurbaşkanı %10 oranını iki katına kadar artırmaya, yarısına kadar indirmeye ya da kanuni orana getirmeye yetkilidir; oran değişirse bu yazı güncellenecektir."
      ]
     },
