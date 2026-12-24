@@ -1,6 +1,30 @@
 {
- "guncelleme": "2026-12-23",
+ "guncelleme": "2026-12-24",
  "hap": [
+  {
+   "id": "cbk-12144-taksi-kdv-hasilat-1-5",
+   "tarih": "2026-12-24",
+   "etiket": "VERGİ",
+   "onemli": true,
+   "baslik": "Taksilerde KDV’de hasılat esaslı oran %1,5 olarak belirlendi",
+   "metin": "Yolcu taşıyan ve hasılatının tamamını taksi mali cihazıyla belgeleyen taksi işletmeleri, 1 Ocak 2027’den itibaren KDV’yi talep ederlerse KDV dahil hasılatın %1,5’i üzerinden, indirim yapmadan ödeyebilecek. Kapsam dışında başka faaliyeti bulunanlar bu usulden yararlanamıyor. Usule girenler en az iki yıl çıkamıyor.",
+   "kaynak": {
+    "ad": "12144 sayılı Cumhurbaşkanı Kararı (RG 24.12.2026, 33470)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-16.pdf"
+   }
+  },
+  {
+   "id": "cbk-12145-imalat-5-puan-2027",
+   "tarih": "2026-12-24",
+   "etiket": "SGK",
+   "onemli": true,
+   "baslik": "İmalatta 5 puanlık SGK prim indirimi 2027 sonuna uzatıldı",
+   "metin": "5510 sayılı Kanunun geçici 108. maddesinin süresi 31 Aralık 2026’dan 31 Aralık 2027’ye uzatıldı. Böylece 81/1-(ı) şartlarını taşıyan imalat sektörü işverenleri 2027 boyunca da MYÖ işveren hissesinde 5 puan indirim uygulayabilecek; diğer sektörlerde indirim 2 puan olarak devam ediyor.",
+   "kaynak": {
+    "ad": "12145 sayılı Cumhurbaşkanı Kararı (RG 24.12.2026, 33470)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-17.pdf"
+   }
+  },
   {
    "id": "asgari-ucret-2027",
    "tarih": "2026-12-22",
@@ -239,17 +263,6 @@
    }
   },
   {
-   "id": "kira-artis-aralik-2026",
-   "tarih": "2026-12-03",
-   "etiket": "VERGİ",
-   "baslik": "Aralık kira yenilemelerinde azami artış %31,13",
-   "metin": "TÜİK’in Kasım 2026 enflasyon verisiyle 12 aylık TÜFE ortalaması %31,13 oldu. Aralık 2026’da yenilenen konut ve işyeri kira sözleşmelerinde artış bu oranı geçemez; sözleşmede daha düşük oran varsa o uygulanır. Kasım ayında TÜFE aylık %1,11, yıllık %30,08 arttı.",
-   "kaynak": {
-    "ad": "TÜİK Tüketici Fiyat Endeksi, Kasım 2026",
-    "url": "https://www.alomaliye.com/2026/12/03/enflasyon-rakamlari-tufe-kasim-2026/"
-   }
-  },
-  {
    "id": "gecikme-zammi-3-2-tecil-29",
    "tarih": "2026-11-27",
    "etiket": "VERGİ · SGK",
@@ -259,17 +272,6 @@
    "kaynak": {
     "ad": "Resmî Gazete 27.11.2026 · CBK 12028 ve Tahsilat Genel Tebliği C-10",
     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf"
-   }
-  },
-  {
-   "id": "aym-kidem-tavani-ret-2026",
-   "tarih": "2026-11-30",
-   "etiket": "ÇALIŞMA",
-   "baslik": "AYM: kıdem tazminatı tavanı Anayasa’ya aykırı değil",
-   "metin": "Anayasa Mahkemesi, 1475 sayılı İş Kanunu’nun 14. maddesindeki kıdem tazminatı üst sınırının iptali istemini reddetti. Kıdem tazminatı hesaplarında tavan uygulaması aynen sürüyor.",
-   "kaynak": {
-    "ad": "Resmî Gazete 30.11.2026 · AYM E: 2025/149, K: 2026/159",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf"
    }
   },
   {
