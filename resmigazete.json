@@ -1,7 +1,78 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-24",
+  "guncelleme": "2026-12-25",
   "gunler": [
+    {
+      "tarih": "2026-12-25",
+      "sayi": "33471",
+      "url": "https://www.resmigazete.gov.tr/25.12.2026",
+      "ozet": "2027 asgari ücreti yayımlandı; tüketici idari para cezaları ve tüketici hakem heyeti sınırları güncellendi, gümrük, ikinci el araç ticareti ve işkolları düzenlemelerinde değişiklik yapıldı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "ÇALIŞMA",
+          "onemli": true,
+          "baslik": "2027 asgari ücreti yayımlandı",
+          "metin": "Asgari Ücret Tespit Komisyonu kararına göre 1 Ocak 2027'den itibaren aylık brüt asgari ücret 42.966 TL, net asgari ücret 36.521,10 TL olacak. Bordro ve SGK prim hesaplarının yeni tutara göre güncellenmesi gerekiyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf"
+        },
+        {
+          "etiket": "TİCARET",
+          "onemli": true,
+          "baslik": "2027 tüketici idari para cezaları",
+          "metin": "6502 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında 2027 yılında uygulanacak idari para cezaları yeniden belirlendi; tutarlar artırıldı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-9.htm"
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "Tüketici hakem heyeti parasal sınırları",
+          "metin": "Tüketici hakem heyetlerine başvuruda geçerli parasal sınırlar 2027 için artırıldı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-8.htm"
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "İş yeri dışında kurulan sözleşmeler sınırı",
+          "metin": "İş yeri dışında kurulan sözleşmeler yönetmeliğinin kapsamını belirleyen parasal sınır artırıldı; bu tutarın altındaki satışlar yönetmelik kapsamı dışında kalıyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-10.htm"
+        },
+        {
+          "etiket": "TİCARET",
+          "baslik": "Motorlu kara taşıtları ticareti yönetmeliği",
+          "metin": "İkinci el araç ticaretine ilişkin yönetmelikteki geçiş süreleri bir yıl uzatıldı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-4.htm"
+        },
+        {
+          "etiket": "ÇALIŞMA",
+          "baslik": "İşkolları Yönetmeliğinde değişiklik",
+          "metin": "Ticaret, büro, eğitim ve sağlık gibi bazı işkollarındaki faaliyet sınıflandırmaları değiştirildi; işyerlerinin hangi işkoluna girdiği etkilenebilir.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-1.htm"
+        },
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "Tasfiye eşyasına ek mali yükümlülük",
+          "metin": "Gümrük Kanunu'na göre tasfiye edilecek bazı eşyaya uygulanacak ek mali yükümlülüğün esasları Cumhurbaşkanı kararıyla düzenlendi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-16.pdf"
+        },
+        {
+          "etiket": "GÜMRÜK",
+          "baslik": "Gümrüksüz satış mağazaları yönetmeliği",
+          "metin": "Gümrüksüz satış mağazaları ile depoları arasındaki sevkiyatlarda elektronik bildirim usulü getirildi.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-3.htm"
+        },
+        {
+          "etiket": "ENERJİ",
+          "baslik": "Enerji piyasalarında 2027 idari para cezaları",
+          "metin": "Elektrik, doğal gaz, petrol ve LPG piyasalarında 2027 yılında uygulanacak idari para cezaları ayrı tebliğlerle yeniden belirlendi; akaryakıt ve LPG bayileri gibi işletmeleri ilgilendiriyor.",
+          "url": "https://www.resmigazete.gov.tr/25.12.2026"
+        },
+        {
+          "etiket": "SİGORTA",
+          "baslik": "Tehlikeli maddeler zorunlu sorumluluk sigortası",
+          "metin": "Tehlikeli maddeler ve tüp gaz zorunlu sorumluluk sigortalarının tarife ve talimatında değişiklik yapıldı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-15.htm"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-24",
       "sayi": "33470",
@@ -658,13 +729,6 @@
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261126-4.htm"
         }
       ]
-    },
-    {
-      "tarih": "2026-11-25",
-      "sayi": "33441",
-      "url": "https://www.resmigazete.gov.tr/25.11.2026",
-      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca atama kararları ve iki üniversite yönetmeliği yayımlandı.",
-      "maddeler": []
     }
   ]
 }
