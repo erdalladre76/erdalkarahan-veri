@@ -1,6 +1,29 @@
 {
- "guncelleme": "2026-12-24",
+ "guncelleme": "2026-12-25",
  "hap": [
+  {
+   "id": "taksi-mali-cihaz-31-aralik",
+   "tarih": "2026-12-24",
+   "etiket": "E-BELGE",
+   "onemli": true,
+   "baslik": "Taksi mali cihazına geçiş süresi 31 Aralık 2026’ya uzatıldı",
+   "metin": "GİB, 591 Sıra No.lu VUK Genel Tebliği kapsamında taksi mali cihazı kullanma zorunluluğunun son tarihini 25 Aralık’tan 31 Aralık 2026’ya erteledi. Basit usuldekiler dâhil taksiyle yolcu taşıyan tüm mükellefleri kapsıyor. 1 Ocak 2027’den itibaren geçerli %1,5 hasılat esaslı KDV için de hasılatın bu cihazla belgelenmesi şart.",
+   "kaynak": {
+    "ad": "GİB duyurusu (24.12.2026) · Alomaliye",
+    "url": "https://www.alomaliye.com/2026/12/24/taksi-mali-cihaz-uygulamasinda-sure-uzatildi/"
+   }
+  },
+  {
+   "id": "tuketici-hakem-siniri-2027",
+   "tarih": "2026-12-25",
+   "etiket": "ŞİRKETLER",
+   "baslik": "Tüketici hakem heyetine başvuru sınırı 2027’de 237.000 TL",
+   "metin": "Ticaret Bakanlığı tebliğiyle 1 Ocak 2027’den itibaren değeri 237.000 TL’nin altındaki tüketici uyuşmazlıkları il ve ilçe tüketici hakem heyetlerine götürülecek. Sınır, %27,83 yeniden değerleme oranıyla artırıldı; tüketici kanunundaki idari para cezaları da 2027 için yeniden belirlendi. İş yeri dışında kurulan sözleşmelerde alt sınır 400 TL oldu.",
+   "kaynak": {
+    "ad": "Resmî Gazete 25.12.2026/33471 · Alomaliye",
+    "url": "https://www.alomaliye.com/2026/12/25/2027-yili-tuketici-hakem-heyetlerinde-parasal-sinirlar-artirildi/"
+   }
+  },
   {
    "id": "cbk-12144-taksi-kdv-hasilat-1-5",
    "tarih": "2026-12-24",
@@ -228,17 +251,6 @@
    }
   },
   {
-   "id": "dvd-e-belge-bilgilerim",
-   "tarih": "2026-12-04",
-   "etiket": "E-BELGE",
-   "baslik": "Dijital Vergi Dairesi’nde “e-Belge Bilgilerim” menüsü açıldı",
-   "metin": "GİB, Dijital Vergi Dairesi’ne “e-Belge Bilgilerim” adlı yeni bir menü ekledi. Sisteme giriş yapan kullanıcılar adlarına düzenlenen e-Arşiv faturaları ve e-Serbest Meslek Makbuzlarını bu menüden görüntüleyebiliyor. Kayıt dışı belge kontrolü ve gider belgelerinin takibi için pratik bir araç.",
-   "kaynak": {
-    "ad": "GİB Dijital Vergi Dairesi duyurusu (04.12.2026)",
-    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7274"
-   }
-  },
-  {
    "id": "sgk-2026-24-tecil-18",
    "tarih": "2026-12-03",
    "etiket": "SGK",
@@ -272,18 +284,6 @@
    "kaynak": {
     "ad": "Resmî Gazete 27.11.2026 · CBK 12028 ve Tahsilat Genel Tebliği C-10",
     "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf"
-   }
-  },
-  {
-   "id": "taksi-mali-cihaz-25-aralik",
-   "tarih": "2026-11-13",
-   "etiket": "VERGİ",
-   "onemli": true,
-   "baslik": "Taksi mali cihazına geçişte son tarih 25 Aralık 2026 oldu",
-   "metin": "GİB, taksi işletmecilerinin onaylı taksi mali cihazını alıp kullanmaya başlaması için tanınan süreyi 16 Kasım’dan 25 Aralık 2026’ya uzattı. Basit usul dahil tüm taksi işletmecilerini kapsıyor; yalnızca sipariş vermek yeterli sayılmıyor, cihazın bu tarihe kadar kullanımda olması gerekiyor. Yükümlülük kaldırılmadı, yalnızca geçiş süresi değişti.",
-   "kaynak": {
-    "ad": "GİB · 591 Sıra No.lu VUK Genel Tebliğine İlişkin Süre Uzatım Duyurusu",
-    "url": "https://dijital.gib.gov.tr/duyurular"
    }
   }
  ]
