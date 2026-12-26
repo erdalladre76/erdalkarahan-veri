@@ -1,7 +1,28 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-25",
+  "guncelleme": "2026-12-26",
   "gunler": [
+    {
+      "tarih": "2026-12-26",
+      "sayi": "33472",
+      "url": "https://www.resmigazete.gov.tr/26.12.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok; 2027 bilirkişilik ücret tarifesi ile malvarlığı dondurma kararları yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "MESLEK",
+          "baslik": "2027 bilirkişilik asgari ücret tarifesi",
+          "metin": "Mahkemelerde bilirkişi olarak görev yapanlara 2027 yılında ödenecek asgari ücretleri gösteren tarife yayımlandı; mali müşavir bilirkişileri de ilgilendiriyor.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm"
+        },
+        {
+          "etiket": "FİNANS",
+          "baslik": "Malvarlığı dondurma kararları",
+          "metin": "Bazı kişi ve kuruluşlar için malvarlığının dondurulmasına, bazıları için de dondurmanın kaldırılmasına karar verildi; yükümlüler müşteri kontrollerinde bu listeleri dikkate almalı.",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-10.pdf"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-25",
       "sayi": "33471",
@@ -713,20 +734,6 @@
           "baslik": "AB ile Türkiye'nin yetkilendirilmiş yükümlü programlarının karşılıklı tanınması kararı onaylandı (Karar Sayısı: 12025)",
           "metin": "AB-Türkiye Gümrük İşbirliği Komitesinin, iki tarafın Yetkilendirilmiş Yükümlü Statüsü programlarının karşılıklı tanınmasına ilişkin 16 Temmuz 2026 tarihli ve 1/2026 sayılı kararı onaylanarak yayımlandı.",
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-12.pdf"
-        }
-      ]
-    },
-    {
-      "tarih": "2026-11-26",
-      "sayi": "33442",
-      "url": "https://www.resmigazete.gov.tr/26.11.2026",
-      "ozet": "Çin ve Tayland menşeli plastik bebek beslenme ve bakım ürünlerinin ithalatındaki dampinge karşı önlemin sürdürülmesine karar verildi; vergi ve SGK tarafında düzenleme yok.",
-      "maddeler": [
-        {
-          "etiket": "GÜMRÜK",
-          "baslik": "Bebek ürünleri ithalatında dampinge karşı önlem sürüyor (Tebliğ No: 2026/33)",
-          "metin": "Çin ve Tayland menşeli plastik emzik, biberon ve diğer bebek beslenme-bakım ürünlerine ilişkin nihai gözden geçirme soruşturması tamamlandı; mevcut dampinge karşı önlemin uygulanmaya devam etmesine karar verildi. Tebliğ yayımı tarihinde yürürlüğe girdi; önlem kural olarak 5 yıl geçerli, tutarlar tebliğdeki tabloda yer alıyor.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261126-4.htm"
         }
       ]
     }
