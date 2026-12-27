@@ -20,7 +20,8 @@
       "Taksi ile yolcu taşıyan ve hasılatının tamamını taksi mali cihazıyla belgeleyen mükellefler için KDV’de hasılat esaslı vergilendirme oranı %1,5 olarak belirlendi (12144 sayılı Cumhurbaşkanı Kararı, RG 24.12.2026; 718 sayılı Kararda değişiklik).",
       "Dayanak KDV Kanunu’nun 38. maddesi: bu usulde vergi, KDV dahil hasılata Cumhurbaşkanınca belirlenen oran uygulanarak hesaplanır ve indirilecek KDV ile ilişkilendirilmeden beyan edilip ödenir.",
       "Düzenleme 1 Ocak 2027’de yürürlüğe giriyor.",
-      "Kararın kapsamına girmeyen başka bir faaliyeti de bulunan mükellefler bu usulden yararlanamaz."
+      "Kararın kapsamına girmeyen başka bir faaliyeti de bulunan mükellefler bu usulden yararlanamaz.",
+      "Usul kendiliğinden başlamaz: bağlı olduğunuz vergi dairesine başvurmanız ve dairenin uygun bulduğunu size yazıyla bildirmesi gerekir. Usul, bu yazının tebliğ edildiği dönemi izleyen aydan itibaren uygulanır (KDV Genel Uygulama Tebliği V/A-2.2)."
      ]
     },
     {
@@ -32,9 +33,20 @@
      ]
     },
     {
+     "baslik": "BAŞVURU NASIL VE NE ZAMAN YAPILIR?",
+     "liste": [
+      "Başvuru yeri bağlı olduğunuz vergi dairesidir. Karardaki şartları taşıdığınızı gösteren bilgi ve belgeleri başvurunuza ekleyin (KDV Genel Uygulama Tebliği V/A-2.2 ve 2.5).",
+      "Vergi dairesi başvuruyu inceler ve şartları sağlıyorsanız uygun bulduğunu yazıyla bildirir. KDV’yi, bu yazının tebliğ edildiği vergilendirme dönemini izleyen dönemden itibaren hasılat esaslı usulle beyan edersiniz. Örneğin yazı Ocak 2027’de tebliğ edilirse usul Şubat 2027 döneminde başlar.",
+      "Bu kurala göre usulün Ocak 2027 döneminde başlayabilmesi için yazının Aralık 2026’da tebliğ edilmiş olması gerekir. Karar 1 Ocak 2027’de yürürlüğe girdiğinden, daha önce yapılan başvuruların nasıl sonuçlandırılacağını vergi dairenize sorun.",
+      "Usule geçenler KDV’yi aylık olarak 4 No.lu KDV Beyannamesi ile beyan eder (Tebliğ V/A-2.3).",
+      "Yeni işe başlayanlar, işe başlama bildirimiyle birlikte başvurabilir.",
+      "Bunlar Tebliğin bu usuldeki bütün mükellefler için geçerli genel kurallarıdır. Taksilere özel ek bir açıklama yayımlanırsa bu yazı güncellenecektir."
+     ]
+    },
+    {
      "baslik": "ÖRNEK HESAP",
      "liste": [
-      "Varsayımsal rakamlar: Bir taksicinin Ocak 2027’de taksi mali cihazıyla belgelenmiş KDV dahil hasılatı 120.000 TL, aynı ay yakıt ve bakım alışlarında ödediği KDV 9.000 TL olsun.",
+      "Varsayımsal rakamlar: Usule Ocak 2027 döneminde geçmiş bir taksicinin o ay taksi mali cihazıyla belgelenmiş KDV dahil hasılatı 120.000 TL, yakıt ve bakım alışlarında ödediği KDV 9.000 TL olsun.",
       "Hasılat esaslı usulde ödenecek KDV: 120.000 × %1,5 = 1.800 TL. 9.000 TL’lik alış KDV’si indirilmez; gider olarak dikkate alınır.",
       "Genel usuldeki sonuç, yolcu taşıma bedeline uygulanan KDV oranına ve dönemin alış KDV’sine göre değişir; araç yenileme gibi yüksek KDV’li alış yapılan dönemlerde genel usulde devreden KDV oluşabilir. Karar vermeden önce kendi yıllık hasılatınız ve alışlarınızla iki hesabı da yapın; usule girdikten sonra iki yıl çıkış yasağı olduğunu unutmayın."
      ]
@@ -75,9 +87,9 @@
     {
      "baslik": "GELİR VERGİSİNDEKİ %10’LUK USULLE İLİŞKİSİ",
      "liste": [
-      "18 Aralık 2026’da yayımlanan 336 seri no.lu Gelir Vergisi Genel Tebliğiyle taksicilere, talep etmeleri hâlinde kazançlarını gayrisafi hasılatın %10’u olarak belirleme imkânı getirilmişti (GVK 113). Bu usulde 2027’den yararlanmak için yazılı talebin en geç 31 Aralık 2026’da vergi dairesine verilmesi gerekiyor.",
+      "18 Aralık 2026’da yayımlanan 336 seri no.lu Gelir Vergisi Genel Tebliğiyle taksicilere, talep etmeleri hâlinde kazançlarını en fazla üç yıl süreyle gayrisafi hasılatın %10’u olarak belirleme imkânı getirilmişti (GVK 113). Bu usulde 2027’den yararlanmak için yazılı talebin en geç 31 Aralık 2026’da vergi dairesine verilmesi gerekiyor.",
       "KDV’deki %1,5’lik usul ile gelir vergisindeki %10’luk usul ayrı düzenlemelerdir; her ikisinde de şart, hasılatın tamamının taksi mali cihazıyla belgelenmesidir.",
-      "KDV usulüne geçiş için başvuru şekli ve zamanı konusunda GİB’in uygulama düzenlemesini ve bağlı olduğunuz vergi dairesinin yönlendirmesini takip edin; düzenleme yayımlandığında bu yazı güncellenecektir."
+      "İki usulden birlikte yararlananlarda %10, KDV dahil hasılat üzerinden hesaplanır. Bu durumda giderler dikkate alınmadığından, alış KDV’si ve ödenen %1,5’lik KDV de kazançtan ayrıca düşülemez (GVK 113)."
      ]
     },
     {
@@ -85,7 +97,7 @@
      "liste": [
       "Taksi mali cihazınızı 31 Aralık 2026’ya kadar kullanmaya başlayın (GİB’in 24.12.2026 tarihli duyurusuyla süre 25 Aralık’tan 31 Aralık’a uzatıldı); cihaz olmadan iki usulden de yararlanılamaz.",
       "Gelir vergisinde %10’luk usulü istiyorsanız talebinizi 31 Aralık 2026’ya kadar vergi dairesine verin.",
-      "KDV’de hasılat esaslı usul için vergi dairenize başvuru şeklini sorun; taksi dışında başka bir faaliyetiniz varsa usulden yararlanamayacağınızı hesaba katın."
+      "KDV’de hasılat esaslı usulü istiyorsanız vergi dairenize başvurun; usul, uygunluk yazısının size tebliğ edildiği ayı izleyen aydan itibaren başlar. Taksi dışında kapsama girmeyen başka bir faaliyetiniz varsa usulden yararlanamayacağınızı hesaba katın."
      ]
     },
     {
@@ -99,7 +111,8 @@
     "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-16.pdf",
     "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=3065&MevzuatTur=1&MevzuatTertip=5",
     "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm",
-    "https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/dolayli-vergi/bultenler/e-donusum-bultenleri/2026/591-sira-no-lu-vergi-usul-kanunu-genel-tebligine-iliskin-sure-uzatim-duyurusu-yayimlandi.html"
+    "https://www.resmigazete.gov.tr/eskiler/2026/02/20260213-10.htm",
+    "https://www.resmigazete.gov.tr/eskiler/2019/03/20190323-3.htm"
    ]
   },
   {
@@ -563,7 +576,7 @@
    "kaynaklar": [
     "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm",
     "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=193&MevzuatTur=1&MevzuatTertip=4",
-    "https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/dolayli-vergi/bultenler/e-donusum-bultenleri/2026/591-sira-no-lu-vergi-usul-kanunu-genel-tebligine-iliskin-sure-uzatim-duyurusu-yayimlandi.html"
+    "https://www.resmigazete.gov.tr/eskiler/2026/02/20260213-10.htm"
    ]
   },
   {
