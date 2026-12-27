@@ -1,7 +1,22 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-26",
+  "guncelleme": "2026-12-27",
   "gunler": [
+    {
+      "tarih": "2026-12-27",
+      "sayi": "33473",
+      "url": "https://www.resmigazete.gov.tr/27.12.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok; EPDK'nın 2027 yılına ilişkin elektrik ve doğal gaz piyasası kararları yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "ENERJİ",
+          "baslik": "EPDK'nın 2027 elektrik ve doğal gaz kararları",
+          "metin": "2027 yılı için elektrikte serbest tüketici limiti yıllık 300 kWh olarak belirlendi; BOTAŞ'ın doğal gaz iletim bedelleri ve elektrikli araç şarj ağı işletmeci lisans ücretleri de yeniden düzenlendi. Elektrik tedarikçisini seçmek isteyen işletmeleri ilgilendiriyor.",
+          "url": "https://www.resmigazete.gov.tr/27.12.2026"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-26",
       "sayi": "33472",
@@ -698,42 +713,6 @@
           "baslik": "İki teknoloji geliştirme bölgesine ek alan (Karar Sayısı: 12057, 12058)",
           "metin": "Bandırma Onyedi Eylül Üniversitesi Teknoloji Geliştirme Bölgesi için Doğanpınar Ek Alanı, Bursa Teknik Üniversitesi Teknoloji Geliştirme Bölgesi için Bursa INNOHUB Ek Alanı belirlendi.",
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-3.pdf"
-        }
-      ]
-    },
-    {
-      "tarih": "2026-11-27",
-      "sayi": "33443",
-      "url": "https://www.resmigazete.gov.tr/27.11.2026",
-      "ozet": "Gecikme zammı aylık %3,2'ye, tecil faizi yıllık %29'a indirildi; ayrıca Asya Altyapı Yatırım Bankası kredilerinde KKDF kesintisi sıfırlandı.",
-      "maddeler": [
-        {
-          "etiket": "VERGİ",
-          "onemli": true,
-          "baslik": "Gecikme zammı aylık %3,2 olarak belirlendi (Karar Sayısı: 12028)",
-          "metin": "6183 sayılı Kanun'un 51. maddesinin birinci fıkrasındaki gecikme zammı oranı, her ay için ayrı ayrı uygulanmak üzere %3,2 olarak belirlendi. Karar 26 Kasım 2026 tarihli olup 27 Kasım 2026'da yayımlandı; metninde ayrı bir yürürlük tarihi yer almıyor.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-15.pdf"
-        },
-        {
-          "etiket": "VERGİ",
-          "onemli": true,
-          "baslik": "Tecil faizi yıllık %39'dan %29'a indirildi (Tahsilat Genel Tebliği Seri: C Sıra No: 10)",
-          "metin": "27 Kasım 2026'dan itibaren yapılacak tecil başvurularında yıllık %29 tecil faizi uygulanacak. Daha önce yapılmış ve henüz sonuçlanmamış başvurularda 27 Kasım'a kadarki süre için eski oran, sonrası için %29 geçerli; önceden tecil edilip şartlarına uygun ödenen borçların kalan taksitlerine oranın uygulanması Seri: A Sıra No: 1 Tebliğdeki açıklamalara göre yapılacak.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-22.htm",
-          "site": "#h-tecil",
-          "siteAd": "Vergi Borcu Taksitlendirme Hesaplama"
-        },
-        {
-          "etiket": "FİNANS",
-          "baslik": "Asya Altyapı Yatırım Bankası kredilerinde KKDF kesintisi sıfırlandı (Karar Sayısı: 12027)",
-          "metin": "Bankalar ve finansman şirketleri dışında Türkiye'de yerleşik kişilerin Asya Altyapı Yatırım Bankasından sağladıkları kredilerde Kaynak Kullanımını Destekleme Fonu kesintisi oranı %0 olarak belirlendi. Karar yayımı tarihinde yürürlüğe girdi.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-14.pdf"
-        },
-        {
-          "etiket": "GÜMRÜK",
-          "baslik": "AB ile Türkiye'nin yetkilendirilmiş yükümlü programlarının karşılıklı tanınması kararı onaylandı (Karar Sayısı: 12025)",
-          "metin": "AB-Türkiye Gümrük İşbirliği Komitesinin, iki tarafın Yetkilendirilmiş Yükümlü Statüsü programlarının karşılıklı tanınmasına ilişkin 16 Temmuz 2026 tarihli ve 1/2026 sayılı kararı onaylanarak yayımlandı.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-12.pdf"
         }
       ]
     }
