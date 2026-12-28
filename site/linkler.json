@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-11-04",
+ "guncelleme": "2026-12-28",
  "aciklama": "Kurumlar (p:1 olmayan gruplar), Resmî Programlar (p:1 gruplar) ve Belge Örnekleri sayfalarının linkleri. Her öğe [Ad, Açıklama, URL]. Yalnızca resmî kurum adresleri.",
  "kurumlar": [
   {
@@ -395,7 +395,7 @@
     [
      "Kasko Değeri Listeleri (GİB)",
      "Vergi uygulamaları için",
-     "https://www.gib.gov.tr/yardim-kaynaklar/yararli-bilgiler/kasko-deger-listesi"
+     "https://www.gib.gov.tr/yardim-ve-kaynaklar/yararli-bilgiler/kasko-deger-listesi"
     ]
    ]
   },
