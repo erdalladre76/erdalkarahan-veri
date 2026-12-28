@@ -1,6 +1,40 @@
 {
- "guncelleme": "2026-12-25",
+ "guncelleme": "2026-12-28",
  "hap": [
+  {
+   "id": "defter-tasdik-2027-31-aralik",
+   "tarih": "2026-12-25",
+   "etiket": "VERGİ",
+   "onemli": true,
+   "baslik": "2027 defterlerinin açılış tasdiki için son gün 31 Aralık",
+   "metin": "Takvim yılı hesap dönemi olanlar, 2027’de kâğıt ortamda tutacakları defterlerin açılış tasdikini 31 Aralık 2026’ya kadar notere yaptırmalı. Elektronik envanter defteri hâlâ isteğe bağlı; e-envanterden kâğıda dönecekler bu süre içinde yeni defteri tasdik ettirip Dijital Vergi Dairesi’nden çıkış dilekçesi vermeli. e-Defter kapsamındakiler yevmiye ve kebiri notere tasdik ettirmiyor.",
+   "kaynak": {
+    "ad": "İSMMMO bilgilendirmesi (25.12.2026) · MuhasebeTR",
+    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7287"
+   }
+  },
+  {
+   "id": "sgk-taban-tavan-2027",
+   "tarih": "2026-12-25",
+   "etiket": "SGK",
+   "baslik": "2027’de SGK prime esas kazanç tabanı 42.966 TL, tavanı 386.694 TL",
+   "metin": "Resmî Gazete’de yayımlanan asgari ücret kararıyla 1 Ocak 2027’den itibaren prime esas kazancın alt sınırı aylık 42.966 TL (günlük 1.432,20 TL) oldu. Üst sınır alt sınırın 9 katı olduğundan aylık 386.694 TL’ye (günlük 12.889,80 TL) çıkıyor. Ocak bordroları ve isteğe bağlı sigorta primleri bu tutarlarla hesaplanmalı.",
+   "kaynak": {
+    "ad": "Asgari Ücret Tespit Komisyonu Kararı (RG 25.12.2026, 33471)",
+    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf"
+   }
+  },
+  {
+   "id": "gv-beyannamesi-e-beyan-test-2026",
+   "tarih": "2026-12-25",
+   "etiket": "VERGİ",
+   "baslik": "Yıllık gelir vergisi beyannamesi e-Beyan Test’te açıldı",
+   "metin": "GİB, 2026 dönemine ait 0001 kodlu yıllık gelir vergisi beyannamesini Dijital Vergi Dairesi’ndeki e-Beyan Test ortamında denemeye açtı. Meslek mensupları beyannameyi canlıya geçmeden önce deneyip görüşlerini iletebiliyor. Gerçek beyannamenin 1 Mart 2027’de kullanıma açılması planlanıyor.",
+   "kaynak": {
+    "ad": "GİB duyurusu (25.12.2026) · Alomaliye",
+    "url": "https://www.alomaliye.com/2026/12/25/0001-vergi-kodlu-yillik-gelir-vergisi-beyannamesine-iliskin-onemli-duyuru/"
+   }
+  },
   {
    "id": "taksi-mali-cihaz-31-aralik",
    "tarih": "2026-12-24",
@@ -206,17 +240,6 @@
    }
   },
   {
-   "id": "7599-kv-12-5-rafineri-tutun-alkol",
-   "tarih": "2026-12-10",
-   "etiket": "VERGİ",
-   "baslik": "Rafineri ve tütün-alkol üreticileri %12,5 KV oranından çıkarıldı",
-   "metin": "Sanayi sicil belgeli kurumların üretim kazancına 2027’den itibaren uygulanacak %12,5 kurumlar vergisi oranından kıymetli maden ve petrol rafinerileri ile tütün mamulü ve alkollü içki üreticileri yararlanamayacak. Bu kurumlar 2027 dönemi kazançlarını (2027/1. geçici vergi dahil) genel oranla vergilendirecek.",
-   "kaynak": {
-    "ad": "7599 sayılı Kanun · RG 10.12.2026",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
-   }
-  },
-  {
    "id": "cbk-12107-bahamalar-curacao-30",
    "tarih": "2026-12-10",
    "etiket": "VERGİ",
@@ -226,28 +249,6 @@
    "kaynak": {
     "ad": "Cumhurbaşkanı Kararı 12107 · RG 10.12.2026/33456",
     "url": "https://www.alomaliye.com/2026/12/10/cumhurbaskani-karari-karar-sayisi-12107/"
-   }
-  },
-  {
-   "id": "ttk-idari-para-cezalari-2027",
-   "tarih": "2026-12-10",
-   "etiket": "ŞİRKETLER",
-   "baslik": "TTK idari para cezaları 2027 için %27,83 artırıldı",
-   "metin": "Ticaret Bakanlığı, Türk Ticaret Kanunu’na göre 2027’de uygulanacak idari para cezalarını yayımladı. Tutarlar yeniden değerleme oranı kadar arttı; örneğin TTK 562/1 kapsamındaki ceza 113.764 TL oldu. Yeni tutarlar 1 Ocak 2027’den itibaren işlenen fiillere uygulanacak.",
-   "kaynak": {
-    "ad": "TTK 2027 İdari Para Cezaları Tebliği · RG 10.12.2026/33456",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.htm"
-   }
-  },
-  {
-   "id": "arac-kiralama-yonetmelik-2027",
-   "tarih": "2026-12-07",
-   "etiket": "ŞİRKETLER",
-   "baslik": "Araç kiralama yönetmeliği 1 Ocak 2027’de yürürlüğe giriyor",
-   "metin": "Ticaret Bakanlığı, 15 Ağustos 2026 tarihli Resmî Gazete’de yayımlanan Motorlu Kara Taşıtlarının Kiralanması Hakkında Yönetmeliğin 1 Ocak 2027’de uygulanmaya başlayacağını hatırlattı. Depozito kiralama süresine göre sınırlanıyor (6 güne kadar en çok 3 günlük, 7–29 gün için en çok 7 günlük kira bedeli) ve sözleşme bitiminden sonra 7 gün içinde iade edilmesi gerekiyor. Mevcut kiralama işletmeleri yetki belgesini 1 Temmuz 2027’ye kadar almak zorunda.",
-   "kaynak": {
-    "ad": "Ticaret Bakanlığı açıklaması (07.12.2026) · RG 15.08.2026/33341",
-    "url": "https://www.ekonomist.com.tr/gundem/arac-kiralamada-yeni-donem-basliyor-1-ocak-2027-den-itibaren-neler-degisecek--81672"
    }
   },
   {
