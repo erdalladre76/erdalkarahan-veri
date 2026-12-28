@@ -1,7 +1,22 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-27",
+  "guncelleme": "2026-12-28",
   "gunler": [
+    {
+      "tarih": "2026-12-28",
+      "sayi": "33474",
+      "url": "https://www.resmigazete.gov.tr/28.12.2026",
+      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok; 2027-2031 dönemi iş sağlığı ve güvenliği politika belgesine ilişkin Cumhurbaşkanlığı Genelgesi yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "İSG",
+          "baslik": "IV. Ulusal İş Sağlığı ve Güvenliği Politika Belgesi (2027-2031)",
+          "metin": "Önümüzdeki beş yıl için iş sağlığı ve güvenliği alanındaki hedefleri ortaya koyan politika belgesine ilişkin 2026/17 sayılı Cumhurbaşkanlığı Genelgesi yayımlandı. İşverenlerin İSG uygulamalarına yön verecek bir çerçeve metin.",
+          "url": "https://www.resmigazete.gov.tr/28.12.2026"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-27",
       "sayi": "33473",
@@ -688,33 +703,6 @@
       "url": "https://www.resmigazete.gov.tr/29.11.2026",
       "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca Mersin Büyükşehir Belediyesi İmar Yönetmeliği yayımlandı.",
       "maddeler": []
-    },
-    {
-      "tarih": "2026-11-28",
-      "sayi": "33444",
-      "url": "https://www.resmigazete.gov.tr/28.11.2026",
-      "ozet": "Gider Vergileri Kanunu'nun 34. maddesindeki vergi oranına ilişkin Cumhurbaşkanı Kararının süresi 31 Aralık 2027'ye uzatıldı; ayrıca bir elektronik para kuruluşunun faaliyet izni iptal edildi ve iki teknoloji geliştirme bölgesine ek alan tanımlandı.",
-      "maddeler": [
-        {
-          "etiket": "VERGİ",
-          "onemli": true,
-          "baslik": "Gider Vergileri Kanunu md. 34/5 oran kararının süresi 31.12.2027'ye uzatıldı (Karar Sayısı: 12059)",
-          "metin": "6802 sayılı Gider Vergileri Kanunu'nun 34. maddesinin beşinci fıkrasındaki vergi oranını belirleyen 30/4/2026 tarihli ve 11263 sayılı Cumhurbaşkanı Kararının ekindeki “31/12/2026” tarihi “31/12/2027” olarak değiştirildi. Değişiklik 1/1/2027'de yürürlüğe giriyor; oranın kendisinde değişiklik yapılmadı.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-5.pdf"
-        },
-        {
-          "etiket": "FİNANS",
-          "baslik": "Fintlix Elektronik Para ve Ödeme Hizmetleri A.Ş.'nin faaliyet izni iptal edildi",
-          "metin": "Merkez Bankasının 27/11/2026 tarihli kararıyla, şirketin elektronik para kuruluşu olarak faaliyet izni 6493 sayılı Kanun uyarınca iptal edildi. Bu kuruluşla çalışan işletmelerin ödeme ve tahsilat düzenlerini gözden geçirmesi yerinde olur.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-19.pdf"
-        },
-        {
-          "etiket": "TEŞVİK",
-          "baslik": "İki teknoloji geliştirme bölgesine ek alan (Karar Sayısı: 12057, 12058)",
-          "metin": "Bandırma Onyedi Eylül Üniversitesi Teknoloji Geliştirme Bölgesi için Doğanpınar Ek Alanı, Bursa Teknik Üniversitesi Teknoloji Geliştirme Bölgesi için Bursa INNOHUB Ek Alanı belirlendi.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261128-3.pdf"
-        }
-      ]
     }
   ]
 }
