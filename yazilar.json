@@ -1,6 +1,114 @@
 {
  "yazilar": [
   {
+   "slug": "gecici-vergi-beyannamesi-e-beyan-2026-ekim-aralik-1-ocak-2027",
+   "baslik": "Geçici Vergi Beyannameleri 1 Ocak 2027’den İtibaren Tüm Türkiye’de e-Beyan’da: 2026/Ekim–Aralık Dönemi İçin Hazırlık",
+   "ozet": "Gelir İdaresi Başkanlığı 28 Aralık 2026 tarihli duyurusuyla gelir ve kurum geçici vergi beyannamelerinin 2026/Ekim–Aralık döneminden itibaren yeni e-Beyan uygulamasından verileceğini açıkladı. Neyin değiştiğini, son tarihi, örnek hesap ve muhasebe kaydını, beyan öncesi kontrol listesini derledik.",
+   "tarih": "2026-12-29",
+   "etiketler": [
+    "Geçici vergi",
+    "e-Beyan",
+    "Dijital Vergi Dairesi",
+    "Beyanname",
+    "Kurumlar vergisi",
+    "Gelir vergisi"
+   ],
+   "bolumler": [
+    {
+     "baslik": "ÖNCE KISA CEVAP",
+     "liste": [
+      "Gelir Geçici Vergi ve Kurum Geçici Vergi beyannameleri 2026/Ekim–Aralık dönemi ve sonrası için yeni e-Beyan uygulamasından verilecek (GİB duyurusu, 28.12.2026).",
+      "Uygulama 1 Ocak 2027’de tüm Türkiye’de başlıyor; daha önce yalnız Afyonkarahisar, Eskişehir, Kayseri, Kırıkkale ve Kırşehir’de 2026/Temmuz–Eylül döneminden itibaren pilot olarak uygulanıyordu.",
+      "Beyanname Dijital Vergi Dairesi’nde e-Beyan’a girilip “+ Yeni Beyanname” düğmesiyle Gelir Geçici Vergi ya da Kurum Geçici Vergi seçilerek hazırlanır.",
+      "Muhasebe programı e-Beyan’a bağlıysa beyanname web servis entegrasyonuyla da gönderilebilir.",
+      "2026/Ekim–Aralık dönemi geçici vergi beyannamesinin verilme ve ödeme süresi 17 Şubat 2027’dir (dönemi izleyen ikinci ayın 17’si)."
+     ]
+    },
+    {
+     "baslik": "NE DEĞİŞTİ?",
+     "paragraflar": [
+      "Gelir İdaresi, yıllardır kullanılan Elektronik Beyanname Uygulamasını açık kaynak kodlu yeni bir yazılımla yeniliyor ve bu yeni uygulamaya e-Beyan adını veriyor. KDV, damga vergisi, konaklama vergisi ve turizm payı beyannameleri bu sisteme daha önce taşınmıştı. Gelir ve kurum geçici vergi beyannameleri ise 2026/Temmuz–Eylül döneminde beş ilde denenmişti.",
+      "28 Aralık 2026 tarihli duyuruyla geçici vergi beyannameleri için geçiş tüm illere yayıldı: 2026/Ekim–Aralık dönemi ve sonraki dönemlere ait beyannameler 1 Ocak 2027’den itibaren e-Beyan’dan verilecek. Beyannamenin içeriği, matrahın kümülatif hesaplanması ve önceki dönemlerde ödenen geçici verginin mahsubu gibi esaslar değişmiyor; değişen, beyannamenin hazırlandığı ve gönderildiği ortam."
+     ]
+    },
+    {
+     "baslik": "KİMLERİ İLGİLENDİRİYOR?",
+     "liste": [
+      "Ticari kazanç ya da serbest meslek kazancı nedeniyle geçici vergi ödeyen gelir vergisi mükellefleri (Gelir Geçici Vergi beyannamesi).",
+      "Kurumlar vergisi mükellefleri (Kurum Geçici Vergi beyannamesi).",
+      "Beyannameleri gönderen meslek mensupları ve beyannameyi muhasebe programından aktaran işletmeler.",
+      "Takvim yılı dışında özel hesap dönemi olanlar: duyuru dönemi 2026/Ekim–Aralık olarak tanımlıyor; özel hesap dönemindeki mükellefler hangi dönemden itibaren e-Beyan kullanacaklarını uygulamada ve vergi dairesinde teyit etmelidir."
+     ]
+    },
+    {
+     "baslik": "ADIM ADIM: E-BEYAN’DA GEÇİCİ VERGİ BEYANNAMESİ",
+     "liste": [
+      "Dijital Vergi Dairesi’ne (dijital.gib.gov.tr) giriş yapın ve e-Beyan uygulamasını açın.",
+      "“+ Yeni Beyanname” düğmesinden Gelir Geçici Vergi ya da Kurum Geçici Vergi beyannamesini seçin; yılı ve dönemi (2026 – Ekim/Aralık) doğru girin.",
+      "Dönem sonu kapanış kayıtlarını (amortisman, kur değerlemesi, reeskont, karşılıklar, dönemsellik) tamamladıktan sonra yıl başından itibaren kümülatif kâr/zararı, kanunen kabul edilmeyen giderleri, indirim ve istisnaları girin.",
+      "Önceki dönemlerde tahakkuk eden geçici vergilerin mahsup bölümüne doğru yansıdığını kontrol edin.",
+      "Kontrol edip gönderin; tahakkuku indirip 17 Şubat 2027’ye kadar ödeyin.",
+      "Ayrıntılı kılavuz için e-Beyan’da sağ üstteki kullanıcı menüsünden Yardım → e-Beyanname Dokümanlar → Hemen Başla yolunu izleyin."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK HESAP VE MUHASEBE KAYDI",
+     "paragraflar": [
+      "Bir kurumlar vergisi mükellefinin 1 Ocak–31 Aralık 2026 kümülatif geçici vergi matrahı 1.000.000 TL olsun. %25 oranla hesaplanan geçici vergi 250.000 TL’dir. İlk üç dönemde toplam 180.000 TL geçici vergi tahakkuk etmişse 2026/Ekim–Aralık döneminde ödenecek geçici vergi 250.000 − 180.000 = 70.000 TL olur. (Rakamlar örnektir; yurt içi asgari kurumlar vergisi kontrolü ve indirimli oran gibi özel durumlar ayrıca değerlendirilir.)",
+      "Tahakkuk ve ödeme kaydı aşağıdaki gibidir. Ödenen geçici vergi yıllık kurumlar vergisi beyannamesinde hesaplanan vergiden mahsup edilir."
+     ],
+     "kayit": [
+      [
+       "Hesap kodu ve adı",
+       "Borç",
+       "Alacak"
+      ],
+      [
+       "193 Peşin Ödenen Vergiler ve Fonlar",
+       "70.000,00",
+       ""
+      ],
+      [
+       "360 Ödenecek Vergi ve Fonlar",
+       "",
+       "70.000,00"
+      ],
+      [
+       "360 Ödenecek Vergi ve Fonlar (ödeme)",
+       "70.000,00",
+       ""
+      ],
+      [
+       "102 Bankalar",
+       "",
+       "70.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "BEYAN ÖNCESİ KONTROL LİSTESİ",
+     "liste": [
+      "Muhasebe programınızın e-Beyan web servis entegrasyonunu destekleyip desteklemediğini ve geçici vergi beyannamesini aktarabildiğini Ocak ayı içinde kontrol edin.",
+      "e-Beyan’a ilk kez geçecekseniz deneme amaçlı bir taslak oluşturup alanları önceden inceleyin; son güne bırakmayın.",
+      "Önceki dönemlere ait ilk ya da düzeltme beyannamelerinin hangi sistemden verileceğini uygulamada kontrol edin; KDV’deki geçişte ve geçici vergi pilot uygulamasında geçişten önceki dönemler BDP’den verilmeye devam etmişti.",
+      "Dönem sonu kur değerlemesini ve diğer kapanış kayıtlarını tamamlamadan beyannameyi göndermeyin; 4. dönem matrahı yıllık beyannameye yakın olacağından hatalı tutar düzeltme gerektirebilir.",
+      "Son gün 17 Şubat 2027; tahakkuku aynı gün ödemezseniz gecikme zammı işler."
+     ]
+    },
+    {
+     "baslik": "SONUÇ",
+     "paragraflar": [
+      "2026 yılının son geçici vergi dönemi, tüm Türkiye’de e-Beyan’la verilecek ilk geçici vergi beyannamesi olacak. Hesaplama esasları değişmediği için asıl iş, programların ve kullanıcıların yeni ekrana hazırlanması. Ocak ayında KDV ve muhtasar beyannamelerinin yoğunluğu da düşünülürse, ilk denemeyi Şubat’ın ikinci haftasına bırakmamak yerinde olur."
+     ]
+    }
+   ],
+   "kaynaklar": [
+    "https://www.alomaliye.com/2026/12/28/gelir-ve-kurum-gecici-vergi-beyannamelerine-iliskin-onemli-duyuru-2/",
+    "https://www.alomaliye.com/2026/09/01/gelir-ve-kurum-gecici-vergi-beyannamelerine-iliskin-onemli-duyuru/",
+    "https://dijital.gib.gov.tr/"
+   ]
+  },
+  {
    "slug": "taksi-kdv-hasilat-esasli-yuzde-1-5-kdvk-38-12144-cbk-2027",
    "baslik": "Taksicilere KDV’de Hasılat Esaslı Usul: 1 Ocak 2027’den İtibaren KDV Dahil Hasılatın %1,5’i (12144 Sayılı Cumhurbaşkanı Kararı)",
    "ozet": "24 Aralık 2026 tarihli Resmî Gazete’de yayımlanan 12144 sayılı Cumhurbaşkanı Kararıyla, hasılatının tamamını taksi mali cihazıyla belgeleyen taksi işletmeleri için KDV’de hasılat esaslı vergilendirme oranı %1,5 olarak belirlendi. Usulün nasıl işlediğini, örnek hesabı, muhasebe kaydını ve gelir vergisindeki %10’luk usulle ilişkisini derledik.",
