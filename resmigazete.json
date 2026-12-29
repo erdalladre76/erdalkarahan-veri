@@ -1,7 +1,37 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-28",
+  "guncelleme": "2026-12-29",
   "gunler": [
+    {
+      "tarih": "2026-12-29",
+      "sayi": "33475",
+      "url": "https://www.resmigazete.gov.tr/29.12.2026",
+      "ozet": "2027 yılı arabuluculuk asgari ücret tarifesi, icra yoluyla elektronik satış yönetmeliğindeki değişiklik ve ithalatta tarife kontenjanına ilişkin tebliğ yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "ÇALIŞMA",
+          "onemli": false,
+          "baslik": "2027 Yılı Arabuluculuk Asgari Ücret Tarifesi",
+          "metin": "Arabuluculuk görüşmelerinde 2027 yılında uygulanacak asgari ücretler belirlendi. İşçi-işveren uyuşmazlıkları dahil zorunlu ve ihtiyari arabuluculukta maliyetleri etkiliyor.",
+          "url": "https://www.resmigazete.gov.tr/29.12.2026"
+        },
+        {
+          "etiket": "TİCARET",
+          "onemli": false,
+          "baslik": "İcra ve İflas Kanunu kapsamında elektronik satış yönetmeliğinde değişiklik",
+          "metin": "Elektronik ortamda yapılan icra satışlarında teminat, ilan içeriği ve ihale bedelinin ödenmesine ilişkin kurallar yeniden düzenlendi.",
+          "url": "https://www.resmigazete.gov.tr/29.12.2026"
+        },
+        {
+          "etiket": "DIŞTİCARET",
+          "onemli": false,
+          "baslik": "İthalatta Kota ve Tarife Kontenjanı İdaresine İlişkin Tebliğ (No: 2026/11)",
+          "metin": "Polietilen tereftalat (PET) cips ithalatında korunma önleminden muaf tutulacak miktar için tarife kontenjanı ve dağıtım esasları belirlendi.",
+          "url": "https://www.resmigazete.gov.tr/29.12.2026"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-28",
       "sayi": "33474",
@@ -696,13 +726,6 @@
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261130-9.pdf"
         }
       ]
-    },
-    {
-      "tarih": "2026-11-29",
-      "sayi": "33445",
-      "url": "https://www.resmigazete.gov.tr/29.11.2026",
-      "ozet": "Bugün vergi ve muhasebe açısından önemli bir düzenleme yok. Yalnızca Mersin Büyükşehir Belediyesi İmar Yönetmeliği yayımlandı.",
-      "maddeler": []
     }
   ]
 }
