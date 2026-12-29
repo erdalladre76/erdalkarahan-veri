@@ -1,6 +1,18 @@
 {
- "guncelleme": "2026-12-28",
+ "guncelleme": "2026-12-29",
  "hap": [
+  {
+   "id": "gecici-vergi-e-beyan-tum-iller-2027",
+   "tarih": "2026-12-28",
+   "etiket": "VERGİ",
+   "onemli": true,
+   "baslik": "Geçici vergi beyannameleri 1 Ocak 2027’den itibaren tüm illerde e-Beyan’da",
+   "metin": "Beş ilde denenen uygulama genelleşiyor: gelir ve kurum geçici vergi beyannameleri 2026/Ekim–Aralık döneminden başlayarak 1.1.2027’den itibaren tüm Türkiye’de Dijital Vergi Dairesi’ndeki e-Beyan’dan verilecek. Muhasebe programı e-Beyan’a entegre olan meslek mensupları web servis yoluyla da gönderebilecek. Son dönem beyannamesinin son günü 17 Şubat 2027.",
+   "kaynak": {
+    "ad": "GİB duyurusu (28.12.2026)",
+    "url": "https://www.alomaliye.com/2026/12/28/gelir-ve-kurum-gecici-vergi-beyannamelerine-iliskin-onemli-duyuru-2/"
+   }
+  },
   {
    "id": "defter-tasdik-2027-31-aralik",
    "tarih": "2026-12-25",
@@ -215,17 +227,6 @@
    "kaynak": {
     "ad": "Resmî Gazete 13.12.2026 (Sayı 33459) · Dünya Gazetesi",
     "url": "https://www.dunya.com/ekonomi/birada-otv-artisi-yeni-karar-resmi-gazetede-yayimlandi-haberi-850799"
-   }
-  },
-  {
-   "id": "7599-gss-2017-oncesi-silindi",
-   "tarih": "2026-12-10",
-   "etiket": "SGK",
-   "baslik": "2017 öncesi ödenmemiş GSS primleri silindi",
-   "metin": "5510 sayılı Kanun 60/1-(g) kapsamındaki genel sağlık sigortalılarının 1 Ocak 2017’den önceki dönemlere ait ödenmemiş primleri, gecikme cezası ve zammıyla birlikte tahsil edilmeyecek. Başvuru şartı yok; önceden ödenen tutarlar iade ya da mahsup edilmiyor. 4/a, 4/b prim borçları ve 2017 sonrası GSS borçları kapsam dışında.",
-   "kaynak": {
-    "ad": "7599 sayılı Kanun · RG 10.12.2026",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
    }
   },
   {
