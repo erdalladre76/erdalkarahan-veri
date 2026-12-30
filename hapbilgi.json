@@ -1,6 +1,29 @@
 {
- "guncelleme": "2026-12-29",
+ "guncelleme": "2026-12-30",
  "hap": [
+  {
+   "id": "smmm-ymm-asgari-ucret-tarifesi-2027",
+   "tarih": "2026-12-30",
+   "etiket": "VERGİ",
+   "baslik": "2027 SM, SMMM ve YMM asgari ücret tarifesi Resmî Gazete’de",
+   "metin": "Serbest muhasebecilik, mali müşavirlik ve yeminli mali müşavirlik hizmetlerinde 2027’de uygulanacak asgari ücretler 30 Aralık 2026 tarihli ve 33476 sayılı Resmî Gazete’de yayımlandı. Tarife 1 Ocak 2027’de yürürlüğe giriyor ve 2027 hizmet sözleşmelerinde esas alınacak.",
+   "kaynak": {
+    "ad": "Resmî Gazete 30.12.2026/33476 (MuhasebeTR)",
+    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7291"
+   }
+  },
+  {
+   "id": "ytb-e-fatura-senaryo-2027",
+   "tarih": "2026-12-28",
+   "etiket": "E-BELGE",
+   "onemli": true,
+   "baslik": "Teşvik belgeli alımlarda 2027’den itibaren yalnızca e-Fatura senaryosu geçerli",
+   "metin": "1 Ocak 2027’den itibaren yatırım teşvik belgesi kapsamındaki yurt içi alımların faturaları e-Fatura’da “YATIRIMTESVIK” senaryosuyla, e-Arşiv’de ise YTB satış/iade/istisna tipleriyle düzenlenmeli. Bu şekilde kesilmeyen faturalar E-TUYS’a işlenmiyor ve teşvik kapsamında sayılmıyor. 2027 faturalarını yatırımcı sisteme elle giremeyecek; Bakanlık bunları doğrudan çekecek.",
+   "kaynak": {
+    "ad": "Sanayi ve Teknoloji Bakanlığı duyurusu (alomaliye)",
+    "url": "https://www.alomaliye.com/2026/12/28/2027-yili-yatirim-tesvik-belgesi-fatura-islemleri/"
+   }
+  },
   {
    "id": "gecici-vergi-e-beyan-tum-iller-2027",
    "tarih": "2026-12-28",
@@ -216,28 +239,6 @@
    "kaynak": {
     "ad": "Ticaret Bakanlığı Tebliği · RG 15.12.2026 (Sayı 33461)",
     "url": "https://www.alomaliye.com/2026/12/15/5957-sayili-hal-kanununda-parasal-sinirlarin-artirilmasina-iliskin-teblig/"
-   }
-  },
-  {
-   "id": "otv-bira-asgari-maktu-2026-12",
-   "tarih": "2026-12-13",
-   "etiket": "VERGİ",
-   "baslik": "Birada asgari maktu ÖTV 17,8270 TL’ye çıktı",
-   "metin": "13 Aralık 2026 tarihli Resmî Gazete’de yayımlanan Cumhurbaşkanı Kararıyla malttan üretilen biralarda asgari maktu ÖTV tutarı 14,4937 TL’den 17,8270 TL’ye yükseltildi (yaklaşık %23). %63’lük nispi oran değişmedi. Yeni tutar yayım günü yürürlüğe girdi; üretici, ithalatçı ve satıcıların fiyat ve beyan hesaplarını güncellemesi gerekiyor.",
-   "kaynak": {
-    "ad": "Resmî Gazete 13.12.2026 (Sayı 33459) · Dünya Gazetesi",
-    "url": "https://www.dunya.com/ekonomi/birada-otv-artisi-yeni-karar-resmi-gazetede-yayimlandi-haberi-850799"
-   }
-  },
-  {
-   "id": "7599-06111-2028",
-   "tarih": "2026-12-10",
-   "etiket": "SGK",
-   "baslik": "06111 istihdam teşvikinde işe alım süresi 31.12.2028’e uzadı",
-   "metin": "Genç, kadın ve mesleki belgeli işsizlerin ilave istihdamında uygulanan prim teşvikinin (4447 geçici 10) işe alım süresi 31.12.2026’dan 31.12.2028’e uzatıldı. Cumhurbaşkanı bu süreyi 31.12.2029’a kadar uzatabilecek. İlave istihdam, son 6 ay işsizlik ve bildirgelerin zamanında verilmesi gibi şartlar aynen sürüyor.",
-   "kaynak": {
-    "ad": "7599 sayılı Kanun · RG 10.12.2026",
-    "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-1.htm"
    }
   },
   {
