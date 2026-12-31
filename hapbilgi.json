@@ -1,6 +1,40 @@
 {
- "guncelleme": "2026-12-30",
+ "guncelleme": "2026-12-31",
  "hap": [
+  {
+   "id": "cbk-12188-kvk-5-1-e-yuzde-0",
+   "tarih": "2026-12-31",
+   "etiket": "VERGİ",
+   "onemli": true,
+   "baslik": "İştirak hissesi satış kazancı istisnası %50’den %0’a indi",
+   "metin": "12188 sayılı Cumhurbaşkanı Kararıyla KVK 5/1-e bendindeki satış kazancı istisnası oranı %0 olarak belirlendi. Kurumların en az iki tam yıl elinde tuttuğu iştirak hisseleri, kurucu ve intifa senetleri ile rüçhan haklarının satış kazancı artık tamamen vergiye tabi. Karar 31 Aralık 2026’da yürürlüğe girdi; önceki satışlarda %50 oran ve şartları geçerli.",
+   "kaynak": {
+    "ad": "Resmî Gazete 31.12.2026/33477 · Karar 12188 (alomaliye)",
+    "url": "https://www.alomaliye.com/2026/12/31/istirak-hissesi-satis-kazanci-istisnasi-yuzde-0-karar-sayisi-12188/"
+   }
+  },
+  {
+   "id": "cbk-12187-tahvil-bono-stopaj-0-2027",
+   "tarih": "2026-12-31",
+   "etiket": "VERGİ",
+   "baslik": "Devlet tahvili, Hazine bonosu ve kira sertifikasında %0 stopaj 2027’de sürüyor",
+   "metin": "12187 sayılı Kararla GVK geçici 67. madde kapsamındaki %0 stopaj uygulaması bir yıl uzatıldı. 1 Ocak–31 Aralık 2027 arasında edinilen devlet tahvili, Hazine bonosu ve varlık kiralama şirketlerinin kira sertifikalarından elde edilen gelirlerde tevkifat yapılmayacak.",
+   "kaynak": {
+    "ad": "Resmî Gazete 31.12.2026 · Karar 12187 (Dünya)",
+    "url": "https://www.dunya.com/ekonomi/tahvil-bono-ve-kira-sertifikalarinda-sifir-stopaj-2027de-de-surecek-haberi-852714"
+   }
+  },
+  {
+   "id": "isyeri-acil-durum-sok-cihazi-2027",
+   "tarih": "2026-12-31",
+   "etiket": "ÇALIŞMA",
+   "baslik": "İşyerlerinde acil durum planı yenileniyor, şok cihazı zorunluluğu geliyor",
+   "metin": "İşyerlerinde Acil Durumlar Hakkında Yönetmelik değişti: işverenler acil durum planlarını bir yıl içinde gözden geçirmeli, yangın tatbikatı her yıl yapılmalı. Taşınabilir otomatik şok cihazı 500 ve üzeri çalışanlı işyerlerinde 1 Ocak 2027’den, 200–499 çalışanlılarda 2028’den, 100–199 çalışanlılarda 2029’dan itibaren zorunlu.",
+   "kaynak": {
+    "ad": "Resmî Gazete 31.12.2026 · Yönetmelik değişikliği (muhasebenews özeti)",
+    "url": "https://www.muhasebenews.com/31-aralik-2026-resmi-gazete-ozeti/"
+   }
+  },
   {
    "id": "smmm-ymm-asgari-ucret-tarifesi-2027",
    "tarih": "2026-12-30",
@@ -206,39 +240,6 @@
    "kaynak": {
     "ad": "VUK Genel Tebliği Sıra No: 600 · RG 16.12.2026 (Sayı 33462)",
     "url": "https://www.alomaliye.com/2026/12/16/vergi-usul-kanunu-genel-tebligi-sira-no-600/"
-   }
-  },
-  {
-   "id": "perakende-eticaret-cezalari-2027",
-   "tarih": "2026-12-16",
-   "etiket": "ŞİRKETLER",
-   "baslik": "Perakende ve e-ticarette 2027 cezaları %27,83 arttı",
-   "metin": "6585 ve 6563 sayılı kanunlardaki idari para cezalarının 1 Ocak 2027’den itibaren uygulanacak tutarları açıklandı. Fahiş fiyat artışının cezası 230.882 – 2.308.836 TL, stokçuluğun cezası 2.308.836 – 27.706.040 TL oldu. Onay almadan ticari SMS ya da e-posta göndermenin cezası 3.654 – 18.291 TL; aynı anda birden fazla kişiye gönderilirse on katına kadar çıkabiliyor.",
-   "kaynak": {
-    "ad": "Ticaret Bakanlığı tebliğleri · RG 16.12.2026 (Sayı 33462) · Dünya Gazetesi",
-    "url": "https://www.dunya.com/ekonomi/marketlere-ve-e-ticaret-sitelerine-yeni-ceza-tarifesi-stokculukta-ceza-27-milyon-lirayi-asacak-haberi-851130"
-   }
-  },
-  {
-   "id": "kv-beyannamesi-e-beyan-test-2026",
-   "tarih": "2026-12-15",
-   "etiket": "VERGİ",
-   "baslik": "Kurumlar vergisi beyannamesi e-Beyan Test’te açıldı",
-   "metin": "GİB, 0010 kodlu kurumlar vergisi beyannamesini Dijital Vergi Dairesi’ndeki “e-Beyan Test” bölümünde denemeye açtı. e-Beyanname yetkisi olan mükellefler ve meslek mensupları kendi şifreleriyle girip deneyebiliyor. 2026 yılı beyannamesinin gerçek uygulamada 1 Nisan 2027’de açılması planlanıyor.",
-   "kaynak": {
-    "ad": "Dijital Vergi Dairesi duyurusu 15.12.2026 · MuhasebeTR",
-    "url": "https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7279"
-   }
-  },
-  {
-   "id": "hal-hakem-siniri-2027",
-   "tarih": "2026-12-15",
-   "etiket": "ŞİRKETLER",
-   "baslik": "Hal hakem heyetine zorunlu başvuru sınırı 1.422.886,56 TL oldu",
-   "metin": "Sebze ve meyve ticaretinde (5957 sayılı Kanun) hal hakem heyetine başvurunun zorunlu olduğu parasal sınır, %27,83 yeniden değerleme oranıyla artırıldı. 1 Ocak 2027’den itibaren 1.422.886,56 TL’nin altındaki uyuşmazlıklarda önce heyete gidilecek. Bu tutar ve üzerindeki uyuşmazlıklarda heyet kararı asliye ticaret mahkemesinde delil olarak kullanılabilecek.",
-   "kaynak": {
-    "ad": "Ticaret Bakanlığı Tebliği · RG 15.12.2026 (Sayı 33461)",
-    "url": "https://www.alomaliye.com/2026/12/15/5957-sayili-hal-kanununda-parasal-sinirlarin-artirilmasina-iliskin-teblig/"
    }
   },
   {
