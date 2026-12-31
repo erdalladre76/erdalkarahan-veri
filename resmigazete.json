@@ -1,7 +1,72 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-30",
+  "guncelleme": "2026-12-31",
   "gunler": [
+    {
+      "tarih": "2026-12-31",
+      "sayi": "33477",
+      "url": "https://www.resmigazete.gov.tr/31.12.2026",
+      "ozet": "Yılın son sayısında tütün ürünlerinde ÖTV, akaryakıtta maktu ÖTV güncellemesinin ertelenmesi, GVK geçici 67 stopajı, kurumlar vergisi istisna oranı, Ar-Ge/teknokent çalışanlarının merkez dışı süreleri, Halkbank esnaf kredisi, işyeri acil durumları ve ithalat tebliğlerine ilişkin düzenlemeler yayımlandı. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "Tütün ürünlerinde ÖTV oranları ve maktu tutarlar yeniden belirlendi (Karar 12185)",
+          "metin": "ÖTV (III) sayılı listenin (B) cetvelindeki tütün mamullerinin vergi oranları ve maktu tutarları değiştirildi. Oran ve yürürlük tarihi için resmî metne bakınız.",
+          "url": "https://www.resmigazete.gov.tr/31.12.2026"
+        },
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "Akaryakıtta maktu ÖTV'nin otomatik güncellenmesi 2027 ilk yarısında uygulanmayacak (Karar 12186)",
+          "metin": "(I) sayılı listedeki mallar için maktu tutarların ÜFE'ye göre güncellenmesini öngören hüküm 2027 Ocak–Haziran döneminde uygulanmayacak.",
+          "url": "https://www.resmigazete.gov.tr/31.12.2026"
+        },
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "GVK geçici 67. madde tevkifat oranlarına ilişkin karar (Karar 12187)",
+          "metin": "Menkul kıymet ve mevduat gibi finansal gelirlere uygulanan geçici 67. madde stopaj oranlarına ilişkin kararda değişiklik yapıldı.",
+          "url": "https://www.resmigazete.gov.tr/31.12.2026"
+        },
+        {
+          "etiket": "VERGİ",
+          "onemli": true,
+          "baslik": "KVK 5/1-(e) istisna oranı değiştirildi (Karar 12188)",
+          "metin": "Kurumlar Vergisi Kanunu'nun 5/1-(e) bendindeki satış kazancı istisnasının oranı yeniden belirlendi; yeni oran için resmî metne bakınız.",
+          "url": "https://www.resmigazete.gov.tr/31.12.2026"
+        },
+        {
+          "etiket": "TEŞVİK",
+          "onemli": true,
+          "baslik": "Teknokent ve Ar-Ge/tasarım merkezi çalışanlarının merkez dışı süreleri (Karar 12189)",
+          "metin": "Stopaj teşvikinden yararlanan personelin bölge ya da merkez dışında geçirebileceği süreler yeniden belirlendi.",
+          "url": "https://www.resmigazete.gov.tr/31.12.2026"
+        },
+        {
+          "etiket": "FİNANS",
+          "onemli": false,
+          "baslik": "Halkbank esnaf ve sanatkâr kredisinde değişiklik (Karar 12192)",
+          "metin": "Esnaf ve sanatkârlara Halkbank aracılığıyla kullandırılan Hazine faiz destekli kredi kararında değişiklik yapıldı.",
+          "url": "https://www.resmigazete.gov.tr/31.12.2026"
+        },
+        {
+          "etiket": "ÇALIŞMA",
+          "onemli": false,
+          "baslik": "İşyerlerinde Acil Durumlar Hakkında Yönetmelikte değişiklik",
+          "metin": "Toplanma yeri, acil durum ekipmanı ve taşınabilir otomatik şok cihazı tanımları eklendi; işverenlerin acil durum ekipmanını hazır tutup bakımını yaptırması gerekiyor.",
+          "url": "https://www.resmigazete.gov.tr/31.12.2026"
+        },
+        {
+          "etiket": "GÜMRÜK",
+          "onemli": false,
+          "baslik": "Gümrük Kanunu uygulama kararı ve ithalat tebliğlerinde değişiklik",
+          "metin": "Gümrük Kanunu'nun bazı maddelerinin uygulanmasına ilişkin karar değiştirildi; ithalatta gözetim 2020/8 tebliği kaldırıldı, 2022/1 tebliği ve haksız rekabete ilişkin 2026/17 tebliği değiştirildi.",
+          "url": "https://www.resmigazete.gov.tr/31.12.2026"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-30",
       "sayi": "33476",
@@ -729,32 +794,6 @@
           "baslik": "Maden rödövans sözleşmelerinde hukuki sorumluluk rödövansçıda kalmaya devam ediyor (AYM E: 2026/15, K: 2026/144)",
           "metin": "Bir iş mahkemesi, Maden Kanunu'nun ek 7. maddesinde rödövans sözleşmesiyle yürütülen madencilik faaliyetlerinden doğan İş Kanunu ile iş sağlığı ve güvenliği sorumluluklarını rödövansçıya bırakan kuraldaki \"ve hukuki\" ibaresinin iptalini istemişti. Anayasa Mahkemesi ibareyi Anayasa'ya aykırı bulmadı ve itirazı oyçokluğuyla reddetti; mevcut uygulama aynen sürüyor.",
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf"
-        }
-      ]
-    },
-    {
-      "tarih": "2026-12-01",
-      "sayi": "33447",
-      "url": "https://www.resmigazete.gov.tr/01.12.2026",
-      "ozet": "Mükellefleri doğrudan etkileyen yeni bir oran ya da yükümlülük yok; Anayasa Mahkemesi anonim şirket genel kurul kararlarının iptaline ilişkin kuralı Anayasa'ya uygun buldu, ayrıca kamu idarelerinin malî raporlamasına ilişkin Kavramsal Çerçeve yayımlandı.",
-      "maddeler": [
-        {
-          "etiket": "TİCARET",
-          "baslik": "Anonim şirkette usulsüz çağrı nedeniyle iptal davası kuralı yerinde kaldı (AYM E: 2026/62, K: 2026/211)",
-          "metin": "Bir bölge adliye mahkemesi, Türk Ticaret Kanunu'nun 446. maddesinde, çağrının usulüne göre yapılmadığını ileri süren pay sahibinin iptal davası açabilmesi için bu aykırılığın genel kurul kararının alınmasında etkili olmasını arayan kuralın iptalini istemişti. Anayasa Mahkemesi kuralı Anayasa'ya aykırı bulmadı ve itirazı reddetti; mevcut uygulama aynen sürüyor.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-8.pdf"
-        },
-        {
-          "etiket": "SGK",
-          "baslik": "En düşük emekli aylığı kuralına yönelik iptal davasında karar verilmedi (AYM E: 2026/29, K: 2026/194)",
-          "metin": "5510 sayılı Kanun'un ek 19. maddesindeki en düşük aylık tutarını 20.000 TL'ye çıkaran 7573 sayılı Kanun hükmünün iptali istenmişti. Tutar, 7590 sayılı Kanun'la 2026 Temmuz ödeme döneminden itibaren 23.552 TL olarak değiştirildiği için Mahkeme, konusu kalmayan istem hakkında karar verilmesine yer olmadığına hükmetti.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-4.pdf"
-        },
-        {
-          "etiket": "MUHASEBE",
-          "baslik": "Kamu idarelerinin malî raporlamasına ilişkin Kavramsal Çerçeve yayımlandı",
-          "metin": "Devlet Muhasebesi Standartları Kurulu, kamu kurum ve kuruluşlarının genel amaçlı malî raporlarının hazırlanması ve sunulmasında esas alınacak Kavramsal Çerçeve'yi yayımladı. Düzenleme kamu idarelerinin muhasebesine yöneliktir; özel sektör işletmelerinin defter ve beyan düzenini değiştirmez.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-2.pdf"
         }
       ]
     }
