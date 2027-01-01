@@ -1,6 +1,97 @@
 {
  "yazilar": [
   {
+   "slug": "kagit-fatura-2027-5000-tl-siniri-isletme-defteri-basit-usul-603-vuk-teblig",
+   "baslik": "Kâğıt Faturaya Bir Yıl Daha: İşletme Defteri ve Basit Usulde 2027 Sınırı 5.000 TL (603 Sıra No.lu VUK Genel Tebliği)",
+   "ozet": "31 Aralık 2026 tarihli Resmî Gazete’de (5. mükerrer) yayımlanan 603 sıra no.lu Vergi Usul Kanunu Genel Tebliği, işletme defteri tutanlar ile basit usule tabi olanlar için 1 Ocak 2027’de bitecek olan kâğıt fatura imkânını bir yıl uzattı. 2027’de vergiler dahil 5.000 TL’yi aşmayan faturalar kâğıt düzenlenebilir; sınır 1 Ocak 2028’de tamamen kalkıyor. Kimleri kapsadığını, örnek hesabı, kaydı ve cezayı derledik.",
+   "tarih": "2027-01-01",
+   "etiketler": [
+    "Vergi Usul Kanunu",
+    "e-Arşiv fatura",
+    "Basit usul",
+    "İşletme defteri",
+    "e-Belge",
+    "Mevzuat"
+   ],
+   "bolumler": [
+    {
+     "baslik": "ÖNCE KISA CEVAP",
+     "liste": [
+      "Kimler: İşletme hesabı esasına göre defter tutanlar ve kazancı basit usulde tespit edilenler. Bilanço esasına göre defter tutanlarda değişiklik yok; onlar 2026 başından beri tutarı ne olursa olsun bütün faturalarını e-Arşiv (ya da e-Fatura) olarak düzenliyor.",
+      "2027: Vergiler dahil toplam tutarı 5.000 TL’yi aşan faturalar e-Arşiv olarak düzenlenir; 5.000 TL’ye kadar olan faturalar kâğıt kesilebilir. 2026’da bu sınır 3.000 TL idi.",
+      "2028: 1 Ocak 2028’den itibaren tutarına bakılmaksızın bütün faturalar e-Arşiv olur.",
+      "Sınır fatura başınadır ve faturanın KDV dahil toplamına bakılır."
+     ]
+    },
+    {
+     "baslik": "NE DEĞİŞTİ?",
+     "paragraflar": [
+      "509 sıra no.lu VUK Genel Tebliğinin IV.2.4.3 bölümü, e-Fatura ve e-Arşiv Fatura uygulamalarına dahil olmayan mükelleflerin belirli tutarı aşan faturalarını GİB’in ücretsiz e-Arşiv Portalından düzenlemesini istiyor. 589 sıra no.lu Tebliğ, işletme defteri tutanlar ve basit usul için vergiler dahil 3.000 TL sınırını 31.12.2026’ya kadar sürdürmüş ve 1 Ocak 2027’den itibaren tutar sınırını kaldırmıştı. 603 sıra no.lu Tebliğ bu kaldırmayı bir yıl erteledi ve 2027 için sınırı 5.000 TL olarak belirledi."
+     ],
+     "liste": [
+      "Fatura düzenleme zorunluluğunun kendisi değişmedi: tüccar, serbest meslek erbabı, defter tutan çiftçi ve vergiden muaf esnafa yapılan satışlarda tutarına bakılmaksızın fatura kesilir; nihai tüketiciye satışta fatura, tutar 2027 fatura düzenleme sınırı olan 15.000 TL’yi (VUK 232; 602 sıra no.lu Tebliğ) aşarsa ya da alıcı isterse zorunludur.",
+      "e-Arşiv Fatura uygulamasına ciro sınırı nedeniyle zorunlu geçmesi gerekenlerin yükümlülüğü aynen sürüyor; bu erteleme onları kapsamaz.",
+      "598 ve 600 sıra no.lu Tebliğlerle gelen değişiklikler (bilgi fişinin kalkması, e-Belge düzenleyebilen yeni nesil yazarkasadan kâğıt çıktı verilmesi) 1 Ocak 2027’de yürürlüğe girdi; 603 sıra no.lu Tebliğ bunları değiştirmedi."
+     ]
+    },
+    {
+     "baslik": "ÖRNEK HESAP",
+     "paragraflar": [
+      "Örnek (varsayımsal rakamlar): İşletme defteri tutan bir oto tamircisi 12 Ocak 2027’de bir şirkete KDV dahil 4.800 TL’lik hizmet veriyor. Bedel 4.800 / 1,20 = 4.000 TL, KDV (%20) 800 TL. Toplam 5.000 TL’yi aşmadığı için fatura kâğıt düzenlenebilir.",
+      "Aynı tamirci 8 Şubat 2027’de KDV dahil 6.000 TL’lik (5.000 TL + 1.000 TL KDV) hizmet veriyor. Toplam 5.000 TL’yi aştığı için fatura GİB e-Arşiv Portalından (ya da izinli bir cihaz veya özel entegratör üzerinden) e-Arşiv olarak düzenlenmelidir.",
+      "Aynı 4.800 TL’lik hizmet 10 Ocak 2028’de verilirse, tutar ne olursa olsun fatura e-Arşiv olur."
+     ]
+    },
+    {
+     "baslik": "İŞLETME DEFTERİNE KAYIT",
+     "paragraflar": [
+      "Belgenin kâğıt ya da e-Arşiv olması kaydı değiştirmez; hasılat KDV hariç tutarla gelir sayfasına, KDV ayrı sütuna yazılır. Basit usul mükellefleri işletme defteri tutmaz, aldıkları ve verdikleri belgeleri muhafaza eder ve Dijital Vergi Dairesi’ndeki kayıtlarını kontrol eder."
+     ],
+     "kayit": [
+      [
+       "Tarih / belge",
+       "Açıklama",
+       "Hasılat (KDV hariç)",
+       "KDV"
+      ],
+      [
+       "12.01.2027 · kâğıt fatura",
+       "Bakım hizmeti",
+       "4.000,00",
+       "800,00"
+      ],
+      [
+       "08.02.2027 · e-Arşiv fatura",
+       "Bakım hizmeti",
+       "5.000,00",
+       "1.000,00"
+      ]
+     ]
+    },
+    {
+     "baslik": "CEZA",
+     "paragraflar": [
+      "e-Arşiv olarak düzenlenmesi gereken fatura kâğıt düzenlenirse VUK 353/1 kapsamında özel usulsüzlük cezası kesilir: fatura tutarının %10’u, 2027’de ilk tespitte belge başına en az 21.000 TL (602 sıra no.lu VUK Genel Tebliği). Yukarıdaki 6.000 TL’lik fatura kâğıt düzenlenseydi %10 hesabı 600 TL çıkar, ancak alt sınır nedeniyle ceza 21.000 TL olurdu. Bir takvim yılında her belge türü için toplam ceza 21.000.000 TL’yi geçemez."
+     ]
+    },
+    {
+     "baslik": "YAPILACAKLAR",
+     "liste": [
+      "Kâğıt fatura kesmeye devam edecekseniz her faturada KDV dahil toplamın 5.000 TL’yi aşıp aşmadığına bakın; aşan faturayı e-Arşiv düzenleyin.",
+      "GİB e-Arşiv Portalı kullanıcı kodu ve şifrenizi almadıysanız şimdi alın; 2028’de bütün faturalar e-Arşiv olacak.",
+      "Elinizdeki kâğıt fatura stoğunu 2027’de 5.000 TL’ye kadarki faturalarda kullanabilirsiniz; 2028’e devretmeyin.",
+      "Bilanço esasına geçecekseniz (2026 iş hacminiz 2027 hadlerini aşıyorsa) bütün faturalarınız 1 Ocak 2027’den itibaren e-Arşiv olur; defter hadlerini erdalkarahan.com/#h-defterhad sihirbazında kontrol edin."
+     ]
+    }
+   ],
+   "kaynaklar": [
+    "Vergi Usul Kanunu Genel Tebliği (Sıra No: 603), RG 31.12.2026, Sayı 33477 (5. Mükerrer) – https://www.alomaliye.com/2026/12/31/vergi-usul-kanunu-genel-tebligi-sira-no-603/",
+    "Vergi Usul Kanunu Genel Tebliği (Sıra No: 602) – 2027 had ve tutarları – https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7310",
+    "Takvim, 31.12.2026: Bazı mükelleflerin elektronik arşiv fatura düzenleme zorunluluğu ertelendi – https://www.takvim.com.tr/ekonomi/2026/12/31/bazi-mukelleflerin-elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi",
+    "TÜRMOB / MuhasebeTR – 589 sıra no.lu VUK Genel Tebliği (RG 31.12.2025) – https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7116"
+   ]
+  },
+  {
    "slug": "istirak-hissesi-satis-kazanci-istisnasi-yuzde-0-12188-cbk-kvk-5-1-e",
    "baslik": "İştirak Hissesi Satış Kazancı İstisnası %0’a İndi: KVK 5/1-e ve 12188 Sayılı Cumhurbaşkanı Kararı (31.12.2026)",
    "ozet": "31 Aralık 2026 tarihli Resmî Gazete’de yayımlanan 12188 sayılı Cumhurbaşkanı Kararıyla Kurumlar Vergisi Kanunu 5/1-e bendindeki satış kazancı istisnasının oranı %0 olarak belirlendi. En az iki yıl elde tutulan iştirak hisselerinin satışında artık kazancın tamamı kurumlar vergisine tabi. Kimleri kapsadığını, satış tarihinin önemini, örnek hesabı ve muhasebe kaydını derledik.",
@@ -977,7 +1068,7 @@
   {
    "slug": "kagit-fatura-bitiyor-yazarkasadan-e-belge-kagit-cikti-zorunlu-1-ocak-2027",
    "baslik": "1 Ocak 2027’de Fatura ve Yazarkasada Üç Değişiklik: Kâğıt Fatura Bitiyor, Bilgi Fişi Kalkıyor, Cihazdan Kesilen e-Belgenin Çıktısı Müşteriye Verilecek",
-   "ozet": "16 Aralık 2026 tarihli Resmî Gazete’de yayımlanan 600 sıra no.lu Vergi Usul Kanunu Genel Tebliği, ödeme e-Belge düzenleyebilen yeni nesil yazarkasadan alındığında e-Belgenin kâğıt çıktısının müşteriye verilmesini zorunlu kılıyor. Aynı tarihte bilgi fişi kalkıyor, işletme defteri tutanlar ve basit usule tabi olanlar için 3.000 TL’ye kadar kâğıt fatura imkânı da sona eriyor. Kimin ne yapması gerektiğini, örnek hesabı ve muhasebe kaydını derledik.",
+   "ozet": "16 Aralık 2026 tarihli Resmî Gazete’de yayımlanan 600 sıra no.lu Vergi Usul Kanunu Genel Tebliği, ödeme e-Belge düzenleyebilen yeni nesil yazarkasadan alındığında e-Belgenin kâğıt çıktısının müşteriye verilmesini zorunlu kılıyor. Aynı tarihte bilgi fişi kalkıyor. (Güncelleme 01.01.2027: 603 sıra no.lu Tebliğle işletme defteri tutanlar ve basit usul için kâğıt fatura imkânı 2027’de 5.000 TL’ye kadar sürüyor.) Kimin ne yapması gerektiğini, örnek hesabı ve muhasebe kaydını derledik.",
    "tarih": "2026-12-16",
    "etiketler": [
     "Vergi Usul Kanunu",
@@ -992,7 +1083,7 @@
     {
      "baslik": "ÖNCE KISA CEVAP",
      "liste": [
-      "Kâğıt fatura: İşletme defteri tutanlar ile basit usule tabi olanların vergiler dahil 3.000 TL’ye kadar kâğıt fatura kesebildiği süre 31.12.2026’da bitiyor. 1 Ocak 2027’den itibaren tutarı ne olursa olsun bütün faturalar e-Arşiv (satıcı ve alıcı e-Fatura’ya kayıtlıysa e-Fatura) olacak (589 sıra no.lu VUK Genel Tebliği).",
+      "Kâğıt fatura (01.01.2027 güncellemesi): 31.12.2026 tarihli 603 sıra no.lu VUK Genel Tebliği, işletme defteri tutanlar ile basit usule tabi olanların kâğıt fatura imkânını bir yıl uzattı. 2027’de vergiler dahil 5.000 TL’yi aşan faturalar e-Arşiv, 5.000 TL’ye kadar olanlar kâğıt olabilir; 1 Ocak 2028’den itibaren bütün faturalar e-Arşiv. Ayrıntı: erdalkarahan.com/#yz-kagit-fatura-2027-5000-tl-siniri-isletme-defteri-basit-usul-603-vuk-teblig",
       "Bilgi fişi: “Bilgi fişi” tanımı ve yazarkasadan alınan fatura bilgi fişi uygulaması 1 Ocak 2027’de kalkıyor; uygun cihazlardan doğrudan e-Belge düzenlenebilecek (598 sıra no.lu VUK Genel Tebliği).",
       "Kâğıt çıktı: Ödeme, e-Belge düzenleyebilen yeni nesil yazarkasadan alınırsa, ödeme türü ne olursa olsun e-Belgenin kâğıt çıktısı cihazdan alınıp müşteriye verilecek (600 sıra no.lu VUK Genel Tebliği)."
      ]
@@ -1000,11 +1091,11 @@
     {
      "baslik": "1) KÂĞIT FATURA KİMİN İÇİN BİTİYOR?",
      "paragraflar": [
-      "509 sıra no.lu VUK Genel Tebliğine göre, e-Fatura ve e-Arşiv Fatura uygulamalarına dahil olmayan mükellefler de belirli tutarı aşan faturalarını GİB’in ücretsiz e-Arşiv Portalından düzenlemek zorunda. 2026 başından itibaren bilanço esasına göre defter tutanlarda tutar sınırı kalkmıştı. 31 Aralık 2025 tarihli Resmî Gazete’de yayımlanan 589 sıra no.lu Tebliğ, işletme hesabı esasına göre defter tutanlar ve basit usule tabi olanlar için vergiler dahil 3.000 TL sınırını bir yıl daha, 31.12.2026’ya kadar sürdürdü. Bu süre doluyor."
+      "509 sıra no.lu VUK Genel Tebliğine göre, e-Fatura ve e-Arşiv Fatura uygulamalarına dahil olmayan mükellefler de belirli tutarı aşan faturalarını GİB’in ücretsiz e-Arşiv Portalından düzenlemek zorunda. 2026 başından itibaren bilanço esasına göre defter tutanlarda tutar sınırı kalkmıştı. 31 Aralık 2025 tarihli Resmî Gazete’de yayımlanan 589 sıra no.lu Tebliğ, işletme hesabı esasına göre defter tutanlar ve basit usule tabi olanlar için vergiler dahil 3.000 TL sınırını bir yıl daha, 31.12.2026’ya kadar sürdürdü. Bu süre 603 sıra no.lu Tebliğle (RG 31.12.2026) bir yıl uzatıldı: 2027’de sınır 5.000 TL, 2028’de sınır yok."
      ],
      "liste": [
-      "1 Ocak 2027’den itibaren bu mükelleflerin 500 TL’lik faturası da e-Arşiv olarak düzenlenir.",
-      "Esnaf odalarından alınan kâğıt faturalar kullanılamaz.",
+      "2027’de bu mükelleflerin vergiler dahil 5.000 TL’yi aşan faturaları e-Arşiv olarak düzenlenir; 1 Ocak 2028’den itibaren 500 TL’lik fatura da e-Arşiv olur.",
+      "Esnaf odalarından alınan kâğıt faturalar 2027’de yalnız 5.000 TL’ye kadarki faturalarda kullanılabilir.",
       "Fatura düzenlemenin zorunlu olmadığı satışlarda yazarkasa fişi ya da perakende satış fişi verilmeye devam eder; bu kural değişmedi.",
       "Mali mühür, e-imza ya da cihazın arızalanması veya çalınması gibi belgelenebilen hâllerde geçici olarak kâğıt belge düzenlenebilir; diğer istisnalar 509 sıra no.lu Tebliğin V.7 ve VIII. bölümlerinde sayılıyor."
      ]
@@ -1035,7 +1126,7 @@
     {
      "baslik": "ÖRNEK HESAP",
      "paragraflar": [
-      "Örnek (varsayımsal rakamlar): İşletme defteri tutan bir tamirci, bir şirkete KDV dahil 2.400 TL’lik hizmet veriyor. Bedel 2.400 / 1,20 = 2.000 TL, KDV (%20) 400 TL. İşlem 30 Aralık 2026’da yapılırsa tutar 3.000 TL’yi aşmadığı için kâğıt fatura kesilebilir. Aynı hizmet 4 Ocak 2027’de verilirse tutara bakılmaksızın e-Arşiv fatura düzenlenir.",
+      "Örnek (varsayımsal rakamlar): İşletme defteri tutan bir tamirci, bir şirkete KDV dahil 2.400 TL’lik hizmet veriyor. Bedel 2.400 / 1,20 = 2.000 TL, KDV (%20) 400 TL. Tutar 2027’de 5.000 TL’yi aşmadığı için kâğıt fatura kesilebilir (603 sıra no.lu Tebliğ). Aynı hizmet 4 Ocak 2028’de verilirse tutara bakılmaksızın e-Arşiv fatura düzenlenir.",
       "İkinci örnek: Bilanço esasına tabi bir mağaza, 5 Ocak 2027’de KDV dahil 18.000 TL’lik satışın bedelini e-Belge düzenleyebilen yazarkasadan kredi kartıyla tahsil ediyor. Bedel 18.000 / 1,20 = 15.000 TL, KDV 3.000 TL. e-Arşiv fatura cihazdan düzenlenir, kâğıt çıktısı müşteriye verilir; ayrıca bilgi fişi verilmez."
      ]
     },
@@ -1071,7 +1162,7 @@
      "baslik": "YIL BİTMEDEN YAPILACAKLAR",
      "liste": [
       "İşletme defteri tutuyorsanız ya da basit usuldeyseniz GİB e-Arşiv Portalı kullanıcı kodu ve şifrenizi şimdiden alın, deneme amaçlı taslak fatura hazırlayıp ekranı tanıyın.",
-      "Elinizde kalan kâğıt faturaları 2027’de kullanmayın; iptali için muhasebecinize danışın.",
+      "Elinizde kalan kâğıt faturaları 2027’de yalnız 5.000 TL’ye kadarki faturalarda kullanabilirsiniz; 2028’e devretmeyin.",
       "Yazarkasanızın e-Belge düzenleyebilen bir model olup olmadığını ve yazılım güncellemesinin ne zaman yükleneceğini satıcınıza ya da yetkili servise sorun.",
       "Kasadaki personele, cihazdan kesilen e-Belgenin çıktısının müşteriye verilmesi gerektiğini anlatın.",
       "Belge düzenlenmemesi hâlinde uygulanan cezalar için sitedeki ‘Güncel cezalar’ sekmesine (VUK 353), durumunuza göre ayrıntı için ‘e-Belgede 2027 değişiklikleri’ sihirbazına bakabilirsiniz."
@@ -1079,6 +1170,7 @@
     }
    ],
    "kaynaklar": [
+    "Vergi Usul Kanunu Genel Tebliği (Sıra No: 603), RG 31.12.2026, Sayı 33477 (5. Mükerrer) – https://www.alomaliye.com/2026/12/31/vergi-usul-kanunu-genel-tebligi-sira-no-603/",
     "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600), RG 16.12.2026, Sayı 33462 – https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm",
     "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601), RG 16.12.2026, Sayı 33462 – https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm",
     "PwC Türkiye – 598 sıra no.lu VUK Genel Tebliği (RG 24.11.2026, Sayı 33440) – https://www.pwc.com.tr/tr/hizmetlerimiz/vergi/dolayli-vergi/bultenler/e-donusum-bultenleri/2026/vergi-usul-kanunu-genel-tebligi-509-degisiklik-598.html",

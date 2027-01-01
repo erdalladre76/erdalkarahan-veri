@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17",
+ "guncelleme": "2027-01-01",
  "aciklama": "Resmî oran ve tutarlar değiştiğinde yalnızca bu dosyayı (ve gerekirse cezalar.json, beyan_vergi.json, sgk_formlar.json, yazilar.json) güncelleyin; site yeni değerleri otomatik kullanır.",
  "kidemTavan": [
   {
@@ -184,26 +184,26 @@
   "avans": "TCMB reeskont ve avans faiz oranları (yıllık %), yürürlük tarihleriyle; #h-reeskont sihirbazı avans oranını kullanır"
  },
  "P26": {
-  "asg": 33030,
+  "asg": 42966,
   "sgkI": 0.14,
   "issI": 0.01,
   "dv": 0.00759,
   "tavanX": 9,
   "dil": [
    [
-    190000,
+    240000,
     0.15
    ],
    [
-    400000,
+    500000,
     0.2
    ],
    [
-    1500000,
+    1900000,
     0.27
    ],
    [
-    5300000,
+    6700000,
     0.35
    ],
    [
@@ -342,11 +342,15 @@
      "Yıllık %36,75 · önceki %38,75"
     ],
     [
-     "Kanuni faiz (31.07.2026’dan)",
-     "Yıllık %31"
+     "Kanuni faiz (01.01.2027’den)",
+     "Yıllık %29,40 · önceki %31"
+    ],
+    [
+     "Ticari temerrüt faizi (2027, TTK/3095 md. 2)",
+     "Yıllık %37,75"
     ]
    ],
-   "note": "CBK 12028 (RG 27.11.2026/33443) ve Tahsilat Genel Tebliği Seri: C Sıra No: 10. 27.11.2026’dan önceki süreler eski oranla, sonrası yeni oranla hesaplanır. Tahsilat Genel Tebliği Seri: B Sıra No: 21 (RG 03.12.2026/33449): vergi dairesine olan ve vadesi 30.11.2026’ya kadar gelmiş borçlar 05.02.2027’ye kadar başvuruyla yıllık %18 faizle 36/48/60/72 taksite bölünebilir (ÖTV, BSMV ve 2026 geçici vergileri hariç); devam eden teciller kalan taksitlerde 03.12.2026’dan itibaren başvurusuz %18 faize tabi. TCMB reeskont ve avans oranları: RG 17.12.2026/33463; yıl sonu senet ve çek reeskontunda avans faizi kullanılır. Kanuni faiz, önceki yılın 31 Aralık günündeki reeskont oranının %80’idir (3095 s. Kanun md. 1); reeskont oranı yıl sonuna kadar değişmezse 01.01.2027’den itibaren %29,40 olur."
+   "note": "CBK 12028 (RG 27.11.2026/33443) ve Tahsilat Genel Tebliği Seri: C Sıra No: 10. 27.11.2026’dan önceki süreler eski oranla, sonrası yeni oranla hesaplanır. Tahsilat Genel Tebliği Seri: B Sıra No: 21 (RG 03.12.2026/33449): vergi dairesine olan ve vadesi 30.11.2026’ya kadar gelmiş borçlar 05.02.2027’ye kadar başvuruyla yıllık %18 faizle 36/48/60/72 taksite bölünebilir (ÖTV, BSMV ve 2026 geçici vergileri hariç); devam eden teciller kalan taksitlerde 03.12.2026’dan itibaren başvurusuz %18 faize tabi. TCMB reeskont ve avans oranları: RG 17.12.2026/33463; yıl sonu senet ve çek reeskontunda avans faizi kullanılır. Kanuni faiz, önceki yılın 31 Aralık günündeki reeskont oranının %80’idir (3095 s. Kanun md. 1): 31.12.2026’daki %36,75 reeskont oranıyla 01.01.2027’den itibaren %29,40 (31.07–31.12.2026 arası %31). Ticari temerrüt faizi 2027’de 31.12.2026’daki avans faizi olan %37,75."
   },
   "kira": {
    "t": "Kira artış oranı (yasal üst sınır)",
@@ -415,39 +419,39 @@
  },
  "gecbeyan": {
   "aciklama": "Geç beyan / beyanname vermeme cezası hesaplayıcısı (#gecbeyan) ve rapor parası (#h-raporparasi) için. gz: aylık gecikme ve pişmanlık zammı (%); asgari: brüt asgari ücret (SGK idari para cezası ve rapor parası hesabı); usul: VUK 352 genel usulsüzlük cezaları [ad, 1. derece, 2. derece] sırası sabit (sermaye şirketleri, 1. sınıf, 2. sınıf, diğer beyanname veren, basit usul, muaf esnaf); hol: son günü kaydıran resmî tatiller (YYYY-AA-GG; tam gün); ext: GİB süre uzatmaları {'tur|YYYY-AA':'YYYY-AA-GG'} tur: kdv, kdv2, mv (muhtasar vergi), ms (muhtasar SGK belge), dv, kon, tp, gek, gec, gv, kv. ozel: VUK mük. 355/1 özel usulsüzlük cezası tam tutarları (e-beyanı zorunlu beyannamelerin geç verilmesi; aynı mükellef sırası; 30 gün içinde 1/10, 31–60. gün 1/5).",
-  "guncelleme": "03.12.2026",
+  "guncelleme": "01.01.2027",
   "gz": 3.2,
-  "asgari": 33030,
+  "asgari": 42966,
   "usul": [
    [
     "Sermaye şirketleri",
-    35000,
-    17000
+    44000,
+    21000
    ],
    [
     "1. sınıf tüccar ve serbest meslek erbabı",
-    17000,
-    8700
+    21000,
+    11000
    ],
    [
     "2. sınıf tüccar",
-    8700,
-    6000
+    11000,
+    7600
    ],
    [
     "Diğer beyanname veren gelir vergisi mükellefleri",
-    6000,
-    4000
+    7600,
+    5000
    ],
    [
     "Basit usul",
-    4000,
-    2600
+    5000,
+    3300
    ],
    [
     "Gelir vergisinden muaf esnaf",
-    2600,
-    1700
+    3300,
+    2100
    ]
   ],
   "hol": [
@@ -482,12 +486,12 @@
    "kon|2026-04": "2026-06-03"
   },
   "ozel": [
-   35000,
-   35000,
-   17000,
-   8700,
-   17000,
-   8700
+   44000,
+   44000,
+   21000,
+   11000,
+   21000,
+   11000
   ]
  }
 }
