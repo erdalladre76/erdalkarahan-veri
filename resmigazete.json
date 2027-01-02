@@ -1,7 +1,23 @@
 {
   "aciklama": "Günlük Resmî Gazete özeti. Yalnızca muhasebe, vergi, SGK, ticaret ve işletmeleri ilgilendiren başlıklar; metinler özet niteliğindedir, bağlayıcı olan Resmî Gazete metnidir.",
-  "guncelleme": "2026-12-31",
+  "guncelleme": "2027-01-02",
   "gunler": [
+    {
+      "tarih": "2027-01-02",
+      "sayi": "33478",
+      "url": "https://www.resmigazete.gov.tr/02.01.2027",
+      "ozet": "Ticari işlemlerde geç ödemelere uygulanacak 2027 yılı temerrüt faiz oranı ve asgari giderim tutarı belirlendi. (Resmî metinden henüz doğrulanmadı.)",
+      "dogrulanmadi": true,
+      "maddeler": [
+        {
+          "etiket": "TİCARET",
+          "onemli": true,
+          "baslik": "Geç ödemelerde 2027 temerrüt faizi %41, asgari giderim 2.190 TL",
+          "metin": "Mal ve hizmet tedarikinde sözleşmede faiz öngörülmemişse ya da hüküm geçersizse geç ödemelere yıllık %41 temerrüt faizi uygulanacak (2026'da %43); alacaklı tahsil masrafı için en az 2.190 TL giderim isteyebilecek. Oran ve tutar 1 Ocak 2027'den itibaren geçerli.",
+          "url": "https://www.resmigazete.gov.tr/02.01.2027"
+        }
+      ]
+    },
     {
       "tarih": "2026-12-31",
       "sayi": "33477",
@@ -774,26 +790,6 @@
           "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261203-4.htm",
           "site": "#h-tecil",
           "siteAd": "Vergi Borcu Taksitlendirme Hesaplama"
-        }
-      ]
-    },
-    {
-      "tarih": "2026-12-02",
-      "sayi": "33448",
-      "url": "https://www.resmigazete.gov.tr/02.12.2026",
-      "ozet": "Mükellefleri doğrudan etkileyen yeni bir oran ya da yükümlülük yok; Anayasa Mahkemesi, tasfiye edilen tasarruf finansman şirketlerinin sahiplerinden TMSF'nin tahsilat yapmasına imkân veren ibareleri iptal etti, maden rödövans sözleşmelerinde işçilik sorumluluğunu rödövansçıya bırakan kuralı ise yerinde bıraktı.",
-      "maddeler": [
-        {
-          "etiket": "FİNANS",
-          "baslik": "Tasarruf finansman şirketi sahiplerinden TMSF tahsilatına imkân veren ibareler iptal edildi (AYM E: 2026/64, K: 2026/180)",
-          "metin": "6361 sayılı Kanun'un geçici 9. maddesinin (3) numaralı fıkrası, tasfiye edilen tasarruf finansman şirketlerinin sözleşmelerini devralan şirkete TMSF'nin ödediği tutarların, devreden şirketin yanında sahiplerinden de takip ve tahsil edilmesine imkân veriyordu. Anayasa Mahkemesi, Danıştay'ın başvurusu üzerine fıkradaki \"sahiplerinden ve/veya\" ve \"ya da sahiplerinin\" ibarelerini oybirliğiyle iptal etti.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-4.pdf"
-        },
-        {
-          "etiket": "ÇALIŞMA",
-          "baslik": "Maden rödövans sözleşmelerinde hukuki sorumluluk rödövansçıda kalmaya devam ediyor (AYM E: 2026/15, K: 2026/144)",
-          "metin": "Bir iş mahkemesi, Maden Kanunu'nun ek 7. maddesinde rödövans sözleşmesiyle yürütülen madencilik faaliyetlerinden doğan İş Kanunu ile iş sağlığı ve güvenliği sorumluluklarını rödövansçıya bırakan kuraldaki \"ve hukuki\" ibaresinin iptalini istemişti. Anayasa Mahkemesi ibareyi Anayasa'ya aykırı bulmadı ve itirazı oyçokluğuyla reddetti; mevcut uygulama aynen sürüyor.",
-          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261202-3.pdf"
         }
       ]
     }
