@@ -1,7 +1,7 @@
 {
  "meta": {
   "kaynaklar": [
-   "VUK Genel Tebliği (Sıra No: 602), RG 31.12.2026 Sayı 33477 (5. Mükerrer) – 2027 tutarları, yeniden değerleme oranı %27,83 (tutarlar: alomaliye.com 2027 pratik bilgiler)",
+   "VUK Genel Tebliği (Sıra No: 602), RG 31.12.2026 Sayı 33477 (5. Mükerrer) – 2027 tutarları, yeniden değerleme oranı %27,83 (tutarlar: alomaliye.com 2027 pratik bilgiler ve Tebliğ metni, alomaliye.com/2026/12/31/vergi-usul-kanunu-genel-tebligi-sira-no-602; Tepe YMM özeti)",
    "Asgari Ücret Tespit Komisyonu kararı, RG 25.12.2026 Sayı 33471 – 2027 brüt asgari ücret 42.966,00 TL",
    "VUK Genel Tebliği (Sıra No: 588), RG 31.12.2025 Sayı 33124 (5. Mükerrer) – yeniden değerleme oranı %25,49, yürürlük 01.01.2026 (metin: alomaliye.com)",
    "KPMG Türkiye – Vergi Usul Kanununa Göre Uygulanacak 2026 Yılı Cezaları ile Bazı Parasal Büyüklükler Açıklandı (kpmgvergi.com)",
@@ -68,7 +68,7 @@
     "Usulsüzlük fiili re’sen takdiri gerektirirse cetveldeki cezalar iki kat kesilir (ör. sermaye şirketi 1. derece: 70.000 TL).",
     "Aynı fiil hem usulsüzlük hem vergi ziyaı cezasını gerektiriyorsa (VUK 336) miktarca en ağır olan ceza kesilir.",
     "Ceza kesilmesini gerektiren asgari had (VUK 343): damga vergisinde 150 TL, diğer vergilerde 300 TL.",
-    "Ceza indirimi (VUK 376): 30 gün içinde başvurup ödeme yapılırsa 1/2 indirim; 40.000 TL’yi aşmayan usulsüzlük cezalarında indirim %50 artırımlı (fiilen %75) uygulanır.",
+    "Ceza indirimi (VUK 376): 30 gün içinde başvurup ödeme yapılırsa 1/2 indirim; 50.000 TL’yi (2026’da 40.000 TL) aşmayan usulsüzlük cezalarında indirim %50 artırımlı (fiilen %75) uygulanır.",
     "Usulsüzlük cezalarına gecikme faizi/zammı (ceza kesinleşip vadesinde ödenmedikçe) uygulanmaz."
    ],
    "unverified": [
@@ -81,7 +81,7 @@
    "aciklama": "Belge düzenlememe/almama, e-belge yerine kağıt belge düzenleme, defter ibraz etmeme, bilgi vermeme, tevsik zorunluluğu ve ÖKC/POS ihlalleri için tutarlar (2027: 602 Sıra No.lu Tebliğ; “(2026 tutarı)” yazan satırların 2027 tutarı Tebliğ ekinde; 7524 sayılı Kanunla getirilen tespit sırasına göre artan tutarlar, Kanuna bağlı 2 sayılı cetvel).",
    "kolonlar": [
     "Fiil (madde)",
-    "2026 ceza tutarı",
+    "2027 ceza tutarı",
     "Sınır / açıklama"
    ],
    "satirlar": [
@@ -92,8 +92,8 @@
     ],
     [
      "Perakende satış fişi, ÖKC fişi, giriş ve yolcu taşıma bileti, sevk irsaliyesi, taşıma irsaliyesi, yolcu listesi, günlük müşteri listesi, Bakanlıkça zorunlu tutulan belgelerin düzenlenmemesi/alınmaması/bulundurulmaması, e-belge yerine kağıt düzenlenmesi (VUK 353/2)",
-     "Belge başına: 1. tespit 17.000 TL, 2. tespit 35.000 TL, 3. tespit 53.000 TL, 4. tespit 70.000 TL, 5. tespit 87.000 TL, 6. ve sonraki tespitler 170.000 TL (2026 tutarı)",
-     "Her tespit için belge nevi başına toplam 1.700.000 TL; bir takvim yılında belge nevi başına toplam 17.000.000 TL"
+     "Belge başına: 1. tespit 21.000 TL, 2. tespit 44.000 TL, 3. tespit 67.000 TL, 4. tespit 89.000 TL, 5. tespit 110.000 TL, 6. ve sonraki tespitler 210.000 TL",
+     "Her tespit için belge nevi başına toplam 2.100.000 TL; bir takvim yılında belge nevi başına toplam 21.000.000 TL"
     ],
     [
      "VUK 232/1’deki (1–5) bentleri dışında kalanların (ör. nihai tüketici) 353/2 belgelerini almaması",
@@ -102,42 +102,42 @@
     ],
     [
      "Defterlerin bulundurulmaması, günü gününe kaydedilmemesi, ibraz edilmemesi; levha asılmaması (VUK 353/4)",
-     "3.000 TL (2026 tutarı)",
+     "3.800 TL",
      ""
     ],
     [
      "Muhasebe standartları, tek düzen hesap planı ve muhasebe programlarına ilişkin kurallara uyulmaması (VUK 353/6)",
-     "110.000 TL (2026 tutarı)",
+     "140.000 TL",
      ""
     ],
     [
      "Vergi kimlik numarası kullanılmadan işlem yapılması (VUK 353/7)",
-     "3.500 TL (2026 tutarı)",
+     "4.400 TL",
      ""
     ],
     [
      "Matbaa işletmecilerinin belge basım bildirimlerini yapmaması (VUK 353/8)",
-     "11.700 TL (2026 tutarı)",
-     "Bir takvim yılında toplam 2.200.000 TL"
+     "14.900 TL",
+     "Bir takvim yılında toplam 2.800.000 TL"
     ],
     [
      "4358 sayılı Kanun kapsamındaki vergi kimlik numarası bildirim/kontrol yükümlülüklerine uyulmaması (VUK 353/9)",
-     "15.000 TL (2026 tutarı)",
+     "19.000 TL",
      ""
     ],
     [
      "VUK 127/d uyarınca yetkililerin durdurma talebine uymayan araç sahipleri (VUK 353/10)",
-     "26.000 TL (2026 tutarı)",
+     "33.000 TL",
      ""
     ],
     [
      "Tasdik raporu şartı getirilen mükelleflerin raporu ibraz etmemesi (VUK 353/11)",
-     "Alt sınır 400.000 TL (2026 tutarı)",
-     "Üst sınır 4.000.000 TL"
+     "Alt sınır 500.000 TL",
+     "Üst sınır 5.000.000 TL"
     ],
     [
      "Damga vergisine ilişkin özel usulsüzlük (her kağıt için)",
-     "70 TL (2026 tutarı)",
+     "89 TL",
      ""
     ],
     [
@@ -152,33 +152,33 @@
     ],
     [
      "Aracı hizmet sağlayıcı/yer sağlayıcıların Mük. 257/1-(7) bildirimlerini yapmaması (her bildirim)",
-     "1. sınıf: 35.000 TL; 2. sınıf: 17.000 TL; diğerleri: 8.700 TL (2026 tutarı)",
-     "Bildirim başına üst sınır 17.000.000 TL"
+     "1. sınıf: 44.000 TL; 2. sınıf: 21.000 TL; diğerleri: 11.000 TL",
+     "Bildirim başına üst sınır 21.000.000 TL"
     ],
     [
      "Mük. 257/1-(8) ve (10) kapsamındaki yükümlülükler (akaryakıt, LPG, motorlu araç ticareti teminatı vb.)",
-     "Önceki yıl brüt satışların binde 3’ü (genel kural) (2026 tutarı)",
-     "Üst sınır 17.000.000 TL"
+     "Önceki yıl brüt satışların binde 3’ü (genel kural)",
+     "Üst sınır 21.000.000 TL"
     ],
     [
      "Tahsilat ve ödemelerin banka/ödeme kuruluşu belgeleriyle tevsik edilmemesi (Mük. 355/4)",
-     "İşlem tutarının %10’u; asgari 1. sınıf 35.000 TL (2026 tutarı)",
-     "Bir takvim yılında toplam 35.000.000 TL"
+     "İşlem tutarının %10’u; asgari 1. sınıf 44.000 TL",
+     "Bir takvim yılında toplam 44.000.000 TL"
     ],
     [
      "Mal/hizmet bedelinin başkasının adına/hesabına tahsil edilmesi",
-     "İşlem tutarının %10’u; asgari 1. sınıf 35.000 TL, 2. sınıf 17.000 TL, diğerleri 8.700 TL (2026 tutarı)",
-     "Bir takvim yılında toplam 35.000.000 TL"
+     "İşlem tutarının %10’u; asgari 1. sınıf 44.000 TL, 2. sınıf 21.000 TL, diğerleri 11.000 TL",
+     "Bir takvim yılında toplam 44.000.000 TL"
     ],
     [
      "Kendi adına kayıtlı olmayan POS/ödeme sistemiyle tahsilat yapılması",
      "Her işlem için: 1. sınıf 105.000 TL, 2. sınıf 51.000 TL, diğerleri 26.100 TL (2026 tutarı)",
-     "Bir takvim yılında toplam 35.000.000 TL"
+     "Bir takvim yılında toplam 44.000.000 TL"
     ],
     [
      "ÖKC ve POS kullanımına ilişkin kurallara uyulmaması (Mük. 355/12)",
      "350.000 TL (2026 tutarı)",
-     "Bir takvim yılında toplam 35.000.000 TL"
+     "Bir takvim yılında toplam 44.000.000 TL"
     ],
     [
      "Gerçek faydalanıcı bildirim yükümlülüğüne uyulmaması",
@@ -187,8 +187,8 @@
     ],
     [
      "VUK 153/A teminatının verilmemesi",
-     "Sahte belge tutarının %10’u (2026 tutarı)",
-     "Alt sınır 1.200.000 TL; üst sınır 17.000.000 TL"
+     "Sahte belge tutarının %10’u",
+     "Alt sınır 1.500.000 TL; üst sınır 21.000.000 TL"
     ]
    ],
    "notlar": [
@@ -196,13 +196,13 @@
     "VUK’da öngörülen belge yerine başka bir belge düzenlenmesi halinde ceza iki kat; karşı tarafın 5 iş günü içinde bildirmesi halinde altı kat uygulanır.",
     "Aynı denetimde tespit edilen birden fazla belge kural olarak tek tespit sayılır; tespit sırası aynı takvim yılı içinde izlenir.",
     "353 ve Mük. 355 cezaları vergi ziyaı cezasıyla birlikte ayrıca kesilir (VUK 336 uygulanmaz); farklı fiillere ait yıllık üst sınırlar ayrı ayrı uygulanır.",
-    "Ceza indirimi (VUK 376): özel usulsüzlük cezalarında 1/2; 40.000 TL’yi aşmayanlarda %75. 40.000 TL’yi aşan özel usulsüzlük cezaları uzlaşmaya konu edilebilir.",
-    "İzaha davet (VUK 370): kullanılan sahte veya yanıltıcı belge tutarı sınırı 870.000 TL.",
+    "Ceza indirimi (VUK 376): özel usulsüzlük cezalarında 1/2; 50.000 TL’yi aşmayanlarda %75. 50.000 TL’yi aşan özel usulsüzlük cezaları uzlaşmaya konu edilebilir (2027 sınırı, VUK Ek 1 ve 602 Sıra No.lu Tebliğ; 2026’da 40.000 TL).",
+    "İzaha davet (VUK 370): kullanılan sahte veya yanıltıcı belge tutarı sınırı 2027’de 1.100.000 TL (2026: 870.000 TL).",
     "Elektronik ortamda verilmesi zorunlu beyanname süresinden sonra 30 gün içinde verilirse mük. 355/1 cezasının 1/10’u, izleyen 30 gün içinde verilirse 1/5’i kesilir; pişmanlık bu cezayı kaldırmaz."
    ],
    "unverified": [
     "Tevsik zorunluluğu (Mük. 355/4) ihlalinde 2. sınıf (17.000 TL) ve diğerleri (8.700 TL) için asgari tutarlar 2026 kaynağında açıkça gösterilmedi; kanun yapısı gereği Mük. 355/1 tutarlarına bağlı olması beklenir.",
-    "01.01.2027 günlük kontrol: 602 sıra no.lu Tebliğin eki birincil kaynaktan okunamadı; 352, 353/1, 353/3 (232/1 dışındakiler), mük. 355/1 ve 107/A tutarları ikincil kaynaktan (alomaliye 2027 pratik bilgiler) alındı ve VUK mük. 414 yuvarlamasıyla tutarlı. “(2026 tutarı)” yazan satırlar güncellenmedi."
+    "01.01.2027 günlük kontrol: 602 sıra no.lu Tebliğin eki birincil kaynaktan okunamadı; 352, 353/1, 353/3 (232/1 dışındakiler), mük. 355/1 ve 107/A tutarları ikincil kaynaktan (alomaliye 2027 pratik bilgiler) alındı ve VUK mük. 414 yuvarlamasıyla tutarlı. “(2026 tutarı)” yazan satırlar güncellenmedi. 02.01.2027: 353/2, 353/4, 353/6–11, damga özel usulsüzlüğü, mük. 257/1-(7), tevsik ve başkası adına tahsilat asgari tutarları, yıllık üst sınırlar, 153/A, VUK Ek 1 (50.000 TL) ve 370 (1.100.000 TL) 602 Sıra No.lu Tebliğin alomaliye ve Tepe YMM’deki metninden güncellendi; hepsi 2026 tutarı × 1,2783’ün VUK mük. 414 yuvarlamasıyla tutarlı. Başkasına ait POS ile tahsilatta işlem başına tutar, ÖKC/POS kuralları (350.000 TL) ve gerçek faydalanıcı (105.000 TL) satırlarının 2027 tutarı kaynaklarda görülemedi; 2026 tutarı olarak bırakıldı."
    ]
   },
   {
@@ -272,22 +272,22 @@
     ],
     [
      "Ceza indirimi – usulsüzlük ve özel usulsüzlük (VUK 376)",
-     "1/2 indirim; 40.000 TL’yi aşmayanlarda %75",
-     "%50 artırımlı indirim sınırı 588 Sıra No.lu Tebliğ ile 40.000 TL"
+     "1/2 indirim; 50.000 TL’yi aşmayanlarda %75 (2026: 40.000 TL)",
+     "%50 artırımlı indirim sınırı 602 Sıra No.lu Tebliğ ile 2027’de 50.000 TL (588 Sıra No.lu Tebliğ ile 2026’da 40.000 TL)"
     ],
     [
      "Tarhiyat sonrası uzlaşma (VUK Ek 1)",
-     "Usulsüzlük/özel usulsüzlük cezaları 40.000 TL’yi aşıyorsa",
+     "Usulsüzlük/özel usulsüzlük cezaları 50.000 TL’yi aşıyorsa (2026: 40.000 TL)",
      "7524 s. Kanunla vergi aslı uzlaşma kapsamından çıkarıldı; yalnızca cezalar uzlaşmaya konu"
     ],
     [
      "Tarhiyat öncesi uzlaşma (VUK Ek 11)",
-     "Usulsüzlük/özel usulsüzlük cezaları 40.000 TL’yi aşıyorsa",
+     "Usulsüzlük/özel usulsüzlük cezaları 50.000 TL’yi aşıyorsa (2026: 40.000 TL)",
      ""
     ],
     [
      "İzaha davet (VUK 370)",
-     "870.000 TL",
+     "1.100.000 TL (2026: 870.000 TL)",
      "Sahte/yanıltıcı belge kullanımında izaha davet sınırı"
     ]
    ],
