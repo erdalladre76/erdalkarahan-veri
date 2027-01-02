@@ -62,7 +62,7 @@ for t in data['T']:
         if notes:body+='<h2>Hesap Nasıl Yapılıyor?</h2>'+''.join('<p>%s</p>'%e(n) for n in notes)
         body+='<p><a class="cta" href="/#h-%s">%s: Hesaplamayı Aç →</a></p><p class="sm">Hesaplama ücretsizdir, üyelik istemez; girdiğiniz bilgiler yalnızca kendi tarayıcınızda kalır.</p>'%(t['key'],e(ttl))
         nm=ttl if re.search('hesap',ttl,re.I) else ttl+' Hesaplama'
-        page(path,trunc(nm+' (2026) | Erdal Karahan SMMM',70),trunc(t['lead'] or ttl),nm,body,[('Hesaplamalar','hesaplama/')],'s-h-'+t['key'],{'@context':'https://schema.org','@type':'WebApplication','name':nm,'url':B+'/'+path,'applicationCategory':'FinanceApplication','operatingSystem':'Web','inLanguage':'tr','offers':{'@type':'Offer','price':'0','priceCurrency':'TRY'},'description':t['lead']})
+        page(path,trunc(nm+' (2027) | Erdal Karahan SMMM',70),trunc(t['lead'] or ttl),nm,body,[('Hesaplamalar','hesaplama/')],'s-h-'+t['key'],{'@context':'https://schema.org','@type':'WebApplication','name':nm,'url':B+'/'+path,'applicationCategory':'FinanceApplication','operatingSystem':'Web','inLanguage':'tr','offers':{'@type':'Offer','price':'0','priceCurrency':'TRY'},'description':t['lead']})
         H.append((t['g'],nm,path))
     else:
         sl=slug(t['title']);sl=sl if 'dilekce' in sl else sl+'-dilekce-ornegi';path='dilekce/%s.html'%sl
@@ -114,7 +114,7 @@ def hub(path,h1,desc,items,grouped=False):
         for g in gs:b+='<h2>%s</h2><ul class="grid">'%e(cap(g))+''.join('<li><a href="/%s">%s</a></li>'%(p,e(n)) for gg,n,p in items if gg==g)+'</ul>'
     else:b+='<ul class="grid">'+''.join('<li><a href="/%s">%s</a></li>'%(x[1],e(x[0])) for x in items)+'</ul>'
     page(path,trunc(h1+' | Erdal Karahan SMMM',70),trunc(desc),h1,b,[],'s-hub-'+path.strip('/'))
-hub('hesaplama/','Ücretsiz Hesaplama Araçları (2026)','Maaş, kıdem ve ihbar tazminatı, vergi, SGK, KDV, kira, kredi ve ticari hesaplamalar: 2026 oranlarıyla, muhasebe kaydıyla birlikte, üyeliksiz.',H,True)
+hub('hesaplama/','Ücretsiz Hesaplama Araçları (2027)','Maaş, kıdem ve ihbar tazminatı, vergi, SGK, KDV, kira, kredi ve ticari hesaplamalar: 2027 oranlarıyla, muhasebe kaydıyla birlikte, üyeliksiz.',H,True)
 hub('dilekce/','Doldurulabilir Dilekçe Ve Belge Örnekleri','Vergi dairesi, SGK, ticaret sicili, personel ve icra işleri için dilekçe, tutanak ve sözleşme örnekleri: doldurun, yazdırın, Word ya da PDF indirin.',Dl,True)
 hub('yazi/','Vergi Ve Muhasebe Yazıları','Güncel vergi, SGK ve muhasebe konularında örnek kayıtlarla anlatılan yazılar.',sorted(YZ,key=lambda x:x[2],reverse=True))
 hub('rehber/','Rehberler Ve Sihirbazlar','Şirket işlemleri, beyanname, düzeltme, apartman yönetimi ve diğer konularda adım adım rehberler.',RH)
